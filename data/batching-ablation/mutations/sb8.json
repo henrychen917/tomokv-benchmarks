@@ -1,0 +1,10 @@
+{
+ "what": "write-back connections per pass 8: one loop pass serves at most 8 ready connection(s) (released: every ready connection)",
+ "edits": [
+  {
+   "file": "src/core/wb_rule.h",
+   "old": "        const size_t serve_budget = ready_now;",
+   "new": "        const size_t serve_budget = std::min<size_t>(ready_now, 8);  // batching-ablation build"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "what": "io_uring submission width 1: at most 1 queued socket operation(s) per io_uring_enter system call (released: every operation of a loop pass in one call)",
+ "edits": [
+  {
+   "file": "src/net/uring.h",
+   "old": "        io_uring_sqe* s = io_uring_get_sqe(&r_);",
+   "new": "        if (io_uring_sq_ready(&r_) >= 1) { submit(); send_pending_ = false; }  // batching-ablation build\n        io_uring_sqe* s = io_uring_get_sqe(&r_);"
+  }
+ ]
+}

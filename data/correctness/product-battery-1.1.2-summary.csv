@@ -1,0 +1,241 @@
+config,battery,variant,role,checked,checked_unit,R1,R2,R3,R4,R5,R6,other,verdict,elapsed_s,repetitions,first_violation_s,seed,reason
+1s-rl0-ro0-at0-uring,ryow,,test,1111124,replies compared,0,0,0,0,0,0,0,PASS,21.1,21,,4136026251,
+1s-rl0-ro0-at0-uring,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1365219912,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl0-ro0-at0-uring,tornread,getmget/exec,test,441610,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1155103739,
+1s-rl0-ro0-at0-uring,tornread,getmget/mset-control,control,5629,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,4159323145,expected torn pairs seen: 4714 (stop=max-violations)
+1s-rl0-ro0-at0-uring,tornread,pipe/exec,test,3028044,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3451845386,
+1s-rl0-ro0-at0-uring,tornread,pipe/mset-control,control,46836,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,3609913852,expected torn pairs seen: 11650 (stop=max-violations)
+1s-rl0-ro0-at0-uring,tornread,seq/exec,test,505836,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1572763622,
+1s-rl0-ro0-at0-uring,tornread,seq/mset-control,control,7132,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,1315357865,expected torn pairs seen: 30 (stop=max-violations)
+1s-rl0-ro0-at0-uring,tornread,split/exec,test,552180,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1637380821,
+1s-rl0-ro0-at0-uring,tornread,split/mset-control,control,7488,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,3220883263,expected torn pairs seen: 675 (stop=max-violations)
+1s-rl0-ro0-at0-uring,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1305611364,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl0-ro0-at0-uring,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,3413881847,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl0-ro0-at0-uring,edge,,test,5565647,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,749016169,
+1s-rl0-ro0-at0-epoll,ryow,,test,1058328,replies compared,0,0,0,0,0,0,0,PASS,20.1,20,,3193665869,
+1s-rl0-ro0-at0-epoll,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2275227057,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl0-ro0-at0-epoll,tornread,getmget/exec,test,442629,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1989237285,
+1s-rl0-ro0-at0-epoll,tornread,getmget/mset-control,control,6154,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,3986407056,expected torn pairs seen: 25 (stop=max-violations)
+1s-rl0-ro0-at0-epoll,tornread,pipe/exec,test,2686668,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3331912250,
+1s-rl0-ro0-at0-epoll,tornread,pipe/mset-control,control,35188,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,4184019823,expected torn pairs seen: 4139 (stop=max-violations)
+1s-rl0-ro0-at0-epoll,tornread,seq/exec,test,507332,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1227311454,
+1s-rl0-ro0-at0-epoll,tornread,seq/mset-control,control,6856,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,3350394470,expected torn pairs seen: 1328 (stop=max-violations)
+1s-rl0-ro0-at0-epoll,tornread,split/exec,test,499720,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,411763256,
+1s-rl0-ro0-at0-epoll,tornread,split/mset-control,control,7208,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,3371200392,expected torn pairs seen: 683 (stop=max-violations)
+1s-rl0-ro0-at0-epoll,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2024425698,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl0-ro0-at0-epoll,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1643107684,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl0-ro0-at0-epoll,edge,,test,5332980,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,4012686885,
+1s-rl0-ro0-at1-uring,ryow,,test,1112701,replies compared,0,0,0,0,0,0,0,PASS,21.0,21,,2925579666,
+1s-rl0-ro0-at1-uring,atomic_ryow,,test,743743,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,593139929,
+1s-rl0-ro0-at1-uring,tornread,getmget/exec,test,180447,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1801119251,
+1s-rl0-ro0-at1-uring,tornread,getmget/mset,test,165777,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,188372775,
+1s-rl0-ro0-at1-uring,tornread,pipe/exec,test,577368,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2856481971,
+1s-rl0-ro0-at1-uring,tornread,pipe/mset,test,347048,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,529757336,
+1s-rl0-ro0-at1-uring,tornread,seq/mset,test,191680,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2341557399,
+1s-rl0-ro0-at1-uring,tornread,split/mset,test,413804,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2984142434,
+1s-rl0-ro0-at1-uring,atomic_torn,,test,351491,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,2148635276,
+1s-rl0-ro0-at1-uring,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,960302608,
+1s-rl0-ro0-at1-uring,edge,,test,5514705,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,1652217746,
+1s-rl0-ro0-at1-epoll,ryow,,test,1109574,replies compared,0,0,0,0,0,0,0,PASS,21.1,21,,166980274,
+1s-rl0-ro0-at1-epoll,atomic_ryow,,test,749269,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,2294038482,
+1s-rl0-ro0-at1-epoll,tornread,getmget/exec,test,229891,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1635339210,
+1s-rl0-ro0-at1-epoll,tornread,getmget/mset,test,287759,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,100724549,
+1s-rl0-ro0-at1-epoll,tornread,pipe/exec,test,396528,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2913576222,
+1s-rl0-ro0-at1-epoll,tornread,pipe/mset,test,365808,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,103323915,
+1s-rl0-ro0-at1-epoll,tornread,seq/mset,test,195096,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2394810532,
+1s-rl0-ro0-at1-epoll,tornread,split/mset,test,227624,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2322885276,
+1s-rl0-ro0-at1-epoll,atomic_torn,,test,351862,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,840752297,
+1s-rl0-ro0-at1-epoll,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,618845524,
+1s-rl0-ro0-at1-epoll,edge,,test,5367042,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,1152464681,
+1s-rl0-ro1-at0-uring,ryow,,test,1112201,replies compared,0,0,0,0,0,0,0,PASS,21.0,21,,960943155,
+1s-rl0-ro1-at0-uring,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,3681247513,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl0-ro1-at0-uring,tornread,getmget/exec,test,2056755,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3802307155,
+1s-rl0-ro1-at0-uring,tornread,getmget/mset-control,control,19602,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,1490262958,expected torn pairs seen: 1114 (stop=max-violations)
+1s-rl0-ro1-at0-uring,tornread,pipe/exec,test,14076728,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2672261654,
+1s-rl0-ro1-at0-uring,tornread,pipe/mset-control,control,140512,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,2594841961,expected torn pairs seen: 9498 (stop=max-violations)
+1s-rl0-ro1-at0-uring,tornread,seq/exec,test,2327172,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3277389474,
+1s-rl0-ro1-at0-uring,tornread,seq/mset-control,control,23392,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.015,4071166335,expected torn pairs seen: 1484 (stop=max-violations)
+1s-rl0-ro1-at0-uring,tornread,split/exec,test,2391392,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2987487631,
+1s-rl0-ro1-at0-uring,tornread,split/mset-control,control,33676,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,1943744533,expected torn pairs seen: 2858 (stop=max-violations)
+1s-rl0-ro1-at0-uring,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,3670837348,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl0-ro1-at0-uring,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2775927141,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl0-ro1-at0-uring,edge,,test,5457087,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,2800912797,
+1s-rl0-ro1-at0-epoll,ryow,,test,1058167,replies compared,0,0,0,0,0,0,0,PASS,20.2,20,,764951557,
+1s-rl0-ro1-at0-epoll,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1126479037,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl0-ro1-at0-epoll,tornread,getmget/exec,test,1890276,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,849622965,
+1s-rl0-ro1-at0-epoll,tornread,getmget/mset-control,control,26038,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,4236929863,expected torn pairs seen: 4752 (stop=max-violations)
+1s-rl0-ro1-at0-epoll,tornread,pipe/exec,test,13596312,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3036121833,
+1s-rl0-ro1-at0-epoll,tornread,pipe/mset-control,control,168492,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,1840887947,expected torn pairs seen: 11590 (stop=max-violations)
+1s-rl0-ro1-at0-epoll,tornread,seq/exec,test,2436124,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,126534640,
+1s-rl0-ro1-at0-epoll,tornread,seq/mset-control,control,24612,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,549315515,expected torn pairs seen: 4509 (stop=max-violations)
+1s-rl0-ro1-at0-epoll,tornread,split/exec,test,2939340,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1335723612,
+1s-rl0-ro1-at0-epoll,tornread,split/mset-control,control,35568,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,1348555827,expected torn pairs seen: 3088 (stop=max-violations)
+1s-rl0-ro1-at0-epoll,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,205008125,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl0-ro1-at0-epoll,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1890696507,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl0-ro1-at0-epoll,edge,,test,5300032,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,783697551,
+1s-rl0-ro1-at1-uring,ryow,,test,1060106,replies compared,0,0,0,0,0,0,0,PASS,20.2,20,,287748966,
+1s-rl0-ro1-at1-uring,atomic_ryow,,test,733885,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,3209725663,
+1s-rl0-ro1-at1-uring,tornread,getmget/exec,test,509641,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2789339835,
+1s-rl0-ro1-at1-uring,tornread,getmget/mset,test,517303,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3846463787,
+1s-rl0-ro1-at1-uring,tornread,pipe/exec,test,424052,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,58503879,
+1s-rl0-ro1-at1-uring,tornread,pipe/mset,test,412384,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2363409607,
+1s-rl0-ro1-at1-uring,tornread,seq/mset,test,368100,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3621244556,
+1s-rl0-ro1-at1-uring,tornread,split/mset,test,387148,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,4108829484,
+1s-rl0-ro1-at1-uring,atomic_torn,,test,351921,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,875225215,
+1s-rl0-ro1-at1-uring,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,3071572863,
+1s-rl0-ro1-at1-uring,edge,,test,5477367,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,3398703779,
+1s-rl0-ro1-at1-epoll,ryow,,test,1059368,replies compared,0,0,0,0,0,0,0,PASS,20.2,20,,4182887151,
+1s-rl0-ro1-at1-epoll,atomic_ryow,,test,736347,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,3722445446,
+1s-rl0-ro1-at1-epoll,tornread,getmget/exec,test,561279,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1090437689,
+1s-rl0-ro1-at1-epoll,tornread,getmget/mset,test,514826,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,644414692,
+1s-rl0-ro1-at1-epoll,tornread,pipe/exec,test,421852,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2285614679,
+1s-rl0-ro1-at1-epoll,tornread,pipe/mset,test,408260,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,70735956,
+1s-rl0-ro1-at1-epoll,tornread,seq/mset,test,511664,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,110013544,
+1s-rl0-ro1-at1-epoll,tornread,split/mset,test,487204,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2855947914,
+1s-rl0-ro1-at1-epoll,atomic_torn,,test,356289,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,3710754472,
+1s-rl0-ro1-at1-epoll,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,3473765907,
+1s-rl0-ro1-at1-epoll,edge,,test,5401851,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,3324375894,
+1s-rl1-ro0-at0-uring,ryow,,test,1113394,replies compared,0,0,0,0,0,0,0,PASS,20.9,21,,41260489,
+1s-rl1-ro0-at0-uring,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2929984500,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl1-ro0-at0-uring,tornread,getmget/exec,test,402604,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1683868319,
+1s-rl1-ro0-at0-uring,tornread,getmget/mset-control,control,32441,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,1681586377,expected torn pairs seen: 13660 (stop=max-violations)
+1s-rl1-ro0-at0-uring,tornread,pipe/exec,test,2220876,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,156527709,
+1s-rl1-ro0-at0-uring,tornread,pipe/mset-control,control,212964,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,1257878190,expected torn pairs seen: 48333 (stop=max-violations)
+1s-rl1-ro0-at0-uring,tornread,seq/exec,test,1674912,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3817501402,
+1s-rl1-ro0-at0-uring,tornread,seq/mset-control,control,45172,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,3184284738,expected torn pairs seen: 26292 (stop=max-violations)
+1s-rl1-ro0-at0-uring,tornread,split/exec,test,1163132,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2628525006,
+1s-rl1-ro0-at0-uring,tornread,split/mset-control,control,46236,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.015,3223823621,expected torn pairs seen: 19177 (stop=max-violations)
+1s-rl1-ro0-at0-uring,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,271304263,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl1-ro0-at0-uring,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2207903704,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl1-ro0-at0-uring,edge,,test,5622604,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,3608316140,
+1s-rl1-ro0-at0-epoll,ryow,,test,1058108,replies compared,0,0,0,0,0,0,0,PASS,20.3,20,,1548110228,
+1s-rl1-ro0-at0-epoll,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2213228191,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl1-ro0-at0-epoll,tornread,getmget/exec,test,496753,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2048448139,
+1s-rl1-ro0-at0-epoll,tornread,getmget/mset-control,control,25300,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,1340394316,expected torn pairs seen: 1209 (stop=max-violations)
+1s-rl1-ro0-at0-epoll,tornread,pipe/exec,test,3669196,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3606842512,
+1s-rl1-ro0-at0-epoll,tornread,pipe/mset-control,control,230220,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,2510596424,expected torn pairs seen: 37072 (stop=max-violations)
+1s-rl1-ro0-at0-epoll,tornread,seq/exec,test,1298292,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,4246580358,
+1s-rl1-ro0-at0-epoll,tornread,seq/mset-control,control,39756,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.013,3410081316,expected torn pairs seen: 19221 (stop=max-violations)
+1s-rl1-ro0-at0-epoll,tornread,split/exec,test,829560,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3239648621,
+1s-rl1-ro0-at0-epoll,tornread,split/mset-control,control,51412,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,3162116920,expected torn pairs seen: 17974 (stop=max-violations)
+1s-rl1-ro0-at0-epoll,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1744000626,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl1-ro0-at0-epoll,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1721967083,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl1-ro0-at0-epoll,edge,,test,5577585,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,2189317256,
+1s-rl1-ro0-at1-uring,ryow,,test,1112896,replies compared,0,0,0,0,0,0,0,PASS,20.8,21,,1108652876,
+1s-rl1-ro0-at1-uring,atomic_ryow,,test,750573,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,553865050,
+1s-rl1-ro0-at1-uring,tornread,getmget/exec,test,191288,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1102039590,
+1s-rl1-ro0-at1-uring,tornread,getmget/mset,test,260159,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2925715670,
+1s-rl1-ro0-at1-uring,tornread,pipe/exec,test,762224,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2247853517,
+1s-rl1-ro0-at1-uring,tornread,pipe/mset,test,347332,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3002401608,
+1s-rl1-ro0-at1-uring,tornread,seq/mset,test,189300,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,68292880,
+1s-rl1-ro0-at1-uring,tornread,split/mset,test,250124,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3475145042,
+1s-rl1-ro0-at1-uring,atomic_torn,,test,358020,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,3643334909,
+1s-rl1-ro0-at1-uring,atomic_hazards,,test,68,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.9,4,,1909854054,
+1s-rl1-ro0-at1-uring,edge,,test,5575520,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,1440916177,
+1s-rl1-ro0-at1-epoll,ryow,,test,1111435,replies compared,0,0,0,0,0,0,0,PASS,20.9,21,,476122432,
+1s-rl1-ro0-at1-epoll,atomic_ryow,,test,755804,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,3315966015,
+1s-rl1-ro0-at1-epoll,tornread,getmget/exec,test,161199,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1287022151,
+1s-rl1-ro0-at1-epoll,tornread,getmget/mset,test,166400,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3764888715,
+1s-rl1-ro0-at1-epoll,tornread,pipe/exec,test,500148,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,943702660,
+1s-rl1-ro0-at1-epoll,tornread,pipe/mset,test,335344,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,523809913,
+1s-rl1-ro0-at1-epoll,tornread,seq/mset,test,156276,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1272734761,
+1s-rl1-ro0-at1-epoll,tornread,split/mset,test,194128,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3525486901,
+1s-rl1-ro0-at1-epoll,atomic_torn,,test,360237,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,264190572,
+1s-rl1-ro0-at1-epoll,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,25.6,5,,3897819780,
+1s-rl1-ro0-at1-epoll,edge,,test,5304600,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,266938966,
+1s-rl1-ro1-at0-uring,ryow,,test,1113951,replies compared,0,0,0,0,0,0,0,PASS,21.0,21,,3796185798,
+1s-rl1-ro1-at0-uring,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1808714498,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl1-ro1-at0-uring,tornread,getmget/exec,test,1855860,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2936564714,
+1s-rl1-ro1-at0-uring,tornread,getmget/mset-control,control,22550,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.011,3537409798,expected torn pairs seen: 1228 (stop=max-violations)
+1s-rl1-ro1-at0-uring,tornread,pipe/exec,test,13627040,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3478270830,
+1s-rl1-ro1-at0-uring,tornread,pipe/mset-control,control,252052,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,3053342820,expected torn pairs seen: 51016 (stop=max-violations)
+1s-rl1-ro1-at0-uring,tornread,seq/exec,test,2328664,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2089593821,
+1s-rl1-ro1-at0-uring,tornread,seq/mset-control,control,41216,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,1598986572,expected torn pairs seen: 10569 (stop=max-violations)
+1s-rl1-ro1-at0-uring,tornread,split/exec,test,2663740,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,4100112912,
+1s-rl1-ro1-at0-uring,tornread,split/mset-control,control,51364,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.011,2599764974,expected torn pairs seen: 14774 (stop=max-violations)
+1s-rl1-ro1-at0-uring,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1522246934,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl1-ro1-at0-uring,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1746405242,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl1-ro1-at0-uring,edge,,test,5351240,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,3709294318,
+1s-rl1-ro1-at0-epoll,ryow,,test,1110581,replies compared,0,0,0,0,0,0,0,PASS,21.1,21,,3291656553,
+1s-rl1-ro1-at0-epoll,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,3731233320,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+1s-rl1-ro1-at0-epoll,tornread,getmget/exec,test,1941162,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1163623532,
+1s-rl1-ro1-at0-epoll,tornread,getmget/mset-control,control,32375,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,1635544056,expected torn pairs seen: 15125 (stop=max-violations)
+1s-rl1-ro1-at0-epoll,tornread,pipe/exec,test,13954808,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3362829966,
+1s-rl1-ro1-at0-epoll,tornread,pipe/mset-control,control,233220,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,4286727223,expected torn pairs seen: 56700 (stop=max-violations)
+1s-rl1-ro1-at0-epoll,tornread,seq/exec,test,2767988,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1086550783,
+1s-rl1-ro1-at0-epoll,tornread,seq/mset-control,control,41328,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.014,4105270343,expected torn pairs seen: 25176 (stop=max-violations)
+1s-rl1-ro1-at0-epoll,tornread,split/exec,test,2912464,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1434202097,
+1s-rl1-ro1-at0-epoll,tornread,split/mset-control,control,53228,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,2023827173,expected torn pairs seen: 28230 (stop=max-violations)
+1s-rl1-ro1-at0-epoll,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,1565740811,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+1s-rl1-ro1-at0-epoll,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2149981573,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+1s-rl1-ro1-at0-epoll,edge,,test,5576880,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,1966125701,
+1s-rl1-ro1-at1-uring,ryow,,test,1112174,replies compared,0,0,0,0,0,0,0,PASS,20.9,21,,3975624926,
+1s-rl1-ro1-at1-uring,atomic_ryow,,test,750494,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,13128469,
+1s-rl1-ro1-at1-uring,tornread,getmget/exec,test,384025,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2754539013,
+1s-rl1-ro1-at1-uring,tornread,getmget/mset,test,536277,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2388292151,
+1s-rl1-ro1-at1-uring,tornread,pipe/exec,test,423676,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,235823982,
+1s-rl1-ro1-at1-uring,tornread,pipe/mset,test,411608,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2582154201,
+1s-rl1-ro1-at1-uring,tornread,seq/mset,test,535716,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2546015575,
+1s-rl1-ro1-at1-uring,tornread,split/mset,test,381396,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,699616279,
+1s-rl1-ro1-at1-uring,atomic_torn,,test,356437,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,2618445764,
+1s-rl1-ro1-at1-uring,atomic_hazards,,test,67,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,26.1,4,,2075955080,"1 of 4 repetitions NOT-CHECKED (vacuity guard), 3 passed; not checked: S1 FLUSH under a pinned floor leaves no finite read cut (RENAME after MSET sees its own write) armed=2/3 attempts=9; window never armed enough times; misses=['attempt 2: FLUSH decision was not acknowl"
+1s-rl1-ro1-at1-uring,edge,,test,5525093,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,1617739485,
+1s-rl1-ro1-at1-epoll,ryow,,test,1111908,replies compared,0,0,0,0,0,0,0,PASS,21.1,21,,3950153249,
+1s-rl1-ro1-at1-epoll,atomic_ryow,,test,755577,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,3287109278,
+1s-rl1-ro1-at1-epoll,tornread,getmget/exec,test,480065,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,524838601,
+1s-rl1-ro1-at1-epoll,tornread,getmget/mset,test,527999,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3431179371,
+1s-rl1-ro1-at1-epoll,tornread,pipe/exec,test,433520,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3499221783,
+1s-rl1-ro1-at1-epoll,tornread,pipe/mset,test,409868,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2374702305,
+1s-rl1-ro1-at1-epoll,tornread,seq/mset,test,528268,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2588602450,
+1s-rl1-ro1-at1-epoll,tornread,split/mset,test,492884,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1843863259,
+1s-rl1-ro1-at1-epoll,atomic_torn,,test,359125,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,25.4,1,,3767205218,
+1s-rl1-ro1-at1-epoll,atomic_hazards,,test,68,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,20.7,4,,3034305948,
+1s-rl1-ro1-at1-epoll,edge,,test,5535305,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.3,1,,1074754377,
+2s-rl0-ro0-at0-uring,ryow,,test,1007049,replies compared,0,0,0,0,0,0,0,PASS,20.3,19,,4000880108,
+2s-rl0-ro0-at0-uring,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,787750196,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+2s-rl0-ro0-at0-uring,tornread,getmget/exec,test,499997,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,860086045,
+2s-rl0-ro0-at0-uring,tornread,getmget/mset-control,control,9277,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,2217219981,expected torn pairs seen: 7500 (stop=max-violations)
+2s-rl0-ro0-at0-uring,tornread,pipe/exec,test,2833192,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1471847336,
+2s-rl0-ro0-at0-uring,tornread,pipe/mset-control,control,42240,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,3525369985,expected torn pairs seen: 7639 (stop=max-violations)
+2s-rl0-ro0-at0-uring,tornread,seq/exec,test,552324,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,416875776,
+2s-rl0-ro0-at0-uring,tornread,seq/mset-control,control,7368,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.015,1517533496,expected torn pairs seen: 12 (stop=max-violations)
+2s-rl0-ro0-at0-uring,tornread,split/exec,test,590408,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,59739729,
+2s-rl0-ro0-at0-uring,tornread,split/mset-control,control,7976,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.011,544309749,expected torn pairs seen: 3839 (stop=max-violations)
+2s-rl0-ro0-at0-uring,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,502313162,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+2s-rl0-ro0-at0-uring,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,709537431,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+2s-rl0-ro0-at0-uring,edge,,test,5317980,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.6,1,,697501891,
+2s-rl0-ro0-at0-epoll,ryow,,test,1108281,replies compared,0,0,0,0,0,0,0,PASS,21.0,21,,2523030195,
+2s-rl0-ro0-at0-epoll,atomic_ryow,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2522380931,"tests/atomic_ryow.py switches the server to atomic 1 itself (CONFIG SET atomic 1, line 92) and asserts atomic-1 semantics; it cannot test an --atomic 0 configuration"
+2s-rl0-ro0-at0-epoll,tornread,getmget/exec,test,442983,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,676641277,
+2s-rl0-ro0-at0-epoll,tornread,getmget/mset-control,control,5367,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.01,1355850570,expected torn pairs seen: 366 (stop=max-violations)
+2s-rl0-ro0-at0-epoll,tornread,pipe/exec,test,2830316,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,749455024,
+2s-rl0-ro0-at0-epoll,tornread,pipe/mset-control,control,34080,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.009,3154821057,expected torn pairs seen: 8320 (stop=max-violations)
+2s-rl0-ro0-at0-epoll,tornread,seq/exec,test,548200,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3765199482,
+2s-rl0-ro0-at0-epoll,tornread,seq/mset-control,control,11792,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.017,3477948728,expected torn pairs seen: 5113 (stop=max-violations)
+2s-rl0-ro0-at0-epoll,tornread,split/exec,test,565596,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3457524899,
+2s-rl0-ro0-at0-epoll,tornread,split/mset-control,control,7056,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,CONTROL-OK,0.4,1,0.011,2814911680,expected torn pairs seen: 699 (stop=max-violations)
+2s-rl0-ro0-at0-epoll,atomic_torn,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,3496828689,atomic_torn asserts atomic-1 semantics (gate: --atomic 1 boot)
+2s-rl0-ro0-at0-epoll,atomic_hazards,,test,0,,0,0,0,0,0,0,0,NOT-APPLICABLE,0.0,0,,2920759792,atomic_hazards locks --atomic 1 owner-local hazards (its docstring)
+2s-rl0-ro0-at0-epoll,edge,,test,5334053,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.4,1,,341654198,
+2s-rl0-ro0-at1-uring,ryow,,test,1059852,replies compared,0,0,0,0,0,0,0,PASS,20.7,20,,1151843182,
+2s-rl0-ro0-at1-uring,atomic_ryow,,test,742515,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,4032254206,
+2s-rl0-ro0-at1-uring,tornread,getmget/exec,test,307975,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1812536108,
+2s-rl0-ro0-at1-uring,tornread,getmget/mset,test,394096,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1305900676,
+2s-rl0-ro0-at1-uring,tornread,pipe/exec,test,659620,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,4095177069,
+2s-rl0-ro0-at1-uring,tornread,pipe/mset,test,393788,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3507587039,
+2s-rl0-ro0-at1-uring,tornread,seq/mset,test,192472,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1922183071,
+2s-rl0-ro0-at1-uring,tornread,split/mset,test,302160,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2967686987,
+2s-rl0-ro0-at1-uring,atomic_torn,,test,351881,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,27.9,1,,3052701626,
+2s-rl0-ro0-at1-uring,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,1295147355,
+2s-rl0-ro0-at1-uring,edge,,test,5339874,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.6,1,,798959161,
+2s-rl0-ro0-at1-epoll,ryow,,test,1057032,replies compared,0,0,0,0,0,0,0,PASS,20.2,20,,4250509095,
+2s-rl0-ro0-at1-epoll,atomic_ryow,,test,744087,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,20.4,5,,705636723,
+2s-rl0-ro0-at1-epoll,tornread,getmget/exec,test,358765,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3737217520,
+2s-rl0-ro0-at1-epoll,tornread,getmget/mset,test,284928,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,3552165378,
+2s-rl0-ro0-at1-epoll,tornread,pipe/exec,test,402432,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,1699263079,
+2s-rl0-ro0-at1-epoll,tornread,pipe/mset,test,402136,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,46132795,
+2s-rl0-ro0-at1-epoll,tornread,seq/mset,test,407452,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,782090196,
+2s-rl0-ro0-at1-epoll,tornread,split/mset,test,314640,read pairs (GET a;GET b or GET a;MGET b c) + noise MGETs,0,0,0,0,0,0,0,PASS,20.2,1,,2628666135,
+2s-rl0-ro0-at1-epoll,atomic_torn,,test,352674,reads checked (+1 per directed case),0,0,0,0,0,0,0,PASS,32.9,1,,2862528950,
+2s-rl0-ro0-at1-epoll,atomic_hazards,,test,85,armed S1 windows + S2 rounds,0,0,0,0,0,0,0,PASS,21.3,5,,1662300570,
+2s-rl0-ro0-at1-epoll,edge,,test,5374129,operations checked (edge cases),0,0,0,0,0,0,0,PASS,24.6,1,,3847327507,

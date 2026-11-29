@@ -1,0 +1,10 @@
+{
+ "what": "completions per pass 1: one loop pass takes at most 1 io_uring completion(s) (released: every completion that is ready)",
+ "edits": [
+  {
+   "file": "src/net/uring.h",
+   "old": "            if (raw_callback_taken_) break;",
+   "new": "            if (raw_callback_taken_ || raw >= 1) break;  // batching-ablation build"
+  }
+ ]
+}

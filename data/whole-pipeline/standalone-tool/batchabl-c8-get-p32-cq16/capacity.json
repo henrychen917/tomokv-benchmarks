@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "cq16": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 7882131.2,
+        "median": 7859035.2,
+        "min": 7829964.8,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep3/record.json"
+        ],
+        "spread": 52166.40000000037,
+        "values": [
+          7829964.8,
+          7859035.2,
+          7882131.2
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 7882131.2,
+    "median": 7859035.2,
+    "min": 7829964.8,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-cq16/capacity-pplain-u100-acq16-rep3/record.json"
+    ],
+    "spread": 52166.40000000037,
+    "values": [
+      7829964.8,
+      7859035.2,
+      7882131.2
+    ]
+  }
+}

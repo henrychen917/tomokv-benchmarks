@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "wb0": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 3177298.2,
+        "median": 3132892.2,
+        "min": 3103568.2,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep3/record.json"
+        ],
+        "spread": 73730.0,
+        "values": [
+          3132892.2,
+          3103568.2,
+          3177298.2
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 3177298.2,
+    "median": 3132892.2,
+    "min": 3103568.2,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p4-wb0/capacity-pplain-u100-awb0-rep3/record.json"
+    ],
+    "spread": 73730.0,
+    "values": [
+      3132892.2,
+      3103568.2,
+      3177298.2
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "tomokv-rl": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 20248244.55,
+        "median": 20092735.150000002,
+        "min": 19867467.75,
+        "records": [
+          "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep1/record.json",
+          "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep2/record.json",
+          "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep3/record.json"
+        ],
+        "spread": 380776.80000000075,
+        "values": [
+          19867467.75,
+          20092735.150000002,
+          20248244.55
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 20248244.55,
+    "median": 20092735.150000002,
+    "min": 19867467.75,
+    "records": [
+      "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep1/record.json",
+      "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep2/record.json",
+      "cx-bench17/build/bench17/deepread-91-p16-tomokv112-rl/capacity-pplain-u100-atomokv-rl-rep3/record.json"
+    ],
+    "spread": 380776.80000000075,
+    "values": [
+      19867467.75,
+      20092735.150000002,
+      20248244.55
+    ]
+  }
+}

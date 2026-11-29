@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "garnet": {
+      "plain": {
+        "engine": "garnet",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 26981444.8,
+        "median": 26558489.6,
+        "min": 26319491.2,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep3/record.json"
+        ],
+        "spread": 661953.6000000015,
+        "values": [
+          26319491.2,
+          26981444.8,
+          26558489.6
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "garnet",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 26981444.8,
+    "median": 26558489.6,
+    "min": 26319491.2,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-garnet/capacity-pplain-u100-agarnet-rep3/record.json"
+    ],
+    "spread": 661953.6000000015,
+    "values": [
+      26319491.2,
+      26981444.8,
+      26558489.6
+    ]
+  }
+}

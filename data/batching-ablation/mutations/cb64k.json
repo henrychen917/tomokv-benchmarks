@@ -1,0 +1,15 @@
+{
+ "what": "work-bounded pass: one loop pass stops taking io_uring completions once they carry 64 KiB of data (bytes received plus bytes sent; about 250 GET requests at pipeline 32; at pipeline 1 effectively unbounded); released: no bound",
+ "edits": [
+  {
+   "file": "src/net/uring.h",
+   "old": "        unsigned head, raw = 0;\n        raw_callback_active_ = true;",
+   "new": "        unsigned head, raw = 0, ablation_bytes = 0;  // batching-ablation build: completion bytes per pass\n        raw_callback_active_ = true;"
+  },
+  {
+   "file": "src/net/uring.h",
+   "old": "            account_owned_completion(cqe);\n            fn(cqe);\n            if (raw_callback_taken_) break;",
+   "new": "            account_owned_completion(cqe);\n            const int ablation_res = cqe->res;  // batching-ablation build\n            fn(cqe);\n            if (raw_callback_taken_) break;\n            ablation_bytes += ablation_res > 0 ? static_cast<unsigned>(ablation_res) : 0u;\n            if (ablation_bytes >= 65536u) break;"
+  }
+ ]
+}

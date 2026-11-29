@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "rob4": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 4422118.4,
+        "median": 4385785.6,
+        "min": 4373166.4,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep3/record.json"
+        ],
+        "spread": 48952.0,
+        "values": [
+          4373166.4,
+          4385785.6,
+          4422118.4
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 4422118.4,
+    "median": 4385785.6,
+    "min": 4373166.4,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rob4/capacity-pplain-u100-arob4-rep3/record.json"
+    ],
+    "spread": 48952.0,
+    "values": [
+      4373166.4,
+      4385785.6,
+      4422118.4
+    ]
+  }
+}

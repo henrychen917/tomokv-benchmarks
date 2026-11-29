@@ -1,0 +1,137 @@
+{
+  "arguments": {
+    "arms_file": "v11-wave/paper3/deepread/arms-redis.json",
+    "bad_p99_us": 3000,
+    "client_cpus": "64-127,192-255",
+    "connections": 1024,
+    "dry_run": false,
+    "engine_config": "cx-benchint/out/campaign-phases/config/C-bootstrap.json",
+    "list_keys": 1024,
+    "loads": [
+      50.0
+    ],
+    "main_keys": 4194304,
+    "network": "loopback",
+    "output": "cx-bench17/build/bench17/deepread-91-p32-redis",
+    "pilot_seconds": 20.0,
+    "pin_keys": null,
+    "pipeline": 32,
+    "port": 27590,
+    "positions": [
+      0,
+      15,
+      31
+    ],
+    "prewarm": true,
+    "ramp_from": 50,
+    "ramp_seconds": 2.5,
+    "ramp_steps": 10,
+    "rates_ops_s": null,
+    "reps": 1,
+    "reuse_calibration": null,
+    "reuse_capacity": null,
+    "seconds": 5.0,
+    "separate": false,
+    "server_cpus": "0-31",
+    "set_share": 10.0,
+    "source_port_base": null,
+    "state_poll": 0,
+    "warmup": 5.0,
+    "workload": "plain"
+  },
+  "arm_identities": {
+    "redis": {
+      "engine": "redis",
+      "path": "competitors-dl/redis-8.10.3/src/src/redis-server",
+      "redis_choice": "8.10.3",
+      "sha256": "753dc85f465c90ec6ab9a48912721c2a7607d0bb5f7d2acb94442e2d1edc74b5",
+      "version": "Redis server v=8.10.3 sha=00000000:1 malloc=jemalloc-5.3.0 bits=64 build=434dd8797ed0fcc2"
+    }
+  },
+  "arms": [
+    {
+      "capacity": true,
+      "engine": "redis",
+      "extra_args": [],
+      "label": "redis",
+      "reorder": 0
+    }
+  ],
+  "engine_config": {
+    "definitions": {
+      "DATABASES": 1
+    },
+    "options": {
+      "dragonfly_classic": true,
+      "thread_settings": {
+        "redis": {
+          "evidence": [
+            "a462e6052bdf0ee5d16fb8bb",
+            "5daa7d06fe3a696fa29a5f20",
+            "19ca64b3e4a269987eeda75a",
+            "5da9dc3645e99f923b94fcee",
+            "a9c6bbffad5a28f57f4ba243",
+            "c5566c89e3f25add4c085f76",
+            "30f8d4e94cfd260e0bb83348",
+            "81fee9fd91f1e10cfd6796b4",
+            "af992b3f34d8a03dfb3debed",
+            "222ec3afe6b8a0ff8520b0ea",
+            "700ea7bfbfe47071b87329a5",
+            "f9fa39d129abbc816aefe3a0",
+            "51ae6da79be501518ddf1267",
+            "85ad8133d26a93f9bbb9cd2f",
+            "88dea5012f1f821b243591d4",
+            "65a587c3d4dad34b34077b0a",
+            "1dc1d85d3e1bcea5966b6d77",
+            "ec6ee19ffbc04ff5cd3eebc9",
+            "1b05d97fd21c33863b59036e",
+            "7a3a068797ac671a8d4cd3f5",
+            "5be0b98b4396e8db652ffd9a",
+            "e4fb947044bc5bb842826bed",
+            "dee5e09c6d1c5f0b1e7cb671",
+            "caf8f3cde95e2d79b9f2072c"
+          ],
+          "medians": {
+            "16": {
+              "1": 939261.39,
+              "32": 1201688.08
+            },
+            "32": {
+              "1": 870543.25,
+              "32": 1125448.81
+            },
+            "4": {
+              "1": 553092.17,
+              "32": 1376903.73
+            },
+            "8": {
+              "1": 1079551.48,
+              "32": 1351630.29
+            }
+          },
+          "rule": "geometric mean of P1/P32 median successful ops/s; tie chooses fewer threads",
+          "scores": {
+            "16": 1062402.5679408119,
+            "32": 989824.158507981,
+            "4": 872670.9986626083,
+            "8": 1207954.6680162833
+          },
+          "threads": 8,
+          "unsupported_candidates": {}
+        }
+      }
+    },
+    "sha256": "ff52e263fa97df2c8e1b1b7cfde0e7b1eb73b84851d7f1d01c85538ef6ec835f",
+    "source": "cx-benchint/out/campaign-phases/config/C-bootstrap.json"
+  },
+  "harness_git_sha": "0472dbd3cb4366f83d9d5e9fa2af3724cc6b01ac",
+  "pin": {
+    "redis": {
+      "label": "redis",
+      "paper_pin": null,
+      "path": "competitors-dl/redis-8.10.3/src/src/redis-server",
+      "sha256": "753dc85f465c90ec6ab9a48912721c2a7607d0bb5f7d2acb94442e2d1edc74b5"
+    }
+  },
+  "scope": "INTERNAL; not a campaign run"
+}

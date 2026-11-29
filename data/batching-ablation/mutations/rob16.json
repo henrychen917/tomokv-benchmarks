@@ -1,0 +1,10 @@
+{
+ "what": "in-flight window 16: a connection may have at most 16 request(s) parsed and not yet answered (released: 64); further requests wait in the receive buffer",
+ "edits": [
+  {
+   "file": "src/net/rob.h",
+   "old": "    bool full() const { return in_flight() >= Capacity; }",
+   "new": "    bool full() const { return in_flight() >= 16; }  // batching-ablation build"
+  }
+ ]
+}

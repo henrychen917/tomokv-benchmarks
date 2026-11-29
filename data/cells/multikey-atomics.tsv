@@ -1,0 +1,767 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.828	0.827	0.831	SERVER	ALL	0.828						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.828	0.827	0.831	SERVER	mget	0.745	283.4	470.7	574.4	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.828	0.827	0.831	SERVER	mset	0.083	405.5	660.2	797.6	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.344	0.340	0.345	SERVER	ALL	0.344						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.344	0.340	0.345	SERVER	mget	0.309	687.0	1012.8	1235.8	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.344	0.340	0.345	SERVER	mset	0.034	963.6	1378.7	1649.2	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.356	0.342	0.362	LINE/SERVER	ALL	0.356						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.356	0.342	0.362	LINE/SERVER	mget	0.320	5552.3	8349.2	11142.1	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.356	0.342	0.362	LINE/SERVER	mset	0.036	6012.3	9222.8	11945.8	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.116	1.113	1.123	SERVER	ALL	1.116						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.116	1.113	1.123	SERVER	mget	1.004	1768.1	2383.2	2850.6	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.116	1.113	1.123	SERVER	mset	0.112	1933.8	2555.1	3086.8	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.591	1.589	1.601	SERVER	ALL	1.591						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.591	1.589	1.601	SERVER	mget	1.432	148.4	234.6	277.8	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.591	1.589	1.601	SERVER	mset	0.159	210.3	316.2	363.4	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.694	2.691	2.700	SERVER	ALL	2.694						
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.694	2.691	2.700	SERVER	mget	2.425	736.6	992.8	1118.7	0.0	0.0	0.0
+multikey/nic-dragonfly-91	nic	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.694	2.691	2.700	SERVER	mset	0.269	797.6	1064.4	1199.4	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.483	1.477	1.486	LINE	ALL	1.483						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.483	1.477	1.486	LINE	mget	1.334	130.4	729.3	2431.1	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.483	1.477	1.486	LINE	mset	0.148	133.0	736.6	2794.4	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.347	129.1	5777.7	10392.4	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	113.5	2504.7	6012.3	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.346	4460.7	17963.6	29838.9	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	4372.8	17785.7	29250.9	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.531	1.531	1.532	LINE	ALL	1.531						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.531	1.531	1.532	LINE	mget	1.378	109.0	7336.2	11142.1	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.531	1.531	1.532	LINE	mset	0.153	111.2	7634.0	11479.7	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.079	1.931	2.098	SERVER	ALL	2.079						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.079	1.931	2.098	SERVER	mget	1.871	118.1	142.6	157.6	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.079	1.931	2.098	SERVER	mset	0.208	119.2	145.5	159.1	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.065	6.065	6.066	LINE	ALL	6.065						
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.065	6.065	6.066	LINE	mget	5.459	81.7	4688.2	7483.6	0.0	0.0	0.0
+multikey/nic-garnet-91	nic	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.065	6.065	6.066	LINE	mset	0.606	82.5	4641.8	7336.2	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.356	0.349	0.361	SERVER	ALL	0.356						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.356	0.349	0.361	SERVER	mget	0.321	714.9	830.0	1392.5	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.356	0.349	0.361	SERVER	mset	0.036	693.9	813.7	1378.7	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.114	0.113	0.115	SERVER	ALL	0.114						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.114	0.113	0.115	SERVER	mget	0.102	2245.0	2479.9	4416.5	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.114	0.113	0.115	SERVER	mset	0.011	2179.0	2455.4	4372.8	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.111	0.110	0.111	SERVER	ALL	0.111						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.111	0.110	0.111	SERVER	mget	0.100	16589.0	33623.2	34988.4	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.111	0.110	0.111	SERVER	mset	0.011	16754.9	34299.0	49074.0	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.458	0.453	0.460	SERVER	ALL	0.458						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.458	0.453	0.460	SERVER	mget	0.412	4416.5	4878.6	7944.0	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.458	0.453	0.460	SERVER	mset	0.046	4416.5	4878.6	8023.5	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.734	0.730	0.750	SERVER	ALL	0.734						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.734	0.730	0.750	SERVER	mget	0.661	345.8	430.4	546.5	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.734	0.730	0.750	SERVER	mset	0.073	339.0	426.1	546.5	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.300	1.292	1.304	SERVER	ALL	1.300						
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.300	1.292	1.304	SERVER	mget	1.170	1553.6	1733.3	3180.3	0.0	0.0	0.0
+multikey/nic-redis-91	nic	C10	redis		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.300	1.292	1.304	SERVER	mset	0.130	1553.6	1733.3	3148.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1	3	3	1.095	1.082	1.095	SERVER	ALL	1.095						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1	3	3	1.095	1.082	1.095	SERVER	mget	0.547	216.6	405.5	504.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1	3	3	1.095	1.082	1.095	SERVER	mset	0.547	214.5	409.5	525.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1	3	3	0.432	0.429	0.434	SERVER	ALL	0.432						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1	3	3	0.432	0.429	0.434	SERVER	mget	0.216	530.4	1012.8	1716.1	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1	3	3	0.432	0.429	0.434	SERVER	mset	0.216	530.4	1118.7	1785.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8	3	3	0.379	0.371	0.384	SERVER	ALL	0.379						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8	3	3	0.379	0.371	0.384	SERVER	mget	0.189	5777.7	10922.5	14007.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8	3	3	0.379	0.371	0.384	SERVER	mset	0.189	4595.8	9597.2	12185.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8	3	3	1.275	1.273	1.294	SERVER	ALL	1.275						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8	3	3	1.275	1.273	1.294	SERVER	mget	0.638	1665.7	3309.5	4329.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8	3	3	1.275	1.273	1.294	SERVER	mset	0.638	1420.5	2966.4	3880.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1	3	3	1.887	1.879	1.897	SERVER	ALL	1.887						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1	3	3	1.887	1.879	1.897	SERVER	mget	0.944	126.6	212.4	249.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1	3	3	1.887	1.879	1.897	SERVER	mset	0.943	129.1	225.4	286.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8	3	3	2.621	2.620	2.636	SERVER	ALL	2.621						
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8	3	3	2.621	2.620	2.636	SERVER	mget	1.311	774.2	1507.9	1858.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8	3	3	2.621	2.620	2.636	SERVER	mset	1.310	722.1	1463.5	1821.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1	3	3	1.221	1.216	1.224	SERVER	ALL	1.221						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1	3	3	1.221	1.216	1.224	SERVER	mget	0.611	196.1	313.0	370.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1	3	3	1.221	1.216	1.224	SERVER	mset	0.611	194.2	309.9	374.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1	3	3	0.493	0.480	0.495	SERVER	ALL	0.493						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1	3	3	0.493	0.480	0.495	SERVER	mget	0.246	470.7	751.4	1493.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1	3	3	0.493	0.480	0.495	SERVER	mset	0.246	470.7	821.8	1523.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8	3	3	0.449	0.445	0.450	SERVER	ALL	0.449						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8	3	3	0.449	0.445	0.450	SERVER	mget	0.225	3376.0	8775.1	11142.1	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8	3	3	0.449	0.445	0.450	SERVER	mset	0.224	4878.6	9790.1	12065.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8	3	3	1.877	1.866	1.886	SERVER	ALL	1.877						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8	3	3	1.877	1.866	1.886	SERVER	mget	0.938	944.6	2114.9	2632.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8	3	3	1.877	1.866	1.886	SERVER	mset	0.939	954.1	2179.0	2712.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1	3	3	2.109	2.084	2.111	SERVER	ALL	2.109						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1	3	3	2.109	2.084	2.111	SERVER	mget	1.055	114.6	194.2	227.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1	3	3	2.109	2.084	2.111	SERVER	mset	1.055	113.5	192.2	225.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8	3	3	4.558	4.549	4.559	SERVER	ALL	4.558						
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8	3	3	4.558	4.549	4.559	SERVER	mget	2.279	426.1	736.6	944.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8	3	3	4.558	4.549	4.559	SERVER	mset	2.279	421.9	744.0	973.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1	3	3	1.169	1.165	1.175	SERVER	ALL	1.169						
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1	3	3	1.169	1.165	1.175	SERVER	mget	0.585	151.4	349.2	426.1	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1	3	3	1.169	1.165	1.175	SERVER	mset	0.585	251.5	401.4	485.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1	3	3	0.416	0.415	0.420	SERVER	ALL	0.416						
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1	3	3	0.416	0.415	0.420	SERVER	mget	0.208	499.7	983.0	1538.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1	3	3	0.416	0.415	0.420	SERVER	mset	0.208	622.0	1118.7	1768.1	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=8	0	3					ALL							
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8	3	3	1.497	1.467	1.506	SERVER	ALL	1.497						
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8	3	3	1.497	1.467	1.506	SERVER	mget	0.748	1187.6	2479.9	3148.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8	3	3	1.497	1.467	1.506	SERVER	mset	0.748	1392.5	2766.8	3478.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1	3	3	2.069	2.051	2.069	SERVER	ALL	2.069						
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1	3	3	2.069	2.051	2.069	SERVER	mget	1.034	89.4	160.7	210.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1	3	3	2.069	2.051	2.069	SERVER	mset	1.034	144.1	236.9	294.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8	3	3	3.678	3.669	3.706	SERVER	ALL	3.678						
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8	3	3	3.678	3.669	3.706	SERVER	mget	1.839	470.7	1075.1	1420.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-11-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8	3	3	3.678	3.669	3.706	SERVER	mset	1.839	568.7	1235.8	1616.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.154	1.123	1.163	SERVER	ALL	1.154						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.154	1.123	1.163	SERVER	mget	1.038	206.1	397.5	499.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.154	1.123	1.163	SERVER	mset	0.115	206.1	397.5	504.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	ALL	0.384						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	mget	0.346	647.2	1118.7	1538.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	mset	0.038	585.9	1053.9	1507.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.346	4416.5	13731.4	16922.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	4372.8	13731.4	17091.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.232	1.226	1.239	SERVER	ALL	1.232						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.232	1.226	1.239	SERVER	mget	1.108	1649.2	2632.5	3180.3	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.232	1.226	1.239	SERVER	mset	0.123	1463.5	2359.6	2850.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.075	2.067	2.078	SERVER	ALL	2.075						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.075	2.067	2.078	SERVER	mget	1.867	116.9	194.2	229.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.075	2.067	2.078	SERVER	mset	0.207	119.2	194.2	232.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.298	2.291	2.307	SERVER	ALL	2.298						
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.298	2.291	2.307	SERVER	mget	2.068	889.9	1286.0	1434.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91	nic	C10	tomokv-1s	1.1.1	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.298	2.291	2.307	SERVER	mset	0.230	789.7	1164.2	1311.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.222	1.218	1.240	SERVER	ALL	1.222						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.222	1.218	1.240	SERVER	mget	1.100	198.1	332.3	409.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.222	1.218	1.240	SERVER	mset	0.122	196.1	332.3	405.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	ALL	0.384						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	mget	0.346	647.2	1118.7	1507.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.384	0.384	0.384	LINE	mset	0.038	585.9	1053.9	1463.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.376	0.376	0.376	LINE	ALL	0.376						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.376	0.376	0.376	LINE	mget	0.338	5127.4	10496.4	12935.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.376	0.376	0.376	LINE	mset	0.038	5335.6	11142.1	14007.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.529	1.529	1.529	LINE	ALL	1.529						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.529	1.529	1.529	LINE	mget	1.376	1273.2	2479.9	3376.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.529	1.529	1.529	LINE	mset	0.153	1286.0	2504.7	3409.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.159	2.158	2.167	SERVER	ALL	2.159						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.159	2.158	2.167	SERVER	mget	1.943	112.3	186.6	218.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.159	2.158	2.167	SERVER	mset	0.216	112.3	184.7	218.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.500	4.493	4.579	SERVER	ALL	4.500						
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.500	4.493	4.579	SERVER	mget	4.050	439.1	700.8	863.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-atomoff	nic	C10	tomokv-1s	1.1.1	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.500	4.493	4.579	SERVER	mset	0.450	434.7	700.8	863.7	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.498	1.497	1.498	LINE	ALL	1.498						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.498	1.497	1.498	LINE	mget	1.348	149.9	297.8	374.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.498	1.497	1.498	LINE	mset	0.150	236.9	382.0	447.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.347	634.5	1118.7	1311.8	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	660.2	1152.6	1463.5	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.383	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.383	0.385	LINE	mget	0.346	5335.6	11366.0	13731.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.383	0.385	LINE	mset	0.038	5442.9	11366.0	13731.4	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.518	LINE	ALL	1.518						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.518	LINE	mget	1.366	821.8	4688.2	6382.2	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.518	LINE	mset	0.152	898.8	4735.1	6575.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.716	2.691	2.763	SERVER	ALL	2.716						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.716	2.691	2.763	SERVER	mget	2.445	82.5	144.1	182.9	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.716	2.691	2.763	SERVER	mset	0.272	135.7	216.6	254.0	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.623	3.582	3.624	SERVER	ALL	3.623						
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.623	3.582	3.624	SERVER	mget	3.261	552.0	855.2	963.6	0.0	0.0	0.0
+multikey/nic-tomokv-1s-91-rl	nic	C10	tomokv-1s	1.1.1	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.623	3.582	3.624	SERVER	mset	0.362	622.0	954.1	1085.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1	3	3	1.170	1.162	1.173	SERVER	ALL	1.170						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1	3	3	1.170	1.162	1.173	SERVER	mget	0.585	149.9	352.7	430.4	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1	3	3	1.170	1.162	1.173	SERVER	mset	0.585	251.5	409.5	494.7	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1	3	3	0.413	0.411	0.416	SERVER	ALL	0.413						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1	3	3	0.413	0.411	0.416	SERVER	mget	0.207	494.7	1002.8	1569.1	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1	3	3	0.413	0.411	0.416	SERVER	mset	0.207	628.2	1152.6	1803.7	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8	3	3	0.344	0.340	0.348	SERVER	ALL	0.344						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8	3	3	0.344	0.340	0.348	SERVER	mget	0.172	5952.8	11253.5	14147.5	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8	3	3	0.344	0.340	0.348	SERVER	mset	0.172	5552.3	10922.5	13595.5	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8	3	3	1.527	1.493	1.534	SERVER	ALL	1.527						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8	3	3	1.527	1.493	1.534	SERVER	mget	0.763	1152.6	2431.1	3086.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8	3	3	1.527	1.493	1.534	SERVER	mset	0.763	1365.1	2739.4	3409.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1	3	3	2.043	2.037	2.054	SERVER	ALL	2.043						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1	3	3	2.043	2.037	2.054	SERVER	mget	1.021	89.4	168.9	221.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1	3	3	2.043	2.037	2.054	SERVER	mset	1.022	144.1	249.0	313.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8	3	3	3.672	3.646	3.739	SERVER	ALL	3.672						
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8	3	3	3.672	3.646	3.739	SERVER	mget	1.836	475.4	1022.9	1311.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-11-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8	3	3	3.672	3.646	3.739	SERVER	mset	1.836	574.4	1175.8	1493.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.497	1.491	1.498	LINE	ALL	1.497						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.497	1.491	1.498	LINE	mget	1.348	149.9	300.8	382.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.497	1.491	1.498	LINE	mset	0.150	239.3	385.8	452.4	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.347	634.5	1107.7	1311.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.039	660.2	1152.6	1478.2	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.346	5335.6	11479.7	14289.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	5442.9	11594.5	14431.9	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.522	LINE	ALL	1.518						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.522	LINE	mget	1.366	700.8	5076.7	6774.8	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.518	1.518	1.522	LINE	mset	0.152	781.9	5127.4	6911.0	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.720	2.676	2.754	SERVER	ALL	2.720						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.720	2.676	2.754	SERVER	mget	2.448	82.5	145.5	184.7	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.720	2.676	2.754	SERVER	mset	0.272	137.1	221.0	259.1	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.644	3.619	3.667	SERVER	ALL	3.644						
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.644	3.619	3.667	SERVER	mget	3.279	541.1	898.8	1033.1	0.0	0.0	0.0
+multikey/nic-tomokv-fix-91-rl	nic	C10	tomokv-1s	1.1.1+fix	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.644	3.619	3.667	SERVER	mset	0.364	609.7	992.8	1152.6	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=1	3	3	1.964	1.963	1.973	SERVER	ALL	1.964						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=1	3	3	1.964	1.963	1.973	SERVER	mget	0.982	120.4	135.7	144.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=1	3	3	1.964	1.963	1.973	SERVER	mset	0.982	122.9	133.0	144.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=1	3	3	0.870	0.869	0.876	SERVER	ALL	0.870						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=1	3	3	0.870	0.869	0.876	SERVER	mget	0.435	256.5	309.9	325.7	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=1	3	3	0.870	0.869	0.876	SERVER	mset	0.435	264.3	289.1	349.2	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=8	3	3	0.978	0.963	0.990	SERVER	ALL	0.978						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=8	3	3	0.978	0.963	0.990	SERVER	mget	0.489	1839.9	1992.4	4878.6	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=32,pipeline=8	3	3	0.978	0.963	0.990	SERVER	mset	0.489	1858.3	1972.6	4927.4	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.878	3.839	3.886	SERVER	ALL	3.878						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.878	3.839	3.886	SERVER	mget	1.939	466.1	504.7	552.0	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.878	3.839	3.886	SERVER	mset	1.939	470.7	504.7	563.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=1	3	3	1.111	1.078	1.195	SERVER	ALL	1.111						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=1	3	3	1.111	1.078	1.195	SERVER	mget	0.555	134.4	2032.4	2822.4	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=1	3	3	1.111	1.078	1.195	SERVER	mset	0.555	134.4	2052.7	2850.6	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	10.747	10.696	10.791	SERVER	ALL	10.747						
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	10.747	10.696	10.791	SERVER	mget	5.374	172.3	188.5	196.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-11	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	10.747	10.696	10.791	SERVER	mset	5.373	172.3	188.5	196.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.007	1.912	2.034	SERVER	ALL	2.007						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.007	1.912	2.034	SERVER	mget	1.806	120.4	151.4	186.6	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.007	1.912	2.034	SERVER	mset	0.201	122.9	154.4	190.3	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.974	0.968	0.990	SERVER	ALL	0.974						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.974	0.968	0.990	SERVER	mget	0.877	241.7	283.4	303.8	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.974	0.968	0.990	SERVER	mset	0.097	259.1	289.1	342.4	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.122	1.121	1.122	SERVER	ALL	1.122						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.122	1.121	1.122	SERVER	mget	1.009	1682.3	1803.7	4735.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.122	1.121	1.122	SERVER	mset	0.112	1699.1	1821.7	4735.1	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.454	4.439	4.472	SERVER	ALL	4.454						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.454	4.439	4.472	SERVER	mget	4.009	426.1	461.5	494.7	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.454	4.439	4.472	SERVER	mset	0.445	434.7	461.5	504.7	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.091	0.931	1.169	SERVER	ALL	1.091						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.091	0.931	1.169	SERVER	mget	0.982	134.4	2136.1	2766.8	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.091	0.931	1.169	SERVER	mset	0.109	134.4	2157.4	2766.8	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	11.490	11.454	11.503	SERVER	ALL	11.490						
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	11.490	11.454	11.503	SERVER	mget	10.341	167.2	181.1	190.3	0.0	0.0	0.0
+multikey-loopback/loop-garnet-91	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	11.490	11.454	11.503	SERVER	mset	1.149	167.2	182.9	190.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1	3	3	1.329	1.328	1.335	SERVER	ALL	1.329						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1	3	3	1.329	1.328	1.335	SERVER	mget	0.664	181.1	269.6	335.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1	3	3	1.329	1.328	1.335	SERVER	mset	0.664	182.9	286.2	367.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1	3	3	0.493	0.491	0.497	SERVER	ALL	0.493						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1	3	3	0.493	0.491	0.497	SERVER	mget	0.247	475.4	805.6	1569.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1	3	3	0.493	0.491	0.497	SERVER	mset	0.247	470.7	898.8	1616.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8	3	3	0.425	0.415	0.429	SERVER	ALL	0.425						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8	3	3	0.425	0.415	0.429	SERVER	mget	0.213	5127.4	9502.2	11479.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8	3	3	0.425	0.415	0.429	SERVER	mset	0.212	4119.4	8349.2	10187.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.492	1.490	1.517	SERVER	ALL	1.492						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.492	1.490	1.517	SERVER	mget	0.746	1449.1	2431.1	2794.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.492	1.490	1.517	SERVER	mset	0.746	1235.8	2245.0	2658.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1	3	3	2.159	2.151	2.174	SERVER	ALL	2.159						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1	3	3	2.159	2.151	2.174	SERVER	mget	1.079	113.5	172.3	198.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1	3	3	2.159	2.151	2.174	SERVER	mset	1.080	116.9	200.0	259.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	2.911	2.903	2.916	SERVER	ALL	2.911						
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	2.911	2.903	2.916	SERVER	mget	1.456	707.9	1248.1	1507.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-11	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	2.911	2.903	2.916	SERVER	mset	1.456	666.8	1273.2	1553.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.437	1.432	1.440	SERVER	ALL	1.437						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.437	1.432	1.440	SERVER	mget	1.293	172.3	254.0	300.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.437	1.432	1.440	SERVER	mset	0.144	172.3	254.0	309.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.538	0.537	0.539	SERVER	ALL	0.538						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.538	0.537	0.539	SERVER	mget	0.484	456.9	647.2	1273.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.538	0.537	0.539	SERVER	mset	0.054	439.1	714.9	1298.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.523	0.519	0.527	SERVER	ALL	0.523						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.523	0.519	0.527	SERVER	mget	0.470	3958.6	5893.8	6707.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.523	0.519	0.527	SERVER	mset	0.052	3409.8	5335.6	6072.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.463	1.460	1.468	SERVER	ALL	1.463						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.463	1.460	1.468	SERVER	mget	1.317	1420.5	1785.8	1914.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.463	1.460	1.468	SERVER	mset	0.146	1248.1	1616.7	1750.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.464	2.451	2.466	SERVER	ALL	2.464						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.464	2.451	2.466	SERVER	mget	2.218	101.7	156.0	179.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.464	2.451	2.466	SERVER	mset	0.246	102.7	157.6	182.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.560	2.552	2.564	SERVER	ALL	2.560						
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.560	2.552	2.564	SERVER	mget	2.304	813.7	983.0	1033.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-91	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.560	2.552	2.564	SERVER	mset	0.256	722.1	926.0	992.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1	3	3	1.478	1.477	1.485	SERVER	ALL	1.478						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1	3	3	1.478	1.477	1.485	SERVER	mget	0.739	165.6	234.6	269.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1	3	3	1.478	1.477	1.485	SERVER	mset	0.739	163.9	232.2	275.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1	3	3	0.559	0.558	0.562	SERVER	ALL	0.559						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1	3	3	0.559	0.558	0.562	SERVER	mget	0.279	421.9	603.7	1392.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1	3	3	0.559	0.558	0.562	SERVER	mset	0.279	413.6	666.8	1406.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8	3	3	0.516	0.514	0.519	SERVER	ALL	0.516						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8	3	3	0.516	0.514	0.519	SERVER	mget	0.258	2850.6	7634.0	9315.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8	3	3	0.516	0.514	0.519	SERVER	mset	0.258	4329.5	8349.2	10392.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	2.089	2.074	2.096	SERVER	ALL	2.089						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	2.089	2.074	2.096	SERVER	mget	1.045	838.3	1839.9	2136.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	2.089	2.074	2.096	SERVER	mset	1.045	846.7	1895.7	2179.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1	3	3	2.546	2.527	2.549	SERVER	ALL	2.546						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1	3	3	2.546	2.527	2.549	SERVER	mget	1.273	98.7	148.4	172.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1	3	3	2.546	2.527	2.549	SERVER	mset	1.273	97.7	146.9	170.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.321	5.304	5.330	SERVER	ALL	5.321						
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.321	5.304	5.330	SERVER	mget	2.660	367.1	597.7	781.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-11	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.321	5.304	5.330	SERVER	mset	2.660	370.7	615.8	821.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.500	1.497	1.505	SERVER	ALL	1.500						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.500	1.497	1.505	SERVER	mget	1.350	165.6	236.9	275.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.500	1.497	1.505	SERVER	mset	0.150	163.9	234.6	277.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.566	0.565	0.569	SERVER	ALL	0.566						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.566	0.565	0.569	SERVER	mget	0.510	434.7	591.8	1223.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.566	0.565	0.569	SERVER	mset	0.057	413.6	653.7	1223.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.471	0.470	0.472	SERVER	ALL	0.471						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.471	0.470	0.472	SERVER	mget	0.424	3655.7	8775.1	11827.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.471	0.470	0.472	SERVER	mset	0.047	4160.5	10289.5	12807.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.137	2.127	2.169	SERVER	ALL	2.137						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.137	2.127	2.169	SERVER	mget	1.923	907.8	1682.3	2073.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.137	2.127	2.169	SERVER	mset	0.214	907.8	1914.6	2245.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.520	2.520	2.533	SERVER	ALL	2.520						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.520	2.520	2.533	SERVER	mget	2.268	98.7	154.4	177.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.520	2.520	2.533	SERVER	mset	0.252	98.7	152.9	177.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.215	5.205	5.252	SERVER	ALL	5.215						
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.215	5.205	5.252	SERVER	mget	4.693	378.2	597.7	744.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-91	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.215	5.205	5.252	SERVER	mset	0.521	385.8	597.7	744.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.759	1.755	1.764	SERVER	ALL	1.759						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.759	1.755	1.764	SERVER	mget	0.880	87.6	157.6	182.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.759	1.755	1.764	SERVER	mset	0.880	182.9	269.6	306.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.685	0.684	0.704	SERVER	ALL	0.685						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.685	0.684	0.704	SERVER	mget	0.342	256.5	401.4	466.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.685	0.684	0.704	SERVER	mset	0.342	421.9	666.8	774.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.492	0.492	0.493	SERVER	ALL	0.492						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.492	0.492	0.493	SERVER	mget	0.246	3212.1	7944.0	9986.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.492	0.492	0.493	SERVER	mset	0.246	4416.5	8775.1	10814.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.334	2.325	2.356	SERVER	ALL	2.334						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.334	2.325	2.356	SERVER	mget	1.167	781.9	1406.4	1616.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.334	2.325	2.356	SERVER	mset	1.167	898.8	1538.2	1768.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.822	2.817	2.823	SERVER	ALL	2.822						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.822	2.817	2.823	SERVER	mget	1.411	57.7	102.7	119.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.822	2.817	2.823	SERVER	mset	1.411	114.6	181.1	204.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	5.005	5.001	5.011	SERVER	ALL	5.005						
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	5.005	5.001	5.011	SERVER	mget	2.503	370.7	687.0	781.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-11	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	5.005	5.001	5.011	SERVER	mset	2.503	413.6	751.4	855.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.321	2.318	2.331	SERVER	ALL	2.321						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.321	2.318	2.331	SERVER	mget	2.088	91.1	152.9	175.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.321	2.318	2.331	SERVER	mset	0.232	200.0	286.2	322.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.977	0.961	0.983	SERVER	ALL	0.977						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.977	0.961	0.983	SERVER	mget	0.879	232.2	339.0	374.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.977	0.961	0.983	SERVER	mset	0.098	389.6	591.8	666.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.613	0.611	0.614	SERVER	ALL	0.613						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.613	0.611	0.614	SERVER	mget	0.552	3212.1	6319.0	9222.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.613	0.611	0.614	SERVER	mset	0.061	3729.2	7865.4	10496.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.610	2.607	2.611	SERVER	ALL	2.610						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.610	2.607	2.611	SERVER	mget	2.349	781.9	973.3	1022.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.610	2.607	2.611	SERVER	mset	0.261	855.2	1064.4	1118.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.333	3.329	3.337	SERVER	ALL	3.333						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.333	3.329	3.337	SERVER	mget	3.000	66.3	104.8	125.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.333	3.329	3.337	SERVER	mset	0.333	135.7	210.3	234.6	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.038	4.026	4.041	SERVER	ALL	4.038						
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.038	4.026	4.041	SERVER	mget	3.634	509.7	634.5	666.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-a0-rl-91	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.038	4.026	4.041	SERVER	mset	0.404	552.0	693.9	722.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1	3	3	1.410	1.409	1.420	SERVER	ALL	1.410						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1	3	3	1.410	1.409	1.420	SERVER	mget	0.705	111.2	283.4	342.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1	3	3	1.410	1.409	1.420	SERVER	mset	0.705	223.2	342.4	409.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1	3	3	0.468	0.451	0.470	SERVER	ALL	0.468						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1	3	3	0.468	0.451	0.470	SERVER	mget	0.234	434.7	863.7	1311.8	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1	3	3	0.468	0.451	0.470	SERVER	mset	0.234	563.1	992.8	1569.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8	3	3	0.382	0.377	0.385	SERVER	ALL	0.382						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8	3	3	0.382	0.377	0.385	SERVER	mget	0.191	5442.9	10392.4	12807.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8	3	3	0.382	0.377	0.385	SERVER	mset	0.191	4927.4	9790.1	12185.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8	3	3	1.619	1.595	1.648	SERVER	ALL	1.619						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8	3	3	1.619	1.595	1.648	SERVER	mget	0.810	1085.8	2313.1	2794.4	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8	3	3	1.619	1.595	1.648	SERVER	mset	0.810	1260.6	2606.4	3117.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1	3	3	2.429	2.415	2.430	SERVER	ALL	2.429						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1	3	3	2.429	2.415	2.430	SERVER	mget	1.214	67.0	133.0	188.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1	3	3	2.429	2.415	2.430	SERVER	mset	1.215	131.7	227.7	294.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8	3	3	4.050	4.009	4.072	SERVER	ALL	4.050						
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8	3	3	4.050	4.009	4.072	SERVER	mget	2.025	434.7	926.0	1164.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-11	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8	3	3	4.050	4.009	4.072	SERVER	mset	2.025	525.2	1064.4	1324.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.050	2.043	2.063	SERVER	ALL	2.050						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.050	2.043	2.063	SERVER	mget	1.845	101.7	244.1	306.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.050	2.043	2.063	SERVER	mset	0.205	221.0	316.2	356.3	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.731	0.721	0.740	SERVER	ALL	0.731						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.731	0.721	0.740	SERVER	mget	0.658	292.0	647.2	781.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.731	0.721	0.740	SERVER	mset	0.073	475.4	751.4	1478.2	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.572	0.570	0.576	SERVER	ALL	0.572						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.572	0.570	0.576	SERVER	mget	0.514	3478.3	6319.0	7787.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.572	0.570	0.576	SERVER	mset	0.057	3766.5	6641.3	8103.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.115	2.113	2.122	SERVER	ALL	2.115						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.115	2.113	2.122	SERVER	mget	1.904	1002.8	1434.7	1616.7	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.115	2.113	2.122	SERVER	mset	0.212	1118.7	1584.8	1768.1	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.145	3.137	3.148	SERVER	ALL	3.145						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.145	3.137	3.148	SERVER	mget	2.830	69.7	116.9	182.9	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	3.145	3.137	3.148	SERVER	mset	0.314	144.1	223.2	251.5	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.758	3.756	3.764	SERVER	ALL	3.758						
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.758	3.756	3.764	SERVER	mget	3.382	552.0	687.0	744.0	0.0	0.0	0.0
+multikey-loopback/loop-tomokv-rl-91	loopback	C10	tomokv-1s	1.1.2	1	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.758	3.756	3.764	SERVER	mset	0.376	603.7	781.9	846.7	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1	3	3	0.885	0.884	0.887	SERVER	ALL	0.885						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1	3	3	0.885	0.884	0.887	SERVER	mget	0.442	227.7	339.0	389.6	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1	3	3	0.885	0.884	0.887	SERVER	mset	0.442	329.0	456.9	514.8	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1	3	3	0.346	0.344	0.347	SERVER	ALL	0.346						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1	3	3	0.346	0.344	0.347	SERVER	mget	0.173	580.1	872.4	1085.8	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1	3	3	0.346	0.344	0.347	SERVER	mset	0.173	830.0	1141.2	1365.1	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8	3	3	0.301	0.301	0.302	SERVER	ALL	0.301						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8	3	3	0.301	0.301	0.302	SERVER	mget	0.151	6072.4	10814.4	13065.0	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8	3	3	0.301	0.301	0.302	SERVER	mset	0.150	6510.5	11253.5	13595.5	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.082	1.081	1.083	SERVER	ALL	1.082						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.082	1.081	1.083	SERVER	mget	0.541	1768.1	2383.2	2739.4	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.082	1.081	1.083	SERVER	mset	0.541	1895.7	2529.8	2879.1	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1	3	3	1.699	1.699	1.699	SERVER	ALL	1.699						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1	3	3	1.699	1.699	1.699	SERVER	mget	0.850	122.9	190.3	218.8	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1	3	3	1.699	1.699	1.699	SERVER	mset	0.850	170.6	249.0	280.6	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.673	2.671	2.685	SERVER	ALL	2.673						
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.673	2.671	2.685	SERVER	mget	1.337	722.1	963.6	1053.9	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-11	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.673	2.671	2.685	SERVER	mset	1.337	766.5	1012.8	1107.7	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.929	0.929	0.935	SERVER	ALL	0.929						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.929	0.929	0.935	SERVER	mget	0.837	256.5	374.4	426.1	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.929	0.929	0.935	SERVER	mset	0.093	374.4	504.7	563.1	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.365	0.365	0.366	SERVER	ALL	0.365						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.365	0.365	0.366	SERVER	mget	0.329	653.7	907.8	1043.5	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.365	0.365	0.366	SERVER	mset	0.037	926.0	1223.5	1378.7	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.334	0.332	0.338	SERVER	ALL	0.334						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.334	0.332	0.338	SERVER	mget	0.301	5497.3	11479.7	14721.9	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.334	0.332	0.338	SERVER	mset	0.033	6012.3	12065.3	15319.7	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.143	1.137	1.144	SERVER	ALL	1.143						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.143	1.137	1.144	SERVER	mget	1.028	1733.3	2267.5	2529.8	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.143	1.137	1.144	SERVER	mset	0.114	1876.9	2431.1	2712.3	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.765	1.752	1.766	SERVER	ALL	1.765						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.765	1.752	1.766	SERVER	mget	1.588	135.7	214.5	244.1	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.765	1.752	1.766	SERVER	mset	0.176	194.2	280.6	313.0	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.840	2.840	2.851	SERVER	ALL	2.840						
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.840	2.840	2.851	SERVER	mget	2.556	700.8	916.9	1012.8	0.0	0.0	0.0
+multikey-loopback/loop-dragonfly-91	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.840	2.840	2.851	SERVER	mset	0.284	758.9	983.0	1075.1	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.409	1.403	1.413	SERVER	ALL	1.409						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.409	1.403	1.413	SERVER	mget	0.704	124.1	218.8	267.0	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1	3	3	1.409	1.403	1.413	SERVER	mset	0.704	212.4	335.6	401.4	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.578	0.575	0.579	LINE	ALL	0.578						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.578	0.575	0.579	LINE	mget	0.289	280.6	552.0	714.9	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1	3	3	0.578	0.575	0.579	LINE	mset	0.289	509.7	881.1	1064.4	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.432	0.423	0.436	SERVER	ALL	0.432						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.432	0.423	0.436	SERVER	mget	0.216	3692.3	9131.4	11594.5	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8	3	3	0.432	0.423	0.436	SERVER	mset	0.216	4976.6	10086.8	12555.2	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.996	1.987	2.005	SERVER	ALL	1.996						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.996	1.987	2.005	SERVER	mget	0.998	907.8	1733.3	2094.0	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.996	1.987	2.005	SERVER	mset	0.998	1033.1	1895.7	2290.2	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.329	2.326	2.339	SERVER	ALL	2.329						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.329	2.326	2.339	SERVER	mget	1.164	78.5	135.7	163.9	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1	3	3	2.329	2.326	2.339	SERVER	mset	1.164	126.6	206.1	241.7	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	4.483	4.445	4.502	SERVER	ALL	4.483						
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	4.483	4.445	4.502	SERVER	mget	2.241	405.5	805.6	963.6	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-11	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	4.483	4.445	4.502	SERVER	mset	2.241	456.9	872.4	1043.5	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.499	1.499	1.499	LINE	ALL	1.499						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.499	1.499	1.499	LINE	mget	1.349	149.9	300.8	367.1	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=1,c10mix=[0.9, 0.1]	3	3	1.499	1.499	1.499	LINE	mset	0.150	223.2	385.8	456.9	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.347	640.8	1107.7	1286.0	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=1,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.039	647.2	1129.9	1298.8	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	ALL	0.385						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mget	0.346	5076.7	10496.4	12807.5	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=32,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.385	0.385	0.385	LINE	mset	0.038	5230.5	10496.4	12935.6	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.519	1.517	1.520	LINE	ALL	1.519						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.519	1.517	1.520	LINE	mget	1.367	1211.4	3842.2	5389.0	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.519	1.517	1.520	LINE	mset	0.152	1223.5	3880.6	5552.3	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.811	2.809	2.816	SERVER	ALL	2.811						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.811	2.809	2.816	SERVER	mget	2.530	79.3	139.8	168.9	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=1,c10mix=[0.9, 0.1]	3	3	2.811	2.809	2.816	SERVER	mset	0.281	131.7	214.5	254.0	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.831	3.773	3.842	SERVER	ALL	3.831						
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.831	3.773	3.842	SERVER	mget	3.448	520.0	872.4	1012.8	0.0	0.0	0.0
+multikey/nic-tomokv-a0-rl-91	nic	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.831	3.773	3.842	SERVER	mset	0.383	574.4	944.6	1096.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.648	1.643	1.659	SERVER	ALL	1.648						
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.648	1.643	1.659	SERVER	mget	0.824	1187.6	1553.6	1682.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.648	1.643	1.659	SERVER	mset	0.824	1260.6	1632.8	1768.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.652	0.651	0.654	SERVER	ALL	0.652						
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.652	0.651	0.654	SERVER	mget	0.326	2966.4	3880.6	4202.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c16	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.652	0.651	0.654	SERVER	mset	0.326	3180.3	4119.4	4460.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.661	2.644	2.663	SERVER	ALL	2.661						
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.661	2.644	2.663	SERVER	mget	1.331	729.3	963.6	1053.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	2.661	2.644	2.663	SERVER	mset	1.331	774.2	1012.8	1118.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.072	1.071	1.073	SERVER	ALL	1.072						
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.072	1.071	1.073	SERVER	mget	0.536	1785.8	2407.0	2739.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c32	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.072	1.071	1.073	SERVER	mset	0.536	1914.6	2529.8	2879.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	0.678	0.677	0.678	SERVER	ALL	0.678						
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	0.678	0.677	0.678	SERVER	mget	0.339	2907.9	4286.6	4927.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	0.678	0.677	0.678	SERVER	mset	0.339	3086.8	4505.3	5178.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.251	0.249	0.251	SERVER	ALL	0.251						
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.251	0.249	0.251	SERVER	mget	0.125	7634.0	12307.8	14289.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c4	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.251	0.249	0.251	SERVER	mset	0.125	8184.7	12807.5	14721.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	4.174	4.165	4.182	SERVER	ALL	4.174						
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	4.174	4.165	4.182	SERVER	mget	2.087	452.4	628.2	954.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	4.174	4.165	4.182	SERVER	mset	2.087	480.2	660.2	1012.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.437	1.429	1.466	SERVER	ALL	1.437						
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.437	1.429	1.466	SERVER	mget	0.718	1286.0	2136.1	5076.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c64	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	1.437	1.429	1.466	SERVER	mset	0.718	1378.7	2245.0	5178.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.294	1.287	1.297	SERVER	ALL	1.294						
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.294	1.287	1.297	SERVER	mget	0.647	1507.9	2012.3	2200.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=2,pipeline=8	3	3	1.294	1.287	1.297	SERVER	mset	0.647	1616.7	2136.1	2313.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.470	0.466	0.472	SERVER	ALL	0.470						
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.470	0.466	0.472	SERVER	mget	0.235	4119.4	5607.8	6382.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-dragonfly-c8	loopback	C10	dragonfly		0	1	0	k=8,pipeline=8	3	3	0.470	0.466	0.472	SERVER	mset	0.235	4416.5	5952.8	6707.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	6.178	6.090	6.183	SERVER	ALL	6.178						
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	6.178	6.090	6.183	SERVER	mget	3.089	313.0	329.0	356.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	6.178	6.090	6.183	SERVER	mset	3.089	313.0	329.0	356.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	2.682	2.671	2.690	SERVER	ALL	2.682						
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	2.682	2.671	2.690	SERVER	mget	1.341	700.8	736.6	1858.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	2.682	2.671	2.690	SERVER	mset	1.341	707.9	736.6	2966.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	1.680	1.623	1.687	SERVER	ALL	1.680						
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	1.680	1.623	1.687	SERVER	mget	0.840	1199.4	1273.2	1324.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	1.680	1.623	1.687	SERVER	mset	0.840	1199.4	1273.2	1324.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	0.842	0.831	0.849	SERVER	ALL	0.842						
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	0.842	0.831	0.849	SERVER	mget	0.421	2383.2	2431.1	2479.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	0.842	0.831	0.849	SERVER	mset	0.421	2383.2	2431.1	2479.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	12.706	12.702	12.722	SERVER	ALL	12.706						
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	12.706	12.702	12.722	SERVER	mget	6.353	142.6	200.0	249.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	12.706	12.702	12.722	SERVER	mset	6.353	142.6	200.0	251.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.876	3.775	3.933	SERVER	ALL	3.876						
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.876	3.775	3.933	SERVER	mget	1.938	405.5	2996.0	8103.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	3.876	3.775	3.933	SERVER	mset	1.938	409.5	3026.0	8184.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	3.427	3.414	3.427	SERVER	ALL	3.427						
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	3.427	3.414	3.427	SERVER	mget	1.713	574.4	666.8	687.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8	3	3	3.427	3.414	3.427	SERVER	mset	1.714	574.4	666.8	687.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	1.654	1.648	1.655	SERVER	ALL	1.654						
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	1.654	1.648	1.655	SERVER	mget	0.827	1175.8	1273.2	1324.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8	3	3	1.654	1.648	1.655	SERVER	mset	0.827	1175.8	1273.2	1324.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.749	6.679	6.771	SERVER	ALL	6.749						
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.749	6.679	6.771	SERVER	mget	6.074	292.0	309.9	319.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	6.749	6.679	6.771	SERVER	mset	0.675	292.0	309.9	319.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.287	3.284	3.306	SERVER	ALL	3.287						
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.287	3.284	3.306	SERVER	mget	2.958	591.8	622.0	729.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c16	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.287	3.284	3.306	SERVER	mset	0.329	591.8	622.0	872.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.827	1.781	1.851	SERVER	ALL	1.827						
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.827	1.781	1.851	SERVER	mget	1.644	1118.7	1164.2	1211.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.827	1.781	1.851	SERVER	mset	0.183	1118.7	1164.2	1211.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.026	1.025	1.038	SERVER	ALL	1.026						
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.026	1.025	1.038	SERVER	mget	0.923	1972.6	2012.3	2052.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c4	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.026	1.025	1.038	SERVER	mset	0.103	1972.6	2012.3	2052.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	13.477	13.029	13.608	SERVER	ALL	13.477						
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	13.477	13.029	13.608	SERVER	mget	12.129	139.8	204.1	322.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	13.477	13.029	13.608	SERVER	mset	1.348	139.8	206.1	325.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.401	4.389	4.404	SERVER	ALL	4.401						
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.401	4.389	4.404	SERVER	mget	3.961	385.8	2290.2	7191.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c64	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	4.401	4.389	4.404	SERVER	mset	0.440	393.5	2359.6	7263.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.798	3.791	3.835	SERVER	ALL	3.798						
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.798	3.791	3.835	SERVER	mget	3.418	520.0	615.8	640.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.798	3.791	3.835	SERVER	mset	0.380	520.0	615.8	640.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.102	2.089	2.103	SERVER	ALL	2.102						
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.102	2.089	2.103	SERVER	mget	1.892	944.6	1012.8	1064.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-garnet-m91-c8	loopback	C10	garnet		0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.102	2.089	2.103	SERVER	mset	0.210	944.6	1022.9	1064.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	3.258	3.241	3.261	SERVER	ALL	3.258						
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	3.258	3.241	3.261	SERVER	mget	1.629	580.1	1096.7	1420.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	3.258	3.241	3.261	SERVER	mset	1.629	580.1	1129.9	1493.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.448	1.444	1.453	SERVER	ALL	1.448						
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.448	1.444	1.453	SERVER	mget	0.724	1223.5	2794.4	3180.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.448	1.444	1.453	SERVER	mset	0.724	1248.1	2850.6	3244.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	1.315	1.282	1.316	SERVER	ALL	1.315						
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	1.315	1.282	1.316	SERVER	mget	0.657	1493.0	2822.4	3655.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	1.315	1.282	1.316	SERVER	mset	0.657	1493.0	2907.9	3804.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	0.592	0.586	0.594	SERVER	ALL	0.592						
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	0.592	0.586	0.594	SERVER	mget	0.296	2504.7	7409.5	9222.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	0.592	0.586	0.594	SERVER	mset	0.296	2606.4	8349.2	9315.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.530	5.516	5.555	SERVER	ALL	5.530						
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.530	5.516	5.555	SERVER	mget	2.765	352.7	597.7	774.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	5.530	5.516	5.555	SERVER	mset	2.765	352.7	603.7	805.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.877	1.872	1.880	SERVER	ALL	1.877						
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.877	1.872	1.880	SERVER	mget	0.938	935.3	2529.8	3086.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.877	1.872	1.880	SERVER	mset	0.939	963.6	2658.8	3148.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	2.450	2.446	2.476	SERVER	ALL	2.450						
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	2.450	2.446	2.476	SERVER	mget	1.225	797.6	1553.6	1914.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8	3	3	2.450	2.446	2.476	SERVER	mset	1.225	797.6	1584.8	2012.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.063	1.057	1.063	SERVER	ALL	1.063						
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.063	1.057	1.063	SERVER	mget	0.532	1649.2	4286.6	4927.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8	3	3	1.063	1.057	1.063	SERVER	mset	0.532	1768.1	4460.7	5076.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.183	3.154	3.188	SERVER	ALL	3.183						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.183	3.154	3.188	SERVER	mget	2.865	622.0	1033.1	1311.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.183	3.154	3.188	SERVER	mset	0.318	622.0	1033.1	1311.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.451	1.449	1.456	SERVER	ALL	1.451						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.451	1.449	1.456	SERVER	mget	1.306	1338.2	2712.3	3548.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.451	1.449	1.456	SERVER	mset	0.145	1420.5	3244.3	3919.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.295	1.278	1.319	SERVER	ALL	1.295						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.295	1.278	1.319	SERVER	mget	1.166	1523.0	2407.0	3026.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.295	1.278	1.319	SERVER	mset	0.130	1523.0	2407.0	3026.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.592	0.583	0.598	SERVER	ALL	0.592						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.592	0.583	0.598	SERVER	mget	0.533	2907.9	7263.5	9790.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.592	0.583	0.598	SERVER	mset	0.059	3086.8	9315.0	10289.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.733	5.730	5.816	SERVER	ALL	5.733						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.733	5.730	5.816	SERVER	mget	5.159	342.4	574.4	693.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	5.733	5.730	5.816	SERVER	mset	0.573	342.4	574.4	693.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.899	1.878	1.910	SERVER	ALL	1.899						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.899	1.878	1.910	SERVER	mget	1.709	944.6	2222.8	3212.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.899	1.878	1.910	SERVER	mset	0.190	954.1	2632.5	3443.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.340	2.325	2.341	SERVER	ALL	2.340						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.340	2.325	2.341	SERVER	mget	2.106	872.4	1378.7	1803.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	2.340	2.325	2.341	SERVER	mset	0.234	863.7	1378.7	1803.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.009	1.001	1.015	SERVER	ALL	1.009						
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.009	1.001	1.015	SERVER	mget	0.908	1803.7	4460.7	5663.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	0	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.009	1.001	1.015	SERVER	mset	0.101	1821.7	5230.5	6382.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	2.783	2.783	2.791	SERVER	ALL	2.783						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	2.783	2.783	2.791	SERVER	mget	1.392	680.2	1273.2	1449.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	2.783	2.783	2.791	SERVER	mset	1.392	744.0	1378.7	1569.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.422	1.406	1.424	SERVER	ALL	1.422						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.422	1.406	1.424	SERVER	mget	0.711	1298.8	2359.6	2685.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c16	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	1.422	1.406	1.424	SERVER	mset	0.711	1507.9	2580.6	2907.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	0.778	0.769	0.779	SERVER	ALL	0.778						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	0.778	0.769	0.779	SERVER	mget	0.389	3026.0	4595.8	6774.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	0.778	0.769	0.779	SERVER	mset	0.389	3309.5	4782.4	7263.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.425	0.410	0.428	SERVER	ALL	0.425						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.425	0.410	0.428	SERVER	mget	0.212	4688.2	9888.0	10601.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c4	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.425	0.410	0.428	SERVER	mset	0.213	4976.6	10187.7	10814.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	6.219	6.186	6.230	SERVER	ALL	6.219						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	6.219	6.186	6.230	SERVER	mget	3.110	292.0	557.5	653.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	6.219	6.186	6.230	SERVER	mset	3.109	332.3	609.7	707.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.395	2.386	2.397	SERVER	ALL	2.395						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.395	2.386	2.397	SERVER	mget	1.198	700.8	1733.3	2073.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c64	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	2.395	2.386	2.397	SERVER	mset	1.198	821.8	1895.7	2245.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	1.658	1.639	1.661	SERVER	ALL	1.658						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	1.658	1.639	1.661	SERVER	mget	0.829	1152.6	2136.1	2455.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=2,pipeline=8	3	3	1.658	1.639	1.661	SERVER	mset	0.829	1248.1	2336.2	2632.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.764	0.759	0.774	SERVER	ALL	0.764						
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.764	0.759	0.774	SERVER	mget	0.382	2712.3	5607.8	6319.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-a0-rl-c8	loopback	C10	tomokv-1s	1.1.2	1	0	0	k=8,pipeline=8	3	3	0.764	0.759	0.774	SERVER	mset	0.382	2822.4	6133.2	6575.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.680	1.672	1.685	SERVER	ALL	1.680						
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.680	1.672	1.685	SERVER	mget	0.840	1351.6	2222.8	2479.9	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.680	1.672	1.685	SERVER	mset	0.840	1085.8	1953.1	2200.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.887	0.823	0.891	SERVER	ALL	0.887						
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.887	0.823	0.891	SERVER	mget	0.443	2555.1	4286.6	4830.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.887	0.823	0.891	SERVER	mset	0.443	2012.3	3729.2	4244.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	0.563	0.502	0.565	SERVER	ALL	0.563						
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	0.563	0.502	0.565	SERVER	mget	0.282	3842.2	6774.8	7634.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	0.563	0.502	0.565	SERVER	mset	0.282	2907.9	5835.5	6707.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.335	0.334	0.336	SERVER	ALL	0.335						
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.335	0.334	0.336	SERVER	mget	0.168	6842.6	11253.5	12555.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.335	0.334	0.336	SERVER	mset	0.168	5178.7	9597.2	11031.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	3.931	3.896	3.980	SERVER	ALL	3.931						
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	3.931	3.896	3.980	SERVER	mget	1.965	385.8	1324.9	1785.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	3.931	3.896	3.980	SERVER	mset	1.965	499.7	1507.9	1992.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.681	1.679	1.691	SERVER	ALL	1.681						
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.681	1.679	1.691	SERVER	mget	0.840	983.0	2966.4	4119.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	1.681	1.679	1.691	SERVER	mset	0.840	1085.8	3309.5	4505.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.124	1.123	1.125	SERVER	ALL	1.124						
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.124	1.123	1.125	SERVER	mget	0.562	1953.1	3376.0	3766.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8	3	3	1.124	1.123	1.125	SERVER	mset	0.562	1493.0	2907.9	3309.5	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.633	0.629	0.640	SERVER	ALL	0.633						
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.633	0.629	0.640	SERVER	mget	0.316	3583.7	6012.3	6707.7	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8	3	3	0.633	0.629	0.640	SERVER	mset	0.317	2794.4	5178.7	5893.8	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.346	1.339	1.346	SERVER	ALL	1.346						
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.346	1.339	1.346	SERVER	mget	1.211	1553.6	1839.9	1914.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.346	1.339	1.346	SERVER	mset	0.135	1351.6	1632.8	1699.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.817	0.820	SERVER	ALL	0.819						
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.817	0.820	SERVER	mget	0.737	2555.1	3056.2	3212.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c16	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.817	0.820	SERVER	mset	0.082	2200.8	2685.4	2822.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.409	0.407	0.410	SERVER	ALL	0.409						
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.409	0.407	0.410	SERVER	mget	0.368	5076.7	5952.8	6072.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.409	0.407	0.410	SERVER	mset	0.041	4372.8	5230.5	5335.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.275	0.275	0.276	SERVER	ALL	0.275						
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.275	0.275	0.276	SERVER	mget	0.248	7483.6	8602.2	8775.1	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c4	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.275	0.275	0.276	SERVER	mset	0.027	6382.2	7558.5	7710.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.857	3.848	3.880	SERVER	ALL	3.857						
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.857	3.848	3.880	SERVER	mget	3.471	535.7	707.9	797.6	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	3.857	3.848	3.880	SERVER	mset	0.386	494.7	744.0	855.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.647	1.643	1.654	SERVER	ALL	1.647						
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.647	1.643	1.654	SERVER	mget	1.482	1187.6	1992.4	2996.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c64	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	1.647	1.643	1.654	SERVER	mset	0.165	1096.7	1933.8	2996.0	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.818	0.821	SERVER	ALL	0.819						
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.818	0.821	SERVER	mget	0.737	2529.8	2966.4	3056.2	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=2,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.819	0.818	0.821	SERVER	mset	0.082	2179.0	2606.4	2685.4	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.548	0.544	0.548	SERVER	ALL	0.548						
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.548	0.544	0.548	SERVER	mget	0.493	3804.2	4372.8	4505.3	0.0	0.0	0.0
+multikey-cores-loopback/mkcores-tomokv-m91-c8	loopback	C10	tomokv-1s	1.1.2	0	1	0	k=8,pipeline=8,c10mix=[0.9, 0.1]	3	3	0.548	0.544	0.548	SERVER	mset	0.055	3276.7	3842.2	3958.6	0.0	0.0	0.0
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=16	10	10	1.408	1.400	1.429	SERVER	ALL	1.408						
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=16	10	10	1.408	1.400	1.429	SERVER	oracle_read	0.704	2780.6	7300.6	8731.7	0.0	0.0	0.0
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=16	10	10	1.408	1.400	1.429	SERVER	oracle_write	0.704	2580.6	6775.2	8184.7	0.0	0.0	0.0
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=1	10	10	1.077	1.063	1.112	SERVER	ALL	1.077						
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=1	10	10	1.077	1.063	1.112	SERVER	oracle_read	0.539	213.4	434.7	536.0	0.0	0.0	0.0
+B-main	nic	C12	tomokv-1s	1.1	0	1	0	pipeline=1	10	10	1.077	1.063	1.112	SERVER	oracle_write	0.539	214.5	445.7	568.9	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=1	5	5	1.045	1.022	1.056	SERVER	ALL	1.045						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=1	5	5	1.045	1.022	1.056	SERVER	mget	0.522	221.0	530.4	714.9	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=1	5	5	1.045	1.022	1.056	SERVER	mset	0.522	221.0	470.7	609.7	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=1	5	5	1.799	1.752	1.808	SERVER	ALL	1.799						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=1	5	5	1.799	1.752	1.808	SERVER	mget	0.900	130.4	272.3	359.8	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=1	5	5	1.799	1.752	1.808	SERVER	mset	0.899	133.0	272.3	352.7	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=8	5	5	0.385	0.380	0.390	SERVER	ALL	0.385						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=8	5	5	0.385	0.380	0.390	SERVER	mget	0.192	5442.9	14007.4	17091.7	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=8	5	5	0.385	0.380	0.390	SERVER	mset	0.192	4286.6	11945.8	15017.8	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=1	5	5	0.415	0.413	0.419	SERVER	ALL	0.415						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=1	5	5	0.415	0.413	0.419	SERVER	mget	0.208	535.7	1351.6	1953.1	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=32,pipeline=1	5	5	0.415	0.413	0.419	SERVER	mset	0.208	535.7	1365.1	1953.1	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=8	5	5	1.327	1.274	1.332	SERVER	ALL	1.327						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=8	5	5	1.327	1.274	1.332	SERVER	mget	0.664	1538.2	4505.3	5663.9	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=8,pipeline=8	5	5	1.327	1.274	1.332	SERVER	mset	0.664	1298.8	3919.4	5026.4	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=8	5	5	2.673	2.651	2.690	SERVER	ALL	2.673						
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=8	5	5	2.673	2.651	2.690	SERVER	mget	1.336	714.9	2052.7	2529.8	0.0	0.0	0.0
+B-main	nic	C10	tomokv-1s	1.1	0	1	0	k=2,pipeline=8	5	5	2.673	2.651	2.690	SERVER	mset	1.337	666.8	1895.7	2336.2	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=8	5	5	1.013	1.004	1.031	SERVER	ALL	1.013						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=8	5	5	1.013	1.004	1.031	SERVER	mget	0.506	1876.9	2580.6	3276.7	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=8	5	5	1.013	1.004	1.031	SERVER	mset	0.507	2012.3	2739.4	3478.3	0.0	0.0	0.0
+A-main	nic	C12	garnet		0	1	0	pipeline=1	10	10	1.614	1.566	1.634	SERVER	ALL	1.614						
+A-main	nic	C12	garnet		0	1	0	pipeline=1	10	10	1.614	1.566	1.634	SERVER	oracle_read	0.806	145.5	171.5	188.5	0.0	0.0	0.0
+A-main	nic	C12	garnet		0	1	0	pipeline=1	10	10	1.614	1.566	1.634	SERVER	oracle_write	0.808	146.9	174.0	192.2	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=1	5	5	1.621	1.607	1.624	SERVER	ALL	1.621						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=1	5	5	1.621	1.607	1.624	SERVER	mget	0.811	129.1	218.8	259.1	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=1	5	5	1.621	1.607	1.624	SERVER	mset	0.811	172.3	280.6	329.0	0.0	0.0	0.0
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=16	10	10	1.179	1.141	1.190	SERVER	ALL	1.179						
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=16	10	10	1.179	1.141	1.190	SERVER	oracle_read	0.589	3276.7	4372.8	5230.7	0.0	0.0	0.0
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=16	10	10	1.179	1.141	1.190	SERVER	oracle_write	0.589	3376.0	4483.0	5663.9	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=8	5	5	2.444	2.192	2.477	SERVER	ALL	2.444						
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=8	5	5	2.444	2.192	2.477	SERVER	mget	1.222	789.7	1075.1	1223.5	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=8	5	5	2.444	2.192	2.477	SERVER	mset	1.222	838.3	1129.9	1298.8	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=1	5	5	0.321	0.319	0.322	SERVER	ALL	0.321						
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=1	5	5	0.321	0.319	0.322	SERVER	mget	0.160	622.0	992.8	1298.8	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=1	5	5	0.321	0.319	0.322	SERVER	mset	0.160	881.1	1298.8	1632.8	0.0	0.0	0.0
+A-main	nic	C12	redis		0	1	0	pipeline=1	10	10	0.481	0.470	0.490	SERVER	ALL	0.481						
+A-main	nic	C12	redis		0	1	0	pipeline=1	10	10	0.481	0.470	0.490	SERVER	oracle_read	0.241	527.8	622.0	751.4	0.0	0.0	0.0
+A-main	nic	C12	redis		0	1	0	pipeline=1	10	10	0.481	0.470	0.490	SERVER	oracle_write	0.240	514.9	609.7	809.7	0.0	0.0	0.0
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=1	10	10	0.899	0.878	0.906	SERVER	ALL	0.899						
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=1	10	10	0.899	0.878	0.906	SERVER	oracle_read	0.449	223.2	413.6	552.0	0.0	0.0	0.0
+A-main	nic	C12	dragonfly-classic		0	1	0	pipeline=1	10	10	0.899	0.878	0.906	SERVER	oracle_write	0.449	309.9	487.4	650.5	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=8	5	5	1.208	1.176	1.223	SERVER	ALL	1.208						
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=8	5	5	1.208	1.176	1.223	SERVER	mget	0.604	1682.3	1876.9	3148.9	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=8	5	5	1.208	1.176	1.223	SERVER	mset	0.604	1665.7	1876.9	3148.9	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=1	5	5	0.760	0.759	0.774	SERVER	ALL	0.760						
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=1	5	5	0.760	0.759	0.774	SERVER	mget	0.380	261.7	417.7	494.7	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=1	5	5	0.760	0.759	0.774	SERVER	mset	0.380	378.2	568.7	660.2	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=1	5	5	0.329	0.317	0.331	SERVER	ALL	0.329						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=1	5	5	0.329	0.317	0.331	SERVER	mget	0.165	609.7	954.1	1273.2	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=1	5	5	0.329	0.317	0.331	SERVER	mset	0.165	855.2	1223.5	1600.7	0.0	0.0	0.0
+A-main	nic	C12	garnet		0	1	0	pipeline=16	10	10	2.303	2.302	2.305	LINE	ALL	2.303						
+A-main	nic	C12	garnet		0	1	0	pipeline=16	10	10	2.303	2.302	2.305	LINE	oracle_read	1.151	1485.6	5749.1	7865.4	0.0	0.0	0.0
+A-main	nic	C12	garnet		0	1	0	pipeline=16	10	10	2.303	2.302	2.305	LINE	oracle_write	1.152	1478.2	5749.1	7826.4	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=8	5	5	1.032	0.962	1.036	SERVER	ALL	1.032						
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=8	5	5	1.032	0.962	1.036	SERVER	mget	0.516	1839.9	2555.1	3244.3	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=8,pipeline=8	5	5	1.032	0.962	1.036	SERVER	mset	0.516	1972.6	2712.3	3409.8	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=1	5	5	0.790	0.789	0.811	SERVER	ALL	0.790						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=1	5	5	0.790	0.789	0.811	SERVER	mget	0.395	256.5	409.5	489.8	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=8,pipeline=1	5	5	0.790	0.789	0.811	SERVER	mset	0.395	359.8	546.5	640.8	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=1	5	5	0.356	0.335	0.364	SERVER	ALL	0.356						
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=1	5	5	0.356	0.335	0.364	SERVER	mget	0.178	714.9	813.7	1273.2	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=1	5	5	0.356	0.335	0.364	SERVER	mset	0.178	700.8	805.6	1298.8	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=1	4	5	0.105	0.104	0.107	SERVER	ALL	0.105						
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=1	4	5	0.105	0.104	0.107	SERVER	mget	0.052	2431.1	2698.8	4878.6	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=1	4	5	0.105	0.104	0.107	SERVER	mset	0.052	2383.2	2672.1	4806.4	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=8	5	5	0.089	0.083	0.090	SERVER	ALL	0.089						
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=8	5	5	0.089	0.083	0.090	SERVER	mget	0.044	22583.1	34988.4	45772.2	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=32,pipeline=8	5	5	0.089	0.083	0.090	SERVER	mset	0.044	22809.0	45319.0	46692.2	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=1	5	5	0.815	0.797	0.838	SERVER	ALL	0.815						
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=1	5	5	0.815	0.797	0.838	SERVER	mget	0.408	309.9	385.8	499.7	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=2,pipeline=1	5	5	0.815	0.797	0.838	SERVER	mset	0.408	306.9	382.0	494.7	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=8	5	5	0.586	0.586	0.586	LINE	ALL	0.586						
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=8	5	5	0.586	0.586	0.586	LINE	mget	0.293	3117.7	9315.0	13195.6	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=8	5	5	0.586	0.586	0.586	LINE	mset	0.293	3148.9	9222.8	13195.6	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=1	5	5	1.935	1.876	1.985	SERVER	ALL	1.935						
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=1	5	5	1.935	1.876	1.985	SERVER	mget	0.967	125.3	160.7	186.6	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=1	5	5	1.935	1.876	1.985	SERVER	mset	0.967	126.6	162.3	188.5	0.0	0.0	0.0
+A-main	nic	C12	dragonfly		0	1	0	pipeline=16	10	10	1.185	1.052	1.192	SERVER	ALL	1.185						
+A-main	nic	C12	dragonfly		0	1	0	pipeline=16	10	10	1.185	1.052	1.192	SERVER	oracle_read	0.593	3276.7	4329.5	5179.0	0.0	0.0	0.0
+A-main	nic	C12	dragonfly		0	1	0	pipeline=16	10	10	1.185	1.052	1.192	SERVER	oracle_write	0.593	3376.0	4460.7	5362.8	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=1	5	5	0.580	0.579	0.580	LINE	ALL	0.580						
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=1	5	5	0.580	0.579	0.580	LINE	mget	0.290	316.2	872.4	1129.9	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=32,pipeline=1	5	5	0.580	0.579	0.580	LINE	mset	0.290	439.1	1022.9	1286.0	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=8	5	5	0.377	0.370	0.378	SERVER	ALL	0.377						
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=8	5	5	0.377	0.370	0.378	SERVER	mget	0.188	5389.0	5893.8	10814.4	0.0	0.0	0.0
+A-main	nic	C10	redis		0	1	0	k=8,pipeline=8	5	5	0.377	0.370	0.378	SERVER	mset	0.188	5335.6	5893.8	10814.4	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=8	5	5	0.282	0.275	0.283	SERVER	ALL	0.282						
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=8	5	5	0.282	0.275	0.283	SERVER	mget	0.141	6575.6	11479.7	13868.7	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=32,pipeline=8	5	5	0.282	0.275	0.283	SERVER	mset	0.141	7049.9	11945.8	14431.9	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=1	5	5	1.515	1.502	1.537	SERVER	ALL	1.515						
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=1	5	5	1.515	1.502	1.537	SERVER	mget	0.757	156.0	179.3	194.2	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=1	5	5	1.515	1.502	1.537	SERVER	mset	0.757	157.6	184.7	200.0	0.0	0.0	0.0
+A-main	nic	C12	redis		0	1	0	pipeline=16	10	10	0.551	0.528	0.558	SERVER	ALL	0.551						
+A-main	nic	C12	redis		0	1	0	pipeline=16	10	10	0.551	0.528	0.558	SERVER	oracle_read	0.276	6133.2	12555.2	17785.7	0.0	0.0	0.0
+A-main	nic	C12	redis		0	1	0	pipeline=16	10	10	0.551	0.528	0.558	SERVER	oracle_write	0.276	6194.5	12680.7	18324.6	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=1	5	5	1.426	1.412	1.487	SERVER	ALL	1.426						
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=1	5	5	1.426	1.412	1.487	SERVER	mget	0.713	144.1	232.2	275.1	0.0	0.0	0.0
+A-main	nic	C10	dragonfly		0	1	0	k=2,pipeline=1	5	5	1.426	1.412	1.487	SERVER	mset	0.713	200.0	309.9	359.8	0.0	0.0	0.0
+A-main	nic	C12	dragonfly		0	1	0	pipeline=1	10	10	0.856	0.762	0.864	SERVER	ALL	0.856						
+A-main	nic	C12	dragonfly		0	1	0	pipeline=1	10	10	0.856	0.762	0.864	SERVER	oracle_read	0.428	232.2	434.7	580.1	0.0	0.0	0.0
+A-main	nic	C12	dragonfly		0	1	0	pipeline=1	10	10	0.856	0.762	0.864	SERVER	oracle_write	0.428	332.3	512.3	690.5	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=8	5	5	8.458	8.446	8.467	LINE	ALL	8.458						
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=8	5	5	8.458	8.446	8.467	LINE	mget	4.229	221.0	244.1	269.6	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=2,pipeline=8	5	5	8.458	8.446	8.467	LINE	mset	4.229	221.0	244.1	272.3	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=8	5	5	0.318	0.307	0.320	SERVER	ALL	0.318						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=8	5	5	0.318	0.307	0.320	SERVER	mget	0.159	5835.5	9888.0	12185.9	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=32,pipeline=8	5	5	0.318	0.307	0.320	SERVER	mset	0.159	6256.4	12555.2	15472.9	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=8	5	5	2.457	2.378	2.489	SERVER	ALL	2.457						
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=8	5	5	2.457	2.378	2.489	SERVER	mget	1.229	781.9	1064.4	1187.6	0.0	0.0	0.0
+A-main	nic	C10	dragonfly-classic		0	1	0	k=2,pipeline=8	5	5	2.457	2.378	2.489	SERVER	mset	1.229	838.3	1118.7	1248.1	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=8	5	5	2.289	2.288	2.289	LINE	ALL	2.289						
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=8	5	5	2.289	2.288	2.289	LINE	mget	1.144	813.7	2032.4	3056.2	0.0	0.0	0.0
+A-main	nic	C10	garnet		0	1	0	k=8,pipeline=8	5	5	2.289	2.288	2.289	LINE	mset	1.144	813.7	1972.6	2966.4	0.0	0.0	0.0

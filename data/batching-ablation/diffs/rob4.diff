@@ -1,0 +1,11 @@
+--- a/src/net/rob.h
++++ b/src/net/rob.h
+@@ -206,7 +206,7 @@
+     uint64_t flush_id() const { return flush_.load(std::memory_order_acquire); }
+ 
+     uint32_t in_flight() const { return static_cast<uint32_t>(dispatch_id() - flush_id()); }
+-    bool full() const { return in_flight() >= Capacity; }
++    bool full() const { return in_flight() >= 4; }  // batching-ablation build
+     bool quiesced() const { return dispatch_id() == flush_id(); }
+     PlainReadHold& plain_hold() { return plain_hold_; }
+ 

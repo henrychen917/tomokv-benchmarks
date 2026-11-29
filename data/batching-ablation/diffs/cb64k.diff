@@ -1,0 +1,22 @@
+--- a/src/net/uring.h
++++ b/src/net/uring.h
+@@ -330,15 +330,18 @@
+             }
+         }
+         io_uring_cqe* cqe;
+-        unsigned head, raw = 0;
++        unsigned head, raw = 0, ablation_bytes = 0;  // batching-ablation build: completion bytes per pass
+         raw_callback_active_ = true;
+         raw_callback_taken_ = false;
+         io_uring_for_each_cqe(&r_, head, cqe) {
+             raw++;
+             raw_callback_index_ = raw;
+             account_owned_completion(cqe);
++            const int ablation_res = cqe->res;  // batching-ablation build
+             fn(cqe);
+             if (raw_callback_taken_) break;
++            ablation_bytes += ablation_res > 0 ? static_cast<unsigned>(ablation_res) : 0u;
++            if (ablation_bytes >= 65536u) break;
+         }
+         raw_callback_active_ = false;
+         if (raw && !raw_callback_taken_) io_uring_cq_advance(&r_, raw);

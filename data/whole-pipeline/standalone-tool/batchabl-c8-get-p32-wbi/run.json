@@ -1,0 +1,73 @@
+{
+  "arguments": {
+    "arms_file": "v11-wave/paper3/batchabl/arms/wbi.json",
+    "bad_p99_us": 3000,
+    "client_cpus": "64-127,192-255",
+    "connections": 1024,
+    "dry_run": false,
+    "engine_config": null,
+    "list_keys": 1024,
+    "loads": [
+      50.0
+    ],
+    "main_keys": 4194304,
+    "network": "nic",
+    "output": "cx-bench17/build/bench17/batchabl-c8-get-p32-wbi",
+    "pilot_seconds": 20.0,
+    "pin_keys": null,
+    "pipeline": 32,
+    "port": 27610,
+    "positions": [
+      0,
+      15,
+      31
+    ],
+    "prewarm": false,
+    "ramp_from": 50,
+    "ramp_seconds": 1.5,
+    "ramp_steps": 10,
+    "rates_ops_s": null,
+    "reps": 1,
+    "reuse_calibration": null,
+    "reuse_capacity": null,
+    "seconds": 5.0,
+    "separate": false,
+    "server_cpus": "0-7",
+    "set_share": 0.0,
+    "source_port_base": null,
+    "state_poll": 0,
+    "warmup": 3.0,
+    "workload": "plain"
+  },
+  "arm_identities": {
+    "wbi": {
+      "engine": "tomokv-1s",
+      "path": "cx-bench17/build/bench13/bin/arms/wbi/tomokv-abl-wbi-c751168f",
+      "redis_choice": null,
+      "sha256": "c751168f59ee559923f17710a936febd3841e0feebbec337488417d7e6db18a3",
+      "version": "TomoKV 1.1.2-cpp (Redis 7.4.10 compatible)"
+    }
+  },
+  "arms": [
+    {
+      "binary": "v11-wave/paper3/batchabl/bin/tomokv-abl-wbi-c751168f",
+      "capacity": true,
+      "extra_args": [],
+      "label": "wbi",
+      "net_io": "epoll",
+      "read_local": 0,
+      "reorder": 0,
+      "sha256": "c751168f59ee559923f17710a936febd3841e0feebbec337488417d7e6db18a3"
+    }
+  ],
+  "harness_git_sha": "b94731a35e9320029feaeab22d4aebec5824d882",
+  "pin": {
+    "wbi": {
+      "label": "wbi",
+      "paper_pin": null,
+      "path": "v11-wave/paper3/batchabl/bin/tomokv-abl-wbi-c751168f",
+      "sha256": "c751168f59ee559923f17710a936febd3841e0feebbec337488417d7e6db18a3"
+    }
+  },
+  "scope": "INTERNAL; not a campaign run"
+}

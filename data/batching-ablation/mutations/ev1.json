@@ -1,0 +1,10 @@
+{
+ "what": "epoll event width: one epoll_wait returns at most 1 ready connection(s) (released: 256); used with --net-io epoll",
+ "edits": [
+  {
+   "file": "src/net/epoll.h",
+   "old": "    static constexpr int kMaxEvents = 256;",
+   "new": "    static constexpr int kMaxEvents = 1;  // batching-ablation build"
+  }
+ ]
+}

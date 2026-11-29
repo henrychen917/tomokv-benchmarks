@@ -1,0 +1,152 @@
+{
+  "arguments": {
+    "arms_file": "v11-wave/paper3/ladder-arms-d4f59f32.json",
+    "bad_p99_us": 3000,
+    "client_cpus": "64-127,192-255",
+    "connections": 256,
+    "dry_run": false,
+    "engine_config": "v11-wave/paper3/showcase-engines.json",
+    "list_keys": 1024,
+    "loads": [
+      50,
+      75,
+      90
+    ],
+    "main_keys": 4194304,
+    "network": "nic",
+    "output": "cx-bench17/build/bench17/sep112-tomokv-b",
+    "pilot_seconds": 10,
+    "pin_keys": null,
+    "pipeline": 32,
+    "port": 27570,
+    "positions": [
+      15
+    ],
+    "prewarm": true,
+    "ramp_from": 50,
+    "ramp_seconds": 10.0,
+    "ramp_steps": 10,
+    "rates_ops_s": [
+      500000.0,
+      1500000.0
+    ],
+    "reps": 3,
+    "reuse_calibration": "cx-bench17/build/bench17/showcase-nic-set10",
+    "reuse_capacity": null,
+    "seconds": 60.0,
+    "separate": true,
+    "server_cpus": "0-31",
+    "set_share": 0,
+    "source_port_base": null,
+    "state_poll": 0,
+    "warmup": 20.0,
+    "workload": "mixed"
+  },
+  "arm_identities": {
+    "tomokv": {
+      "engine": "tomokv-1s",
+      "path": "cx-bench17/build/bench13/bin/arms/tomokv/tomokv-v1.1.2-d4f59f32",
+      "redis_choice": null,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7",
+      "version": "TomoKV 1.1.2-cpp (Redis 7.4.10 compatible)"
+    },
+    "tomokv-reorder": {
+      "engine": "tomokv-1s",
+      "path": "cx-bench17/build/bench13/bin/arms/tomokv-reorder/tomokv-v1.1.2-d4f59f32",
+      "redis_choice": null,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7",
+      "version": "TomoKV 1.1.2-cpp (Redis 7.4.10 compatible)"
+    },
+    "tomokv-rl": {
+      "engine": "tomokv-1s",
+      "path": "cx-bench17/build/bench13/bin/arms/tomokv-rl/tomokv-v1.1.2-d4f59f32",
+      "redis_choice": null,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7",
+      "version": "TomoKV 1.1.2-cpp (Redis 7.4.10 compatible)"
+    },
+    "tomokv-rl-reorder": {
+      "engine": "tomokv-1s",
+      "path": "cx-bench17/build/bench13/bin/arms/tomokv-rl-reorder/tomokv-v1.1.2-d4f59f32",
+      "redis_choice": null,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7",
+      "version": "TomoKV 1.1.2-cpp (Redis 7.4.10 compatible)"
+    }
+  },
+  "arms": [
+    {
+      "binary": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "capacity": true,
+      "engine": "tomokv-1s",
+      "extra_args": [],
+      "label": "tomokv",
+      "read_local": 0,
+      "reorder": 0,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    {
+      "binary": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "engine": "tomokv-1s",
+      "extra_args": [],
+      "label": "tomokv-reorder",
+      "read_local": 0,
+      "reorder": 1,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    {
+      "binary": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "engine": "tomokv-1s",
+      "extra_args": [],
+      "label": "tomokv-rl",
+      "read_local": 1,
+      "reorder": 0,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    {
+      "binary": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "engine": "tomokv-1s",
+      "extra_args": [],
+      "label": "tomokv-rl-reorder",
+      "read_local": 1,
+      "reorder": 1,
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    }
+  ],
+  "calibration_reuse": {
+    "capacities_reused": false,
+    "matched_fields": [
+      "network",
+      "main_keys",
+      "list_keys"
+    ],
+    "sha256": "9a6979714562cc5c3ed813401935f8d352f4d768943789aa85d909198bbd9f13",
+    "source": "cx-bench17/build/bench17/showcase-nic-set10"
+  },
+  "harness_git_sha": "0472dbd3cb4366f83d9d5e9fa2af3724cc6b01ac",
+  "pin": {
+    "tomokv": {
+      "label": "tomokv",
+      "paper_pin": null,
+      "path": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    "tomokv-reorder": {
+      "label": "tomokv-reorder",
+      "paper_pin": null,
+      "path": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    "tomokv-rl": {
+      "label": "tomokv-rl",
+      "paper_pin": null,
+      "path": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    },
+    "tomokv-rl-reorder": {
+      "label": "tomokv-rl-reorder",
+      "paper_pin": null,
+      "path": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32",
+      "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7"
+    }
+  },
+  "scope": "INTERNAL; not a campaign run"
+}

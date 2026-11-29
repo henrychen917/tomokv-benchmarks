@@ -1,0 +1,11 @@
+--- a/src/net/uring.h
++++ b/src/net/uring.h
+@@ -338,7 +338,7 @@
+             raw_callback_index_ = raw;
+             account_owned_completion(cqe);
+             fn(cqe);
+-            if (raw_callback_taken_) break;
++            if (raw_callback_taken_ || raw >= 8) break;  // batching-ablation build
+         }
+         raw_callback_active_ = false;
+         if (raw && !raw_callback_taken_) io_uring_cq_advance(&r_, raw);

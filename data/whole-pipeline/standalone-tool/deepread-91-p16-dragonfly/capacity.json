@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "dragonfly": {
+      "plain": {
+        "engine": "dragonfly",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 6627088.0,
+        "median": 6623189.600000001,
+        "min": 6549905.6,
+        "records": [
+          "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep1/record.json",
+          "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep2/record.json",
+          "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep3/record.json"
+        ],
+        "spread": 77182.40000000037,
+        "values": [
+          6627088.0,
+          6623189.600000001,
+          6549905.6
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "dragonfly",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 6627088.0,
+    "median": 6623189.600000001,
+    "min": 6549905.6,
+    "records": [
+      "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep1/record.json",
+      "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep2/record.json",
+      "cx-bench17/build/bench17/deepread-91-p16-dragonfly/capacity-pplain-u100-adragonfly-rep3/record.json"
+    ],
+    "spread": 77182.40000000037,
+    "values": [
+      6627088.0,
+      6623189.600000001,
+      6549905.6
+    ]
+  }
+}

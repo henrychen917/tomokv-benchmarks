@@ -1,0 +1,1408 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.439	2.421	2.444	SERVER	ALL	2.439	415.0	599.0	671.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.439	2.421	2.444	SERVER	get	2.439	415.0	599.0	671.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=16	3	3	5.805	5.794	5.810	SERVER	ALL	5.805	2719.0	5023.0	6079.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=16	3	3	5.805	5.794	5.810	SERVER	get	5.805	2719.0	5023.0	6079.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.670	6.668	6.726	SERVER	ALL	6.670	4799.0	8447.0	9919.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.670	6.668	6.726	SERVER	get	6.670	4799.0	8447.0	9919.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=4	3	3	4.632	4.600	4.637	SERVER	ALL	4.632	871.0	1527.0	1943.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=4	3	3	4.632	4.600	4.637	SERVER	get	4.632	871.0	1527.0	1943.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.971	5.960	5.981	SERVER	ALL	5.971	1263.0	2879.0	3663.0			
+loopback/headline-dragonfly	loopback	C01	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.971	5.960	5.981	SERVER	get	5.971	1263.0	2879.0	3663.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.398	2.380	2.409	SERVER	ALL	2.398	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.398	2.380	2.409	SERVER	set	2.398	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=16	3	3	6.884	6.862	6.893	SERVER	ALL	6.884	2271.0	4735.0	5823.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=16	3	3	6.884	6.862	6.893	SERVER	set	6.884	2271.0	4735.0	5823.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	7.057	7.037	7.057	SERVER	ALL	7.057	4415.0	9983.0	12863.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	7.057	7.037	7.057	SERVER	set	7.057	4415.0	9983.0	12863.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=4	3	3	4.672	4.670	4.679	SERVER	ALL	4.672	871.0	1431.0	1887.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=4	3	3	4.672	4.670	4.679	SERVER	set	4.672	871.0	1431.0	1887.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.917	5.916	5.924	SERVER	ALL	5.917	1279.0	2847.0	3599.0			
+loopback/headline-dragonfly	loopback	C02	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.917	5.916	5.924	SERVER	set	5.917	1279.0	2847.0	3599.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=1	3	3	2.439	2.428	2.466	SERVER	ALL	2.439	415.0	599.0	663.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=1	3	3	2.439	2.428	2.466	SERVER	get	2.195	415.0	599.0	663.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=1	3	3	2.439	2.428	2.466	SERVER	set	0.244	415.0	599.0	671.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=16	3	3	6.534	6.532	6.555	SERVER	ALL	6.534	2399.0	5023.0	6175.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=16	3	3	6.534	6.532	6.555	SERVER	get	5.881	2399.0	5023.0	6175.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=16	3	3	6.534	6.532	6.555	SERVER	set	0.653	2399.0	5023.0	6175.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=32	3	3	6.476	6.476	6.535	SERVER	ALL	6.476	4959.0	8767.0	10367.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=32	3	3	6.476	6.476	6.535	SERVER	get	5.829	4959.0	8767.0	10367.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=32	3	3	6.476	6.476	6.535	SERVER	set	0.648	4959.0	8767.0	10367.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=4	3	3	4.508	4.499	4.517	SERVER	ALL	4.508	903.0	1519.0	1951.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=4	3	3	4.508	4.499	4.517	SERVER	get	4.057	903.0	1519.0	1951.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=4	3	3	4.508	4.499	4.517	SERVER	set	0.451	903.0	1527.0	1951.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=8	3	3	5.757	5.742	5.763	SERVER	ALL	5.757	1311.0	2975.0	3759.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=8	3	3	5.757	5.742	5.763	SERVER	get	5.181	1311.0	2975.0	3759.0			
+loopback/headline-dragonfly	loopback	C03	dragonfly		0	1	0	pipeline=8	3	3	5.757	5.742	5.763	SERVER	set	0.576	1311.0	2975.0	3775.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=1	3	3	2.411	2.387	2.415	SERVER	ALL	2.411	423.0	607.0	671.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=1	3	3	2.411	2.387	2.415	SERVER	get	1.206	423.0	607.0	671.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=1	3	3	2.411	2.387	2.415	SERVER	set	1.206	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=16	3	3	6.464	6.456	6.488	SERVER	ALL	6.464	2415.0	5055.0	6207.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=16	3	3	6.464	6.456	6.488	SERVER	get	3.232	2415.0	5055.0	6207.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=16	3	3	6.464	6.456	6.488	SERVER	set	3.232	2415.0	5055.0	6207.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=32	3	3	6.386	6.354	6.418	SERVER	ALL	6.386	5023.0	8895.0	10495.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=32	3	3	6.386	6.354	6.418	SERVER	get	3.193	5023.0	8895.0	10495.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=32	3	3	6.386	6.354	6.418	SERVER	set	3.193	5023.0	8831.0	10495.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=4	3	3	4.546	4.500	4.548	SERVER	ALL	4.546	895.0	1487.0	1911.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=4	3	3	4.546	4.500	4.548	SERVER	get	2.273	895.0	1487.0	1911.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=4	3	3	4.546	4.500	4.548	SERVER	set	2.273	895.0	1487.0	1911.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=8	3	3	5.756	5.733	5.762	SERVER	ALL	5.756	1311.0	2959.0	3743.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=8	3	3	5.756	5.733	5.762	SERVER	get	2.878	1311.0	2959.0	3743.0			
+loopback/headline-dragonfly	loopback	C04	dragonfly		0	1	0	pipeline=8	3	3	5.756	5.733	5.762	SERVER	set	2.878	1311.0	2959.0	3743.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=1	3	3	2.382	2.381	2.398	SERVER	ALL	2.382	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=1	3	3	2.382	2.381	2.398	SERVER	get	0.238	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=1	3	3	2.382	2.381	2.398	SERVER	set	2.143	423.0	607.0	679.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=16	3	3	6.759	6.754	6.778	SERVER	ALL	6.759	2319.0	4831.0	5951.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=16	3	3	6.759	6.754	6.778	SERVER	get	0.676	2319.0	4831.0	5951.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=16	3	3	6.759	6.754	6.778	SERVER	set	6.083	2319.0	4831.0	5951.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=32	3	3	6.924	6.909	6.937	SERVER	ALL	6.924	4511.0	10175.0	13055.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=32	3	3	6.924	6.909	6.937	SERVER	get	0.692	4511.0	10175.0	13055.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=32	3	3	6.924	6.909	6.937	SERVER	set	6.232	4511.0	10175.0	13055.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=4	3	3	4.623	4.623	4.624	SERVER	ALL	4.623	879.0	1447.0	1903.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=4	3	3	4.623	4.623	4.624	SERVER	get	0.462	879.0	1447.0	1903.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=4	3	3	4.623	4.623	4.624	SERVER	set	4.161	879.0	1447.0	1903.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=8	3	3	5.829	5.809	5.840	SERVER	ALL	5.829	1295.0	2895.0	3679.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=8	3	3	5.829	5.809	5.840	SERVER	get	0.583	1295.0	2895.0	3663.0			
+loopback/headline-dragonfly	loopback	C05	dragonfly		0	1	0	pipeline=8	3	3	5.829	5.809	5.840	SERVER	set	5.246	1295.0	2895.0	3679.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.337	1.170	1.461	SERVER	ALL	1.337	487.0	3791.0	4255.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.337	1.170	1.461	SERVER	get	1.337	487.0	3791.0	4255.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=16	3	3	12.791	12.626	12.818	SERVER	ALL	12.791	1279.0	1375.0	1887.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=16	3	3	12.791	12.626	12.818	SERVER	get	12.791	1279.0	1375.0	1887.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	20.318	20.261	20.718	SERVER	ALL	20.318	1647.0	2111.0	2671.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	20.318	20.261	20.718	SERVER	get	20.318	1647.0	2111.0	2671.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=4	3	3	8.121	8.114	8.318	SERVER	ALL	8.121	503.0	519.0	615.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=4	3	3	8.121	8.114	8.318	SERVER	get	8.121	503.0	519.0	615.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=8	3	3	13.548	13.521	13.582	SERVER	ALL	13.548	599.0	623.0	791.0			
+loopback/headline-garnet	loopback	C01	garnet		0	1	0	value_bytes=256,pipeline=8	3	3	13.548	13.521	13.582	SERVER	get	13.548	599.0	623.0	791.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.495	1.371	1.587	SERVER	ALL	1.495	479.0	3759.0	4223.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.495	1.371	1.587	SERVER	set	1.495	479.0	3759.0	4223.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=16	3	3	17.654	17.624	17.734	SERVER	ALL	17.654	919.0	951.0	1327.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=16	3	3	17.654	17.624	17.734	SERVER	set	17.654	919.0	951.0	1327.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	21.715	21.698	21.777	SERVER	ALL	21.715	1471.0	1591.0	2063.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	21.715	21.698	21.777	SERVER	set	21.715	1471.0	1591.0	2063.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=4	3	3	8.049	8.031	8.078	SERVER	ALL	8.049	511.0	527.0	623.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=4	3	3	8.049	8.031	8.078	SERVER	set	8.049	511.0	527.0	623.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=8	3	3	13.110	13.050	13.151	SERVER	ALL	13.110	623.0	647.0	815.0			
+loopback/headline-garnet	loopback	C02	garnet		0	1	0	value_bytes=256,pipeline=8	3	3	13.110	13.050	13.151	SERVER	set	13.110	623.0	647.0	815.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=1	3	3	1.350	1.284	1.388	SERVER	ALL	1.350	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=1	3	3	1.350	1.284	1.388	SERVER	get	1.215	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=1	3	3	1.350	1.284	1.388	SERVER	set	0.135	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=16	3	3	19.507	19.465	19.513	SERVER	ALL	19.507	823.0	863.0	1151.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=16	3	3	19.507	19.465	19.513	SERVER	get	17.556	823.0	863.0	1151.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=16	3	3	19.507	19.465	19.513	SERVER	set	1.951	823.0	863.0	1151.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=32	3	3	19.420	19.412	19.480	SERVER	ALL	19.420	1719.0	2159.0	3007.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=32	3	3	19.420	19.412	19.480	SERVER	get	17.478	1719.0	2159.0	3007.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=32	3	3	19.420	19.412	19.480	SERVER	set	1.942	1719.0	2159.0	3023.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=4	3	3	8.052	8.042	8.071	SERVER	ALL	8.052	511.0	527.0	591.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=4	3	3	8.052	8.042	8.071	SERVER	get	7.247	511.0	527.0	591.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=4	3	3	8.052	8.042	8.071	SERVER	set	0.805	511.0	527.0	591.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=8	3	3	13.333	13.290	13.462	SERVER	ALL	13.333	607.0	639.0	767.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=8	3	3	13.333	13.290	13.462	SERVER	get	12.000	607.0	639.0	767.0			
+loopback/headline-garnet	loopback	C03	garnet		0	1	0	pipeline=8	3	3	13.333	13.290	13.462	SERVER	set	1.333	607.0	639.0	767.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=1	3	3	1.454	1.302	1.542	SERVER	ALL	1.454	487.0	3743.0	4223.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=1	3	3	1.454	1.302	1.542	SERVER	get	0.727	487.0	3727.0	4223.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=1	3	3	1.454	1.302	1.542	SERVER	set	0.727	487.0	3743.0	4223.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=16	3	3	19.018	18.822	19.047	SERVER	ALL	19.018	847.0	887.0	1191.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=16	3	3	19.018	18.822	19.047	SERVER	get	9.509	847.0	887.0	1191.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=16	3	3	19.018	18.822	19.047	SERVER	set	9.509	847.0	887.0	1191.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=32	3	3	19.483	19.475	19.484	SERVER	ALL	19.483	1935.0	2527.0	3023.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=32	3	3	19.483	19.475	19.484	SERVER	get	9.741	1935.0	2527.0	3023.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=32	3	3	19.483	19.475	19.484	SERVER	set	9.741	1935.0	2527.0	3023.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=4	3	3	8.000	7.996	8.038	SERVER	ALL	8.000	511.0	535.0	591.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=4	3	3	8.000	7.996	8.038	SERVER	get	4.000	511.0	535.0	591.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=4	3	3	8.000	7.996	8.038	SERVER	set	4.000	511.0	535.0	591.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=8	3	3	13.419	13.361	13.451	SERVER	ALL	13.419	607.0	631.0	767.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=8	3	3	13.419	13.361	13.451	SERVER	get	6.709	607.0	631.0	767.0			
+loopback/headline-garnet	loopback	C04	garnet		0	1	0	pipeline=8	3	3	13.419	13.361	13.451	SERVER	set	6.709	607.0	631.0	767.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=1	3	3	1.336	1.327	1.448	SERVER	ALL	1.336	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=1	3	3	1.336	1.327	1.448	SERVER	get	0.134	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=1	3	3	1.336	1.327	1.448	SERVER	set	1.202	487.0	3807.0	4255.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=16	3	3	17.964	17.796	18.004	SERVER	ALL	17.964	903.0	935.0	1311.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=16	3	3	17.964	17.796	18.004	SERVER	get	1.796	903.0	935.0	1311.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=16	3	3	17.964	17.796	18.004	SERVER	set	16.168	903.0	935.0	1311.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=32	3	3	22.089	21.169	23.183	SERVER	ALL	22.089	1447.0	1615.0	2023.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=32	3	3	22.089	21.169	23.183	SERVER	get	2.209	1447.0	1615.0	2023.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=32	3	3	22.089	21.169	23.183	SERVER	set	19.880	1447.0	1615.0	2023.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=4	3	3	8.006	8.004	8.044	SERVER	ALL	8.006	511.0	535.0	599.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=4	3	3	8.006	8.004	8.044	SERVER	get	0.801	511.0	535.0	591.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=4	3	3	8.006	8.004	8.044	SERVER	set	7.205	511.0	535.0	599.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=8	3	3	13.136	13.049	13.147	SERVER	ALL	13.136	623.0	647.0	775.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=8	3	3	13.136	13.049	13.147	SERVER	get	1.314	623.0	647.0	775.0			
+loopback/headline-garnet	loopback	C05	garnet		0	1	0	pipeline=8	3	3	13.136	13.049	13.147	SERVER	set	11.823	623.0	647.0	775.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=1	3	3	0.792	0.792	0.793	SERVER	ALL	0.792	1151.0	2383.0	2431.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=1	3	3	0.792	0.792	0.793	SERVER	get	0.792	1151.0	2383.0	2431.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=16	3	3	2.337	2.311	2.340	SERVER	ALL	2.337	7007.0	7231.0	7487.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=16	3	3	2.337	2.311	2.340	SERVER	get	2.337	7007.0	7231.0	7487.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=32	3	3	2.258	2.232	2.280	SERVER	ALL	2.258	14527.0	14847.0	15039.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=32	3	3	2.258	2.232	2.280	SERVER	get	2.258	14527.0	14847.0	15039.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=4	3	3	2.330	2.319	2.331	SERVER	ALL	2.330	1759.0	1943.0	2063.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=4	3	3	2.330	2.319	2.331	SERVER	get	2.330	1759.0	1943.0	2063.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=8	3	3	2.478	2.465	2.481	SERVER	ALL	2.478	3311.0	3551.0	3663.0			
+loopback/headline-redis	loopback	C01	redis		0	1	0	value_bytes=256,pipeline=8	3	3	2.478	2.465	2.481	SERVER	get	2.478	3311.0	3551.0	3663.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=1	3	3	0.802	0.802	0.807	SERVER	ALL	0.802	1135.0	2303.0	2383.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=1	3	3	0.802	0.802	0.807	SERVER	set	0.802	1135.0	2303.0	2383.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=16	3	3	1.990	1.990	1.995	SERVER	ALL	1.990	8255.0	8639.0	8895.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=16	3	3	1.990	1.990	1.995	SERVER	set	1.990	8255.0	8639.0	8895.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=32	3	3	1.577	1.568	1.577	SERVER	ALL	1.577	20863.0	21119.0	40703.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=32	3	3	1.577	1.568	1.577	SERVER	set	1.577	20863.0	21119.0	40703.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=4	3	3	1.884	1.862	1.884	SERVER	ALL	1.884	2175.0	2367.0	2463.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=4	3	3	1.884	1.862	1.884	SERVER	set	1.884	2175.0	2367.0	2463.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=8	3	3	1.948	1.946	1.959	SERVER	ALL	1.948	4223.0	4479.0	4735.0			
+loopback/headline-redis	loopback	C02	redis		0	1	0	value_bytes=256,pipeline=8	3	3	1.948	1.946	1.959	SERVER	set	1.948	4223.0	4479.0	4735.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=1	3	3	0.790	0.788	0.791	SERVER	ALL	0.790	1151.0	2383.0	2431.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=1	3	3	0.790	0.788	0.791	SERVER	get	0.711	1151.0	2383.0	2431.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=1	3	3	0.790	0.788	0.791	SERVER	set	0.079	1151.0	2383.0	2431.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=16	3	3	2.305	2.278	2.328	SERVER	ALL	2.305	7103.0	7583.0	7839.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=16	3	3	2.305	2.278	2.328	SERVER	get	2.075	7103.0	7583.0	7839.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=16	3	3	2.305	2.278	2.328	SERVER	set	0.231	7103.0	7583.0	7839.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=32	3	3	2.083	2.060	2.092	SERVER	ALL	2.083	15679.0	16383.0	16639.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=32	3	3	2.083	2.060	2.092	SERVER	get	1.875	15679.0	16383.0	16639.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=32	3	3	2.083	2.060	2.092	SERVER	set	0.208	15679.0	16383.0	16639.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=4	3	3	2.063	2.053	2.070	SERVER	ALL	2.063	1983.0	2191.0	2303.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=4	3	3	2.063	2.053	2.070	SERVER	get	1.856	1983.0	2191.0	2287.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=4	3	3	2.063	2.053	2.070	SERVER	set	0.206	1983.0	2191.0	2303.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=8	3	3	2.276	2.265	2.279	SERVER	ALL	2.276	3599.0	3871.0	4015.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=8	3	3	2.276	2.265	2.279	SERVER	get	2.049	3599.0	3871.0	4015.0			
+loopback/headline-redis	loopback	C03	redis		0	1	0	pipeline=8	3	3	2.276	2.265	2.279	SERVER	set	0.228	3599.0	3871.0	4015.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=1	3	3	0.795	0.794	0.798	SERVER	ALL	0.795	1143.0	2367.0	2415.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=1	3	3	0.795	0.794	0.798	SERVER	get	0.397	1143.0	2367.0	2415.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=1	3	3	0.795	0.794	0.798	SERVER	set	0.397	1143.0	2367.0	2415.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=16	3	3	1.983	1.961	1.987	SERVER	ALL	1.983	8319.0	8639.0	8831.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=16	3	3	1.983	1.961	1.987	SERVER	get	0.991	8319.0	8639.0	8831.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=16	3	3	1.983	1.961	1.987	SERVER	set	0.991	8319.0	8639.0	8831.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=32	3	3	1.508	1.507	1.510	SERVER	ALL	1.508	21759.0	22143.0	22527.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=32	3	3	1.508	1.507	1.510	SERVER	get	0.754	21759.0	22143.0	22527.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=32	3	3	1.508	1.507	1.510	SERVER	set	0.754	21759.0	22143.0	22527.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=4	3	3	1.608	1.603	1.609	SERVER	ALL	1.608	2559.0	2767.0	2863.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=4	3	3	1.608	1.603	1.609	SERVER	get	0.804	2559.0	2767.0	2863.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=4	3	3	1.608	1.603	1.609	SERVER	set	0.804	2559.0	2767.0	2863.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=8	3	3	1.885	1.873	1.893	SERVER	ALL	1.885	4351.0	4607.0	4767.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=8	3	3	1.885	1.873	1.893	SERVER	get	0.943	4351.0	4607.0	4767.0			
+loopback/headline-redis	loopback	C04	redis		0	1	0	pipeline=8	3	3	1.885	1.873	1.893	SERVER	set	0.943	4351.0	4607.0	4767.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=1	3	3	0.804	0.800	0.806	SERVER	ALL	0.804	1135.0	2319.0	2367.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=1	3	3	0.804	0.800	0.806	SERVER	get	0.080	1135.0	2319.0	2367.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=1	3	3	0.804	0.800	0.806	SERVER	set	0.723	1135.0	2319.0	2367.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=16	3	3	1.865	1.846	1.866	SERVER	ALL	1.865	8831.0	9215.0	9855.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=16	3	3	1.865	1.846	1.866	SERVER	get	0.186	8831.0	9215.0	9855.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=16	3	3	1.865	1.846	1.866	SERVER	set	1.679	8831.0	9215.0	9855.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=32	3	3	1.366	1.356	1.375	SERVER	ALL	1.366	24063.0	24575.0	47359.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=32	3	3	1.366	1.356	1.375	SERVER	get	0.137	24063.0	24575.0	47359.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=32	3	3	1.366	1.356	1.375	SERVER	set	1.229	24063.0	24575.0	47359.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=4	3	3	1.690	1.679	1.700	SERVER	ALL	1.690	2431.0	2623.0	2719.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=4	3	3	1.690	1.679	1.700	SERVER	get	0.169	2431.0	2623.0	2719.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=4	3	3	1.690	1.679	1.700	SERVER	set	1.521	2431.0	2623.0	2719.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=8	3	3	1.771	1.770	1.780	SERVER	ALL	1.771	4639.0	4927.0	5151.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=8	3	3	1.771	1.770	1.780	SERVER	get	0.177	4639.0	4927.0	5151.0			
+loopback/headline-redis	loopback	C05	redis		0	1	0	pipeline=8	3	3	1.771	1.770	1.780	SERVER	set	1.594	4639.0	4927.0	5151.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.809	2.762	2.814	SERVER	ALL	2.809	367.0	415.0	623.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.809	2.762	2.814	SERVER	get	2.809	367.0	415.0	623.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	16.719	16.670	16.740	SERVER	ALL	16.719	959.0	1263.0	1415.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	16.719	16.670	16.740	SERVER	get	16.719	959.0	1263.0	1415.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	24.029	23.803	24.529	SERVER	ALL	24.029	1319.0	1791.0	1999.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	24.029	23.803	24.529	SERVER	get	24.029	1319.0	1791.0	1999.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	10.068	9.943	10.125	SERVER	ALL	10.068	399.0	567.0	767.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	10.068	9.943	10.125	SERVER	get	10.068	399.0	567.0	767.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	16.482	16.466	16.684	SERVER	ALL	16.482	487.0	791.0	959.0			
+loopback/headline-tomokv-rl	loopback	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	16.482	16.466	16.684	SERVER	get	16.482	487.0	791.0	959.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.699	2.696	2.746	SERVER	ALL	2.699	375.0	599.0	735.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.699	2.696	2.746	SERVER	set	2.699	375.0	599.0	735.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	13.771	13.745	13.779	SERVER	ALL	13.771	1087.0	2607.0	3007.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	13.771	13.745	13.779	SERVER	set	13.771	1087.0	2607.0	3007.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	14.443	14.426	14.448	SERVER	ALL	14.443	1823.0	4703.0	5631.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	14.443	14.426	14.448	SERVER	set	14.443	1823.0	4703.0	5631.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	8.367	8.364	8.373	SERVER	ALL	8.367	471.0	759.0	935.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	8.367	8.364	8.373	SERVER	set	8.367	471.0	759.0	935.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	11.803	11.794	11.817	SERVER	ALL	11.803	647.0	1095.0	1479.0			
+loopback/headline-tomokv-rl	loopback	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	11.803	11.794	11.817	SERVER	set	11.803	647.0	1095.0	1479.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.794	2.740	2.849	SERVER	ALL	2.794	319.0	935.0	1223.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.794	2.740	2.849	SERVER	get	2.514	319.0	383.0	495.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.794	2.740	2.849	SERVER	set	0.279	863.0	1223.0	1303.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.749	16.700	16.894	SERVER	ALL	16.749	1047.0	1511.0	1711.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.749	16.700	16.894	SERVER	get	15.074	1047.0	1511.0	1711.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.749	16.700	16.894	SERVER	set	1.675	1047.0	1511.0	1703.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	20.381	20.352	20.476	SERVER	ALL	20.381	1591.0	2287.0	2623.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	20.381	20.352	20.476	SERVER	get	18.343	1591.0	2287.0	2623.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	20.381	20.352	20.476	SERVER	set	2.038	1591.0	2303.0	2655.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	9.578	9.570	9.614	SERVER	ALL	9.578	391.0	727.0	847.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	9.578	9.570	9.614	SERVER	get	8.620	383.0	719.0	839.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	9.578	9.570	9.614	SERVER	set	0.958	495.0	775.0	887.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	14.800	14.792	14.844	SERVER	ALL	14.800	543.0	791.0	1087.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	14.800	14.792	14.844	SERVER	get	13.320	543.0	791.0	1087.0			
+loopback/headline-tomokv-rl	loopback	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	14.800	14.792	14.844	SERVER	set	1.480	543.0	807.0	1095.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.710	2.708	2.786	SERVER	ALL	2.710	319.0	815.0	887.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.710	2.708	2.786	SERVER	get	1.355	175.0	383.0	471.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.710	2.708	2.786	SERVER	set	1.355	591.0	839.0	911.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.205	16.188	16.314	SERVER	ALL	16.205	943.0	1671.0	2127.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.205	16.188	16.314	SERVER	get	8.102	943.0	1671.0	2127.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	16.205	16.188	16.314	SERVER	set	8.102	943.0	1671.0	2127.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	16.547	16.539	16.646	SERVER	ALL	16.547	1935.0	2527.0	3039.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	16.547	16.539	16.646	SERVER	get	8.273	1935.0	2527.0	3039.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	16.547	16.539	16.646	SERVER	set	8.273	1935.0	2527.0	3039.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.744	8.725	8.763	SERVER	ALL	8.744	463.0	671.0	775.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.744	8.725	8.763	SERVER	get	4.372	463.0	671.0	775.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.744	8.725	8.763	SERVER	set	4.372	463.0	671.0	775.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	13.073	13.061	13.127	SERVER	ALL	13.073	599.0	975.0	1239.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	13.073	13.061	13.127	SERVER	get	6.537	599.0	975.0	1239.0			
+loopback/headline-tomokv-rl	loopback	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	13.073	13.061	13.127	SERVER	set	6.537	599.0	975.0	1239.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.742	2.739	2.748	SERVER	ALL	2.742	391.0	623.0	743.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.742	2.739	2.748	SERVER	get	0.274	143.0	367.0	431.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.742	2.739	2.748	SERVER	set	2.468	391.0	631.0	751.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	13.560	13.551	13.565	SERVER	ALL	13.560	1055.0	2671.0	3071.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	13.560	13.551	13.565	SERVER	get	1.356	1055.0	2671.0	3071.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	13.560	13.551	13.565	SERVER	set	12.204	1055.0	2671.0	3071.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	14.454	14.445	14.461	SERVER	ALL	14.454	1935.0	4767.0	5887.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	14.454	14.445	14.461	SERVER	get	1.445	1927.0	4799.0	5919.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	14.454	14.445	14.461	SERVER	set	13.009	1935.0	4767.0	5887.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.212	8.199	8.235	SERVER	ALL	8.212	487.0	799.0	1015.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.212	8.199	8.235	SERVER	get	0.821	431.0	727.0	919.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	8.212	8.199	8.235	SERVER	set	7.391	495.0	807.0	1023.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	11.599	11.574	11.616	SERVER	ALL	11.599	663.0	1167.0	1615.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	11.599	11.574	11.616	SERVER	get	1.160	647.0	1151.0	1591.0			
+loopback/headline-tomokv-rl	loopback	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	11.599	11.574	11.616	SERVER	set	10.439	663.0	1167.0	1623.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	3	3	2.744	2.691	2.753	SERVER	ALL	2.744	375.0	583.0	711.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	3	3	2.744	2.691	2.753	SERVER	get	2.744	375.0	583.0	711.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	3	3	13.534	13.513	13.548	SERVER	ALL	13.534	1199.0	1535.0	1687.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	3	3	13.534	13.513	13.548	SERVER	get	13.534	1199.0	1535.0	1687.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	3	3	16.524	16.523	16.534	SERVER	ALL	16.524	1951.0	2559.0	2895.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	3	3	16.524	16.523	16.534	SERVER	get	16.524	1951.0	2559.0	2895.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	3	3	8.563	8.504	8.829	SERVER	ALL	8.563	463.0	735.0	975.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	3	3	8.563	8.504	8.829	SERVER	get	8.563	463.0	735.0	975.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	3	3	12.444	12.435	12.445	SERVER	ALL	12.444	631.0	983.0	1159.0			
+loopback/headline-tomokv	loopback	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	3	3	12.444	12.435	12.445	SERVER	get	12.444	631.0	983.0	1159.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	3	3	2.727	2.727	2.758	SERVER	ALL	2.727	375.0	599.0	727.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	3	3	2.727	2.727	2.758	SERVER	set	2.727	375.0	599.0	727.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	3	3	14.505	14.373	14.530	SERVER	ALL	14.505	1031.0	2415.0	2831.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	3	3	14.505	14.373	14.530	SERVER	set	14.505	1031.0	2415.0	2831.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	3	3	15.393	15.358	15.422	SERVER	ALL	15.393	1719.0	4415.0	5215.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	3	3	15.393	15.358	15.422	SERVER	set	15.393	1719.0	4415.0	5215.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	3	3	8.612	8.565	8.631	SERVER	ALL	8.612	455.0	751.0	935.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	3	3	8.612	8.565	8.631	SERVER	set	8.612	455.0	751.0	935.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	3	3	12.309	12.251	12.310	SERVER	ALL	12.309	623.0	1023.0	1343.0			
+loopback/headline-tomokv	loopback	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	3	3	12.309	12.251	12.310	SERVER	set	12.309	623.0	1023.0	1343.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.726	2.716	2.771	SERVER	ALL	2.726	375.0	591.0	719.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.726	2.716	2.771	SERVER	get	2.453	375.0	583.0	711.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.726	2.716	2.771	SERVER	set	0.273	375.0	615.0	735.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.749	14.741	14.817	SERVER	ALL	14.749	1015.0	2063.0	2495.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.749	14.741	14.817	SERVER	get	13.274	1015.0	2063.0	2495.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.749	14.741	14.817	SERVER	set	1.475	1015.0	2063.0	2495.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	16.196	16.169	16.221	SERVER	ALL	16.196	1975.0	2607.0	2959.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	16.196	16.169	16.221	SERVER	get	14.576	1975.0	2607.0	2959.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	16.196	16.169	16.221	SERVER	set	1.620	1975.0	2607.0	2959.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.540	8.514	8.553	SERVER	ALL	8.540	471.0	719.0	823.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.540	8.514	8.553	SERVER	get	7.686	471.0	719.0	823.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.540	8.514	8.553	SERVER	set	0.854	471.0	719.0	823.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.223	12.216	12.272	SERVER	ALL	12.223	639.0	1159.0	1407.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.223	12.216	12.272	SERVER	get	11.000	639.0	1159.0	1407.0			
+loopback/headline-tomokv	loopback	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.223	12.216	12.272	SERVER	set	1.222	639.0	1159.0	1407.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.744	2.727	2.758	SERVER	ALL	2.744	367.0	591.0	719.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.744	2.727	2.758	SERVER	get	1.372	375.0	591.0	719.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.744	2.727	2.758	SERVER	set	1.372	367.0	583.0	711.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.522	14.519	14.546	SERVER	ALL	14.522	1031.0	2007.0	2527.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.522	14.519	14.546	SERVER	get	7.261	1031.0	2007.0	2527.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	14.522	14.519	14.546	SERVER	set	7.261	1031.0	2007.0	2527.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.159	15.137	15.163	SERVER	ALL	15.159	2079.0	2751.0	3167.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.159	15.137	15.163	SERVER	get	7.579	2079.0	2751.0	3167.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.159	15.137	15.163	SERVER	set	7.579	2079.0	2751.0	3167.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.497	8.483	8.506	SERVER	ALL	8.497	471.0	735.0	831.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.497	8.483	8.506	SERVER	get	4.249	471.0	735.0	831.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.497	8.483	8.506	SERVER	set	4.249	471.0	735.0	831.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.085	12.067	12.097	SERVER	ALL	12.085	639.0	1087.0	1399.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.085	12.067	12.097	SERVER	get	6.042	639.0	1087.0	1399.0			
+loopback/headline-tomokv	loopback	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.085	12.067	12.097	SERVER	set	6.042	639.0	1087.0	1399.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.755	2.753	2.761	SERVER	ALL	2.755	367.0	591.0	711.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.755	2.753	2.761	SERVER	get	0.275	367.0	615.0	727.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.755	2.753	2.761	SERVER	set	2.479	367.0	583.0	711.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	13.909	13.894	13.916	SERVER	ALL	13.909	1007.0	2623.0	3007.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	13.909	13.894	13.916	SERVER	get	1.391	1007.0	2623.0	3007.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	13.909	13.894	13.916	SERVER	set	12.518	1007.0	2623.0	3007.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.188	15.146	15.203	SERVER	ALL	15.188	1823.0	4639.0	5663.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.188	15.146	15.203	SERVER	get	1.519	1823.0	4607.0	5695.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	15.188	15.146	15.203	SERVER	set	13.669	1823.0	4639.0	5663.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.472	8.455	8.511	SERVER	ALL	8.472	463.0	791.0	1023.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.472	8.455	8.511	SERVER	get	0.847	463.0	799.0	1023.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	8.472	8.455	8.511	SERVER	set	7.625	463.0	791.0	1023.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.007	11.996	12.009	SERVER	ALL	12.007	639.0	1111.0	1519.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.007	11.996	12.009	SERVER	get	1.201	639.0	1111.0	1511.0			
+loopback/headline-tomokv	loopback	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	12.007	11.996	12.009	SERVER	set	10.806	639.0	1111.0	1519.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.695	2.693	2.705	SERVER	ALL	2.695	367.0	759.0	1039.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.695	2.693	2.705	SERVER	get	2.695	367.0	759.0	1039.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.985	9.974	10.020	LINE/SERVER	ALL	9.985	1615.0	2367.0	2735.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.985	9.974	10.020	LINE/SERVER	get	9.985	1615.0	2367.0	2735.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.978	10.976	10.979	LINE	ALL	10.978	2991.0	4191.0	4895.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.978	10.976	10.979	LINE	get	10.978	2991.0	4191.0	4895.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.301	7.288	7.354	SERVER	ALL	7.301	551.0	911.0	1143.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.301	7.288	7.354	SERVER	get	7.301	551.0	911.0	1143.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.335	9.223	9.380	SERVER	ALL	9.335	855.0	1463.0	1911.0			
+V111-headline	nic	C01	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.335	9.223	9.380	SERVER	get	9.335	855.0	1463.0	1911.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.669	2.661	2.675	SERVER	ALL	2.669	375.0	759.0	1023.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.669	2.661	2.675	SERVER	set	2.669	375.0	759.0	1023.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.651	9.649	9.651	LINE	ALL	9.651	527.0	20863.0	41471.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.651	9.649	9.651	LINE	set	9.651	527.0	20863.0	41471.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.723	9.722	9.725	LINE	ALL	9.723	1199.0	18943.0	31359.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.723	9.722	9.725	LINE	set	9.723	1199.0	18943.0	31359.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.089	7.061	7.115	SERVER	ALL	7.089	567.0	951.0	1191.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.089	7.061	7.115	SERVER	set	7.089	567.0	951.0	1191.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.220	9.119	9.283	LINE	ALL	9.220	871.0	1399.0	1759.0			
+V111-headline	nic	C02	tomokv-1s	1.1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.220	9.119	9.283	LINE	set	9.220	871.0	1399.0	1759.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.705	2.670	2.713	SERVER	ALL	2.705	367.0	759.0	1039.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.705	2.670	2.713	SERVER	get	2.435	367.0	759.0	1039.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.705	2.670	2.713	SERVER	set	0.271	367.0	767.0	1039.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	9.861	9.804	9.863	SERVER	ALL	9.861	1663.0	2511.0	2943.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	9.861	9.804	9.863	SERVER	get	8.875	1663.0	2511.0	2943.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	9.861	9.804	9.863	SERVER	set	0.986	1663.0	2511.0	2943.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.180	11.005	11.242	SERVER	ALL	11.180	2943.0	4415.0	5151.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.180	11.005	11.242	SERVER	get	10.062	2943.0	4415.0	5151.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.180	11.005	11.242	SERVER	set	1.118	2943.0	4415.0	5151.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	7.205	7.152	7.230	SERVER	ALL	7.205	559.0	927.0	1167.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	7.205	7.152	7.230	SERVER	get	6.485	559.0	927.0	1167.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	7.205	7.152	7.230	SERVER	set	0.721	559.0	927.0	1167.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.186	9.127	9.205	SERVER	ALL	9.186	871.0	1503.0	1943.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.186	9.127	9.205	SERVER	get	8.267	871.0	1503.0	1943.0			
+V111-headline	nic	C03	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.186	9.127	9.205	SERVER	set	0.919	871.0	1503.0	1943.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.662	2.654	2.686	SERVER	ALL	2.662	375.0	759.0	1023.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.662	2.654	2.686	SERVER	get	1.331	375.0	759.0	1023.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=1	5	5	2.662	2.654	2.686	SERVER	set	1.331	375.0	759.0	1023.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	11.043	10.967	11.050	SERVER	ALL	11.043	1431.0	2495.0	3039.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	11.043	10.967	11.050	SERVER	get	5.522	1431.0	2495.0	3039.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=16	5	5	11.043	10.967	11.050	SERVER	set	5.522	1431.0	2495.0	3039.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.336	11.325	11.382	SERVER	ALL	11.336	2735.0	5823.0	7167.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.336	11.325	11.382	SERVER	get	5.668	2735.0	5823.0	7167.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=32	5	5	11.336	11.325	11.382	SERVER	set	5.668	2735.0	5823.0	7135.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	6.917	6.898	6.950	SERVER	ALL	6.917	583.0	967.0	1183.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	6.917	6.898	6.950	SERVER	get	3.458	583.0	967.0	1183.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=4	5	5	6.917	6.898	6.950	SERVER	set	3.458	583.0	967.0	1183.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.637	9.630	9.643	SERVER	ALL	9.637	839.0	1327.0	1735.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.637	9.630	9.643	SERVER	get	4.819	839.0	1327.0	1735.0			
+V111-headline	nic	C04	tomokv-1s	1.1.1	0	1	0	pipeline=8	5	5	9.637	9.630	9.643	SERVER	set	4.819	839.0	1327.0	1735.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.674	2.655	2.679	SERVER	ALL	2.674	375.0	759.0	1023.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.674	2.655	2.679	SERVER	get	0.267	375.0	759.0	1023.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=1	3	3	2.674	2.655	2.679	SERVER	set	2.406	375.0	759.0	1023.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	10.615	10.614	10.617	LINE	ALL	10.615	1407.0	3471.0	11071.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	10.615	10.614	10.617	LINE	get	1.061	1407.0	3487.0	11391.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=16	3	3	10.615	10.614	10.617	LINE	set	9.553	1407.0	3471.0	11007.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	10.634	10.634	10.635	LINE	ALL	10.634	623.0	25471.0	45311.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	10.634	10.634	10.635	LINE	get	1.063	623.0	25087.0	44543.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=32	3	3	10.634	10.634	10.635	LINE	set	9.571	623.0	25599.0	45311.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	6.921	6.919	7.004	SERVER	ALL	6.921	583.0	959.0	1183.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	6.921	6.919	7.004	SERVER	get	0.692	575.0	959.0	1183.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=4	3	3	6.921	6.919	7.004	SERVER	set	6.229	583.0	959.0	1183.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	9.039	8.971	9.056	SERVER	ALL	9.039	879.0	1511.0	2143.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	9.039	8.971	9.056	SERVER	get	0.904	879.0	1503.0	2143.0			
+V111-headline	nic	C05	tomokv-1s	1.1.1	0	1	0	pipeline=8	3	3	9.039	8.971	9.056	SERVER	set	8.135	879.0	1511.0	2143.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.900	2.898	2.910	SERVER	ALL	2.900	335.0	759.0	1087.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.900	2.898	2.910	SERVER	get	2.900	335.0	759.0	1087.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	10.904	10.902	10.907	LINE	ALL	10.904	1487.0	1983.0	2351.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	10.904	10.902	10.907	LINE	get	10.904	1487.0	1983.0	2351.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	11.023	11.022	11.025	LINE	ALL	11.023	2959.0	4047.0	5951.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	11.023	11.022	11.025	LINE	get	11.023	2959.0	4047.0	5951.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	8.910	8.894	8.969	SERVER	ALL	8.910	439.0	863.0	1127.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	8.910	8.894	8.969	SERVER	get	8.910	439.0	863.0	1127.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	10.895	10.893	10.896	LINE	ALL	10.895	735.0	1215.0	1479.0			
+V111-headline-rl1	nic	C01	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	10.895	10.893	10.896	LINE	get	10.895	735.0	1215.0	1479.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.648	2.638	2.659	SERVER	ALL	2.648	375.0	759.0	1015.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=1	3	3	2.648	2.638	2.659	SERVER	set	2.648	375.0	759.0	1015.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	9.656	9.656	9.657	LINE	ALL	9.656	807.0	16255.0	33023.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=16	3	3	9.656	9.656	9.657	LINE	set	9.656	807.0	16255.0	33023.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	9.721	9.720	9.721	LINE	ALL	9.721	631.0	23679.0	40447.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=32	3	3	9.721	9.720	9.721	LINE	set	9.721	631.0	23679.0	40447.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	6.919	6.900	6.946	SERVER	ALL	6.919	583.0	967.0	1199.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=4	3	3	6.919	6.900	6.946	SERVER	set	6.919	583.0	967.0	1199.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	9.032	8.997	9.043	LINE/SERVER	ALL	9.032	887.0	1431.0	1751.0			
+V111-headline-rl1	nic	C02	tomokv-1s	1.1.1	1	1	0	value_bytes=256,pipeline=8	3	3	9.032	8.997	9.043	LINE/SERVER	set	9.032	887.0	1431.0	1751.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	5	5	2.823	2.803	2.824	SERVER	ALL	2.823	335.0	855.0	1127.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	5	5	2.823	2.803	2.824	SERVER	get	2.541	319.0	727.0	1031.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=1	5	5	2.823	2.803	2.824	SERVER	set	0.282	575.0	1063.0	1359.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	5	5	11.776	11.734	11.826	LINE	ALL	11.776	1423.0	1999.0	2367.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	5	5	11.776	11.734	11.826	LINE	get	10.599	1423.0	1999.0	2367.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=16	5	5	11.776	11.734	11.826	LINE	set	1.178	1431.0	1999.0	2383.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	5	5	12.152	12.148	12.155	LINE	ALL	12.152	2719.0	4191.0	5503.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	5	5	12.152	12.148	12.155	LINE	get	10.937	2719.0	4159.0	5471.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=32	5	5	12.152	12.148	12.155	LINE	set	1.215	2751.0	4351.0	5663.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	5	5	8.184	8.139	8.195	SERVER	ALL	8.184	479.0	959.0	1199.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	5	5	8.184	8.139	8.195	SERVER	get	7.365	463.0	951.0	1183.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=4	5	5	8.184	8.139	8.195	SERVER	set	0.818	591.0	1039.0	1279.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	5	5	10.664	10.594	10.722	SERVER	ALL	10.664	751.0	1167.0	1407.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	5	5	10.664	10.594	10.722	SERVER	get	9.597	751.0	1167.0	1407.0			
+V111-headline-rl1	nic	C03	tomokv-1s	1.1.1	1	1	0	pipeline=8	5	5	10.664	10.594	10.722	SERVER	set	1.066	759.0	1167.0	1415.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.676	2.670	2.686	SERVER	ALL	2.676	367.0	823.0	1079.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.676	2.670	2.686	SERVER	get	1.338	287.0	671.0	919.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.676	2.670	2.686	SERVER	set	1.338	455.0	879.0	1143.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	11.585	11.582	11.605	SERVER	ALL	11.585	1359.0	2335.0	2847.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	11.585	11.582	11.605	SERVER	get	5.792	1359.0	2335.0	2847.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	11.585	11.582	11.605	SERVER	set	5.792	1359.0	2335.0	2847.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	11.973	11.927	12.015	SERVER	ALL	11.973	2591.0	5503.0	6975.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	11.973	11.927	12.015	SERVER	get	5.987	2591.0	5567.0	7007.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	11.973	11.927	12.015	SERVER	set	5.987	2607.0	5439.0	6911.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	7.123	7.121	7.124	SERVER	ALL	7.123	567.0	943.0	1151.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	7.123	7.121	7.124	SERVER	get	3.561	567.0	943.0	1151.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	7.123	7.121	7.124	SERVER	set	3.561	567.0	943.0	1151.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	10.258	10.250	10.261	SERVER	ALL	10.258	783.0	1247.0	1503.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	10.258	10.250	10.261	SERVER	get	5.129	783.0	1247.0	1503.0			
+V111-headline-rl1	nic	C04	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	10.258	10.250	10.261	SERVER	set	5.129	783.0	1247.0	1503.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.628	2.606	2.636	SERVER	ALL	2.628	383.0	775.0	1031.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.628	2.606	2.636	SERVER	get	0.263	239.0	591.0	847.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=1	3	3	2.628	2.606	2.636	SERVER	set	2.366	391.0	791.0	1039.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	10.552	10.526	10.562	LINE	ALL	10.552	1439.0	3311.0	4047.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	10.552	10.526	10.562	LINE	get	1.055	1439.0	3311.0	4047.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=16	3	3	10.552	10.526	10.562	LINE	set	9.497	1439.0	3311.0	4047.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	10.634	10.630	10.635	LINE	ALL	10.634	1087.0	27391.0	50175.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	10.634	10.630	10.635	LINE	get	1.063	1079.0	26751.0	49407.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=32	3	3	10.634	10.630	10.635	LINE	set	9.571	1087.0	27391.0	50431.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	6.787	6.782	6.795	SERVER	ALL	6.787	591.0	975.0	1183.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	6.787	6.782	6.795	SERVER	get	0.679	583.0	967.0	1175.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=4	3	3	6.787	6.782	6.795	SERVER	set	6.108	591.0	975.0	1191.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	8.768	8.739	8.772	SERVER	ALL	8.768	903.0	1615.0	2287.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	8.768	8.739	8.772	SERVER	get	0.877	903.0	1607.0	2271.0			
+V111-headline-rl1	nic	C05	tomokv-1s	1.1.1	1	1	0	pipeline=8	3	3	8.768	8.739	8.772	SERVER	set	7.891	903.0	1615.0	2287.0			
+V111-headline-others	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.274	5.250	5.279	SERVER	ALL	5.274	1463.0	3087.0	3887.0			
+V111-headline-others	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.274	5.250	5.279	SERVER	get	5.274	1463.0	3087.0	3887.0			
+V111-headline-others	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.126	5.117	5.137	SERVER	ALL	5.126	1527.0	3103.0	3903.0			
+V111-headline-others	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=8	3	3	5.126	5.117	5.137	SERVER	set	5.126	1527.0	3103.0	3903.0			
+V111-headline-others	nic	C03	dragonfly		0	1	0	pipeline=8	3	3	5.089	5.089	5.115	SERVER	ALL	5.089	1527.0	3135.0	3935.0			
+V111-headline-others	nic	C03	dragonfly		0	1	0	pipeline=8	3	3	5.089	5.089	5.115	SERVER	get	4.580	1527.0	3135.0	3935.0			
+V111-headline-others	nic	C03	dragonfly		0	1	0	pipeline=8	3	3	5.089	5.089	5.115	SERVER	set	0.509	1527.0	3135.0	3935.0			
+V111-headline-others	nic	C04	dragonfly		0	1	0	pipeline=8	3	3	5.297	5.294	5.299	SERVER	ALL	5.297	1479.0	2959.0	3695.0			
+V111-headline-others	nic	C04	dragonfly		0	1	0	pipeline=8	3	3	5.297	5.294	5.299	SERVER	get	2.648	1479.0	2959.0	3695.0			
+V111-headline-others	nic	C04	dragonfly		0	1	0	pipeline=8	3	3	5.297	5.294	5.299	SERVER	set	2.648	1479.0	2959.0	3695.0			
+V111-headline-others	nic	C05	dragonfly		0	1	0	pipeline=8	3	3	5.091	5.085	5.093	SERVER	ALL	5.091	1535.0	3119.0	3919.0			
+V111-headline-others	nic	C05	dragonfly		0	1	0	pipeline=8	3	3	5.091	5.085	5.093	SERVER	get	0.509	1535.0	3119.0	3919.0			
+V111-headline-others	nic	C05	dragonfly		0	1	0	pipeline=8	3	3	5.091	5.085	5.093	SERVER	set	4.582	1535.0	3119.0	3919.0			
+V111-headline-others	nic	C05	garnet		0	1	0	pipeline=8	3	3	9.945	9.851	9.961	LINE	ALL	9.945	815.0	943.0	1183.0			
+V111-headline-others	nic	C05	garnet		0	1	0	pipeline=8	3	3	9.945	9.851	9.961	LINE	get	0.994	815.0	943.0	1175.0			
+V111-headline-others	nic	C05	garnet		0	1	0	pipeline=8	3	3	9.945	9.851	9.961	LINE	set	8.950	815.0	943.0	1183.0			
+V111-headline-others	nic	C01	redis		0	1	0	value_bytes=256,pipeline=8	3	3	2.233	2.230	2.248	SERVER	ALL	2.233	3663.0	3919.0	4063.0			
+V111-headline-others	nic	C01	redis		0	1	0	value_bytes=256,pipeline=8	3	3	2.233	2.230	2.248	SERVER	get	2.233	3663.0	3919.0	4063.0			
+V111-headline-others	nic	C02	redis		0	1	0	value_bytes=256,pipeline=8	3	3	1.821	1.800	1.824	SERVER	ALL	1.821	4511.0	4831.0	5279.0			
+V111-headline-others	nic	C02	redis		0	1	0	value_bytes=256,pipeline=8	3	3	1.821	1.800	1.824	SERVER	set	1.821	4511.0	4831.0	5279.0			
+V111-headline-others	nic	C03	redis		0	1	0	pipeline=8	3	3	2.047	2.027	2.068	SERVER	ALL	2.047	3999.0	4255.0	4479.0			
+V111-headline-others	nic	C03	redis		0	1	0	pipeline=8	3	3	2.047	2.027	2.068	SERVER	get	1.843	3999.0	4255.0	4479.0			
+V111-headline-others	nic	C03	redis		0	1	0	pipeline=8	3	3	2.047	2.027	2.068	SERVER	set	0.205	3999.0	4255.0	4479.0			
+V111-headline-others	nic	C04	redis		0	1	0	pipeline=8	3	3	1.766	1.757	1.770	SERVER	ALL	1.766	4639.0	4863.0	5119.0			
+V111-headline-others	nic	C04	redis		0	1	0	pipeline=8	3	3	1.766	1.757	1.770	SERVER	get	0.883	4639.0	4863.0	5119.0			
+V111-headline-others	nic	C04	redis		0	1	0	pipeline=8	3	3	1.766	1.757	1.770	SERVER	set	0.883	4639.0	4863.0	5119.0			
+V111-headline-others	nic	C05	redis		0	1	0	pipeline=8	3	3	1.650	1.648	1.676	SERVER	ALL	1.650	4959.0	5279.0	5535.0			
+V111-headline-others	nic	C05	redis		0	1	0	pipeline=8	3	3	1.650	1.648	1.676	SERVER	get	0.165	4959.0	5279.0	5567.0			
+V111-headline-others	nic	C05	redis		0	1	0	pipeline=8	3	3	1.650	1.648	1.676	SERVER	set	1.485	4959.0	5279.0	5535.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.688	2.680	2.700	SERVER	ALL	2.688	367.0	807.0	1087.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.688	2.680	2.700	SERVER	get	2.688	367.0	807.0	1087.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	10.016	9.955	10.062	LINE/SERVER	ALL	10.016	1591.0	2703.0	3167.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	10.016	9.955	10.062	LINE/SERVER	get	10.016	1591.0	2703.0	3167.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.973	10.970	10.974	LINE	ALL	10.973	2943.0	4863.0	5919.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.973	10.970	10.974	LINE	get	10.973	2943.0	4863.0	5919.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.243	7.161	7.341	SERVER	ALL	7.243	543.0	1055.0	1287.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.243	7.161	7.341	SERVER	get	7.243	543.0	1055.0	1287.0			
+V11-presentation	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=6	3	3	8.445	8.421	8.461	SERVER	ALL	8.445	719.0	839.0	1071.0			
+V11-presentation	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=6	3	3	8.445	8.421	8.461	SERVER	get	8.445	719.0	839.0	1071.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=6	3	3	7.875	7.847	7.947	SERVER	ALL	7.875	735.0	1519.0	1927.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=6	3	3	7.875	7.847	7.947	SERVER	get	7.875	735.0	1519.0	1927.0			
+V11-presentation	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=8	5	5	10.309	10.290	10.346	LINE	ALL	10.309	783.0	919.0	1175.0			
+V11-presentation	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=8	5	5	10.309	10.290	10.346	LINE	get	10.309	783.0	919.0	1175.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.008	8.831	9.126	SERVER	ALL	9.008	871.0	1687.0	2095.0			
+V11-presentation	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.008	8.831	9.126	SERVER	get	9.008	871.0	1687.0	2095.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.662	2.634	2.673	SERVER	ALL	2.662	367.0	807.0	1071.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.662	2.634	2.673	SERVER	set	2.662	367.0	807.0	1071.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.650	9.648	9.652	LINE	ALL	9.650	623.0	21119.0	41471.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.650	9.648	9.652	LINE	set	9.650	623.0	21119.0	41471.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.722	9.721	9.722	LINE	ALL	9.722	903.0	20479.0	34047.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.722	9.721	9.722	LINE	set	9.722	903.0	20479.0	34047.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	6.956	6.945	7.051	SERVER	ALL	6.956	559.0	1087.0	1335.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	6.956	6.945	7.051	SERVER	set	6.956	559.0	1087.0	1335.0			
+V11-presentation	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=6	3	3	8.184	8.084	8.201	SERVER	ALL	8.184	751.0	847.0	1071.0			
+V11-presentation	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=6	3	3	8.184	8.084	8.201	SERVER	set	8.184	751.0	847.0	1071.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=6	3	3	7.972	7.970	7.982	SERVER	ALL	7.972	743.0	1367.0	1671.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=6	3	3	7.972	7.970	7.982	SERVER	set	7.972	743.0	1367.0	1671.0			
+V11-presentation	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=8	5	5	9.664	9.649	9.669	LINE	ALL	9.664	823.0	1391.0	2303.0			
+V11-presentation	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=8	5	5	9.664	9.649	9.669	LINE	set	9.664	823.0	1391.0	2303.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.164	9.061	9.243	LINE	ALL	9.164	855.0	1519.0	1839.0			
+V11-presentation	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=8	5	5	9.164	9.061	9.243	LINE	set	9.164	855.0	1519.0	1839.0			
+V11-presentation	nic	C03	garnet		0	1	0	pipeline=8	5	5	10.207	10.195	10.260	SERVER	ALL	10.207	791.0	935.0	1175.0			
+V11-presentation	nic	C03	garnet		0	1	0	pipeline=8	5	5	10.207	10.195	10.260	SERVER	get	9.186	791.0	935.0	1175.0			
+V11-presentation	nic	C03	garnet		0	1	0	pipeline=8	5	5	10.207	10.195	10.260	SERVER	set	1.021	791.0	935.0	1183.0			
+V11-presentation	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	8.769	8.598	8.775	SERVER	ALL	8.769	887.0	1791.0	2271.0			
+V11-presentation	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	8.769	8.598	8.775	SERVER	get	7.892	887.0	1791.0	2271.0			
+V11-presentation	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	8.769	8.598	8.775	SERVER	set	0.877	887.0	1791.0	2271.0			
+V11-presentation	nic	C04	garnet		0	1	0	pipeline=8	5	5	10.814	10.774	10.834	SERVER	ALL	10.814	743.0	887.0	1143.0			
+V11-presentation	nic	C04	garnet		0	1	0	pipeline=8	5	5	10.814	10.774	10.834	SERVER	get	5.407	743.0	887.0	1143.0			
+V11-presentation	nic	C04	garnet		0	1	0	pipeline=8	5	5	10.814	10.774	10.834	SERVER	set	5.407	743.0	887.0	1143.0			
+V11-presentation	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	9.479	9.393	9.599	SERVER	ALL	9.479	831.0	1503.0	1831.0			
+V11-presentation	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	9.479	9.393	9.599	SERVER	get	4.739	831.0	1503.0	1839.0			
+V11-presentation	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=8	5	5	9.479	9.393	9.599	SERVER	set	4.739	831.0	1503.0	1831.0			
+corescale91-loopback/rl0-c1	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	0.647	0.645	0.648	SERVER	ALL	0.647	12735.0	17919.0	19839.0			
+corescale91-loopback/rl0-c1	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	0.647	0.645	0.648	SERVER	get	0.582	12735.0	17919.0	19839.0			
+corescale91-loopback/rl0-c1	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	0.647	0.645	0.648	SERVER	set	0.065	12735.0	17919.0	19839.0			
+corescale91-loopback/rl0-c16	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	7.871	7.867	7.888	SERVER	ALL	7.871	1015.0	1583.0	2063.0			
+corescale91-loopback/rl0-c16	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	7.871	7.867	7.888	SERVER	get	7.084	1015.0	1583.0	2063.0			
+corescale91-loopback/rl0-c16	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	7.871	7.867	7.888	SERVER	set	0.787	1015.0	1583.0	2063.0			
+corescale91-loopback/rl0-c2	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.121	1.117	1.123	SERVER	ALL	1.121	7039.0	11135.0	12159.0			
+corescale91-loopback/rl0-c2	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.121	1.117	1.123	SERVER	get	1.009	7039.0	11135.0	12159.0			
+corescale91-loopback/rl0-c2	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.121	1.117	1.123	SERVER	set	0.112	7039.0	11135.0	12159.0			
+corescale91-loopback/rl0-c32	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.257	12.256	12.313	SERVER	ALL	12.257	631.0	1127.0	1391.0			
+corescale91-loopback/rl0-c32	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.257	12.256	12.313	SERVER	get	11.031	631.0	1127.0	1391.0			
+corescale91-loopback/rl0-c32	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.257	12.256	12.313	SERVER	set	1.226	639.0	1127.0	1391.0			
+corescale91-loopback/rl0-c4	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	2.002	1.762	2.003	SERVER	ALL	2.002	3855.0	5727.0	6751.0			
+corescale91-loopback/rl0-c4	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	2.002	1.762	2.003	SERVER	get	1.802	3855.0	5727.0	6751.0			
+corescale91-loopback/rl0-c4	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	2.002	1.762	2.003	SERVER	set	0.200	3855.0	5727.0	6751.0			
+corescale91-loopback/rl0-c4-rerun	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.943	1.896	2.021	SERVER	ALL	1.943	4159.0	5855.0	6783.0			
+corescale91-loopback/rl0-c4-rerun	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.943	1.896	2.021	SERVER	get	1.749	4159.0	5855.0	6783.0			
+corescale91-loopback/rl0-c4-rerun	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	1.943	1.896	2.021	SERVER	set	0.194	4159.0	5855.0	6783.0			
+corescale91-loopback/rl0-c64	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.275	12.258	12.302	SERVER	ALL	12.275	647.0	1111.0	1495.0			
+corescale91-loopback/rl0-c64	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.275	12.258	12.302	SERVER	get	11.047	647.0	1111.0	1495.0			
+corescale91-loopback/rl0-c64	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	12.275	12.258	12.302	SERVER	set	1.227	647.0	1111.0	1495.0			
+corescale91-loopback/rl0-c8	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	4.365	4.362	4.368	SERVER	ALL	4.365	1831.0	2431.0	2527.0			
+corescale91-loopback/rl0-c8	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	4.365	4.362	4.368	SERVER	get	3.928	1831.0	2431.0	2527.0			
+corescale91-loopback/rl0-c8	loopback	C03	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	4.365	4.362	4.368	SERVER	set	0.436	1831.0	2431.0	2527.0			
+corescale91-loopback/rl1-c1	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	0.484	0.480	0.488	SERVER	ALL	0.484	16511.0	26495.0	28159.0			
+corescale91-loopback/rl1-c1	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	0.484	0.480	0.488	SERVER	get	0.436	15103.0	26495.0	28159.0			
+corescale91-loopback/rl1-c1	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	0.484	0.480	0.488	SERVER	set	0.048	21631.0	26879.0	28543.0			
+corescale91-loopback/rl1-c16	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	8.228	8.188	8.269	SERVER	ALL	8.228	975.0	1943.0	2207.0			
+corescale91-loopback/rl1-c16	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	8.228	8.188	8.269	SERVER	get	7.405	975.0	1943.0	2207.0			
+corescale91-loopback/rl1-c16	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	8.228	8.188	8.269	SERVER	set	0.823	967.0	1951.0	2207.0			
+corescale91-loopback/rl1-c2	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	1.175	1.173	1.177	SERVER	ALL	1.175	7103.0	8319.0	9023.0			
+corescale91-loopback/rl1-c2	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	1.175	1.173	1.177	SERVER	get	1.058	7103.0	8319.0	9023.0			
+corescale91-loopback/rl1-c2	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	1.175	1.173	1.177	SERVER	set	0.118	7135.0	8383.0	9087.0			
+corescale91-loopback/rl1-c32	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	14.800	14.780	14.832	SERVER	ALL	14.800	543.0	815.0	1119.0			
+corescale91-loopback/rl1-c32	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	14.800	14.780	14.832	SERVER	get	13.320	543.0	807.0	1119.0			
+corescale91-loopback/rl1-c32	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	14.800	14.780	14.832	SERVER	set	1.480	543.0	823.0	1119.0			
+corescale91-loopback/rl1-c4	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	2.314	2.314	2.322	SERVER	ALL	2.314	3599.0	4255.0	4607.0			
+corescale91-loopback/rl1-c4	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	2.314	2.314	2.322	SERVER	get	2.082	3599.0	4255.0	4607.0			
+corescale91-loopback/rl1-c4	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	2.314	2.314	2.322	SERVER	set	0.231	3631.0	4287.0	4607.0			
+corescale91-loopback/rl1-c64	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	17.458	17.152	17.463	CLIENT/SERVER	ALL	17.458	463.0	783.0	935.0			
+corescale91-loopback/rl1-c64	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	17.458	17.152	17.463	CLIENT/SERVER	get	15.712	455.0	783.0	935.0			
+corescale91-loopback/rl1-c64	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	17.458	17.152	17.463	CLIENT/SERVER	set	1.746	487.0	799.0	951.0			
+corescale91-loopback/rl1-c8	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	4.321	4.317	4.349	SERVER	ALL	4.321	1879.0	2575.0	2911.0			
+corescale91-loopback/rl1-c8	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	4.321	4.317	4.349	SERVER	get	3.889	1879.0	2575.0	2911.0			
+corescale91-loopback/rl1-c8	loopback	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	4.321	4.317	4.349	SERVER	set	0.432	1903.0	2607.0	2927.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=16	5	5	19.136	19.021	19.581	SERVER	ALL	19.136	799.0	1535.0	1903.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=16	5	5	19.136	19.021	19.581	SERVER	get	19.136	799.0	1535.0	1903.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	10.967	10.934	10.967	LINE	ALL	10.967	2767.0	7103.0	9087.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	10.967	10.934	10.967	LINE	get	10.967	2767.0	7103.0	9087.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=4	5	5	8.765	8.649	8.788	SERVER	ALL	8.765	447.0	879.0	1119.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=4	5	5	8.765	8.649	8.788	SERVER	set	8.765	447.0	879.0	1119.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	6.575	6.568	6.575	SERVER	ALL	6.575	4383.0	11007.0	12159.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	6.575	6.568	6.575	SERVER	set	6.575	4383.0	11007.0	12159.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.168	11.109	11.253	SERVER	ALL	11.168	2879.0	5151.0	6175.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.168	11.109	11.253	SERVER	get	10.052	2879.0	5151.0	6175.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.168	11.109	11.253	SERVER	set	1.117	2879.0	5151.0	6175.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=1	5	5	2.134	2.122	2.148	SERVER	ALL	2.134	463.0	951.0	1175.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=1	5	5	2.134	2.122	2.148	SERVER	set	2.134	463.0	951.0	1175.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	9.768	9.742	9.936	SERVER	ALL	9.768	1631.0	2847.0	3487.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	9.768	9.742	9.936	SERVER	get	8.791	1631.0	2847.0	3487.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	9.768	9.742	9.936	SERVER	set	0.977	1631.0	2863.0	3487.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	6.974	6.945	6.994	SERVER	ALL	6.974	567.0	1063.0	1303.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	6.974	6.945	6.994	SERVER	set	6.974	567.0	1063.0	1303.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.793	10.713	10.876	SERVER	ALL	10.793	1423.0	3231.0	4159.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.793	10.713	10.876	SERVER	get	5.397	1423.0	3231.0	4159.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.793	10.713	10.876	SERVER	set	5.397	1423.0	3231.0	4159.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.550	1.550	1.558	SERVER	ALL	1.550	663.0	1183.0	1359.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.550	1.550	1.558	SERVER	set	1.550	663.0	1183.0	1359.0			
+B-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.943	1.914	1.953	SERVER	ALL	1.943	527.0	599.0	767.0			
+B-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.943	1.914	1.953	SERVER	get	1.943	527.0	599.0	767.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=16	5	5	20.034	19.728	20.298	SERVER	ALL	20.034	775.0	1351.0	1687.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=16	5	5	20.034	19.728	20.298	SERVER	set	20.034	775.0	1351.0	1687.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.651	9.650	9.652	LINE	ALL	9.651	631.0	20223.0	39679.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.651	9.650	9.652	LINE	set	9.651	631.0	20223.0	39679.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=4	5	5	2.782	2.782	2.783	LINE	ALL	2.782	1455.0	2367.0	2847.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=4	5	5	2.782	2.782	2.783	LINE	get	2.782	1455.0	2367.0	2847.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.722	9.721	9.722	LINE	ALL	9.722	879.0	21247.0	35583.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	9.722	9.721	9.722	LINE	set	9.722	879.0	21247.0	35583.0			
+B-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	11.053	11.046	11.054	LINE	ALL	11.053	247.0	29311.0	208895.0			
+B-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	11.053	11.046	11.054	LINE	get	11.053	247.0	29311.0	208895.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=1	5	5	2.298	2.291	2.306	SERVER	ALL	2.298	431.0	895.0	1135.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=1	5	5	2.298	2.291	2.306	SERVER	get	2.298	431.0	895.0	1135.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=32	5	5	2.841	2.841	2.841	LINE	ALL	2.841	11135.0	21503.0	27775.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=32	5	5	2.841	2.841	2.841	LINE	get	2.841	11135.0	21503.0	27775.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.544	3.535	3.686	SERVER	ALL	3.544	239.0	1319.0	2447.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.544	3.535	3.686	SERVER	get	0.354	239.0	1319.0	2447.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.544	3.535	3.686	SERVER	set	3.189	239.0	1319.0	2431.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.631	5.604	5.640	SERVER	ALL	5.631	6015.0	8959.0	9791.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.631	5.604	5.640	SERVER	get	5.068	6015.0	8959.0	9791.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.631	5.604	5.640	SERVER	set	0.563	6015.0	8895.0	9791.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	8.789	8.729	8.824	SERVER	ALL	8.789	3631.0	5919.0	6943.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	8.789	8.729	8.824	SERVER	get	8.789	3631.0	5919.0	6943.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.871	6.823	6.964	SERVER	ALL	6.871	567.0	1127.0	1383.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.871	6.823	6.964	SERVER	get	0.687	567.0	1127.0	1383.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.871	6.823	6.964	SERVER	set	6.184	567.0	1127.0	1383.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	5.816	5.789	5.822	SERVER	ALL	5.816	5567.0	7839.0	8767.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	5.816	5.789	5.822	SERVER	get	5.816	5567.0	7839.0	8767.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.964	9.914	10.035	LINE/SERVER	ALL	9.964	1599.0	2735.0	3279.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=16	5	5	9.964	9.914	10.035	LINE/SERVER	get	9.964	1599.0	2735.0	3279.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.285	11.032	11.357	SERVER	ALL	11.285	2639.0	6783.0	9215.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.285	11.032	11.357	SERVER	get	5.642	2639.0	6783.0	9215.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	11.285	11.032	11.357	SERVER	set	5.642	2639.0	6783.0	9215.0			
+B-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	9.755	9.755	9.756	LINE	ALL	9.755	311.0	20863.0	37631.0			
+B-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32	3	3	9.755	9.755	9.756	LINE	set	9.755	311.0	20863.0	37631.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.971	10.966	10.976	LINE	ALL	10.971	2943.0	5055.0	5983.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32	5	5	10.971	10.966	10.976	LINE	get	10.971	2943.0	5055.0	5983.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=32	5	5	22.459	22.043	22.493	SERVER	ALL	22.459	1407.0	2623.0	3167.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=32	5	5	22.459	22.043	22.493	SERVER	get	22.459	1407.0	2623.0	3167.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.689	2.679	2.697	SERVER	ALL	2.689	367.0	799.0	1071.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.689	2.679	2.697	SERVER	get	2.420	367.0	799.0	1071.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.689	2.679	2.697	SERVER	set	0.269	367.0	807.0	1079.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.115	10.974	11.267	LINE/SERVER	ALL	11.115	2655.0	7231.0	8959.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.115	10.974	11.267	LINE/SERVER	get	10.004	2655.0	7231.0	8959.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.115	10.974	11.267	LINE/SERVER	set	1.112	2671.0	7231.0	9023.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.168	1.161	1.177	SERVER	ALL	1.168	871.0	1303.0	1463.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.168	1.161	1.177	SERVER	get	0.117	871.0	1303.0	1463.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.168	1.161	1.177	SERVER	set	1.051	871.0	1303.0	1463.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.813	8.703	8.857	SERVER	ALL	8.813	3439.0	7999.0	10495.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.813	8.703	8.857	SERVER	get	4.407	3439.0	8031.0	10495.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.813	8.703	8.857	SERVER	set	4.407	3439.0	7999.0	10431.0			
+B-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1	3	3	1.079	1.079	1.081	SERVER	ALL	1.079	943.0	1583.0	1759.0			
+B-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1	3	3	1.079	1.079	1.081	SERVER	get	1.079	943.0	1583.0	1759.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.211	7.136	7.297	SERVER	ALL	7.211	543.0	1007.0	1239.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=4	5	5	7.211	7.136	7.297	SERVER	get	7.211	543.0	1007.0	1239.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.611	8.607	8.717	SERVER	ALL	8.611	3759.0	6143.0	7103.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.611	8.607	8.717	SERVER	get	7.750	3759.0	6143.0	7103.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	8.611	8.607	8.717	SERVER	set	0.861	3775.0	6175.0	7135.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	9.740	9.646	9.747	LINE/SERVER	ALL	9.740	3071.0	8095.0	10239.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	9.740	9.646	9.747	LINE/SERVER	get	0.974	3071.0	8063.0	10239.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=16	3	3	9.740	9.646	9.747	LINE/SERVER	set	8.766	3071.0	8095.0	10239.0			
+B-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	1.977	1.977	1.986	SERVER	ALL	1.977	511.0	879.0	1063.0			
+B-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	1.977	1.977	1.986	SERVER	set	1.977	511.0	879.0	1063.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	10.635	10.635	10.636	LINE	ALL	10.635	863.0	26879.0	49407.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	10.635	10.635	10.636	LINE	get	1.063	863.0	26367.0	48639.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32	5	5	10.635	10.635	10.636	LINE	set	9.571	863.0	26879.0	49407.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.470	11.315	11.528	SERVER	ALL	11.470	2559.0	7775.0	11007.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.470	11.315	11.528	SERVER	get	5.735	2559.0	7775.0	11007.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	11.470	11.315	11.528	SERVER	set	5.735	2559.0	7775.0	11007.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.203	1.203	1.205	SERVER	ALL	1.203	847.0	1255.0	1399.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.203	1.203	1.205	SERVER	get	1.083	847.0	1255.0	1399.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.203	1.203	1.205	SERVER	set	0.120	839.0	1255.0	1399.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	7.116	7.072	7.151	SERVER	ALL	7.116	551.0	1055.0	1295.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	7.116	7.072	7.151	SERVER	get	6.404	551.0	1055.0	1295.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	7.116	7.072	7.151	SERVER	set	0.712	551.0	1055.0	1295.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.674	3.660	3.845	SERVER	ALL	3.674	223.0	1407.0	2767.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.674	3.660	3.845	SERVER	get	3.307	223.0	1407.0	2767.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.674	3.660	3.845	SERVER	set	0.367	231.0	1407.0	2767.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=1	5	5	2.831	2.819	2.842	SERVER	ALL	2.831	343.0	791.0	1111.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=1	5	5	2.831	2.819	2.842	SERVER	set	2.831	343.0	791.0	1111.0			
+B-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1	3	3	1.115	1.113	1.122	SERVER	ALL	1.115	951.0	1359.0	1607.0			
+B-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1	3	3	1.115	1.113	1.122	SERVER	set	1.115	951.0	1359.0	1607.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.552	1.550	1.559	SERVER	ALL	1.552	655.0	1167.0	1335.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.552	1.550	1.559	SERVER	get	0.155	663.0	1191.0	1367.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.552	1.550	1.559	SERVER	set	1.397	655.0	1159.0	1335.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=16	5	5	2.834	2.834	2.834	LINE	ALL	2.834	5663.0	10559.0	13759.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=16	5	5	2.834	2.834	2.834	LINE	get	2.834	5663.0	10559.0	13759.0			
+B-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32	3	3	1.541	1.535	1.543	SERVER	ALL	1.541	21247.0	21631.0	42495.0			
+B-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32	3	3	1.541	1.535	1.543	SERVER	set	1.541	21247.0	21631.0	42495.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.569	1.560	1.570	SERVER	ALL	1.569	655.0	1183.0	1351.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.569	1.560	1.570	SERVER	get	1.412	655.0	1183.0	1343.0			
+B-main	nic	C03	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.569	1.560	1.570	SERVER	set	0.157	663.0	1215.0	1367.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.660	2.653	2.667	SERVER	ALL	2.660	367.0	807.0	1055.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.660	2.653	2.667	SERVER	get	0.266	367.0	807.0	1063.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.660	2.653	2.667	SERVER	set	2.394	367.0	807.0	1055.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	10.640	10.636	10.640	LINE	ALL	10.640	1663.0	27135.0	49919.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	10.640	10.636	10.640	LINE	get	1.064	1663.0	26751.0	49151.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=64	3	3	10.640	10.636	10.640	LINE	set	9.576	1663.0	27135.0	49919.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.932	6.873	6.944	SERVER	ALL	6.932	575.0	1039.0	1255.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.932	6.873	6.944	SERVER	get	3.466	575.0	1039.0	1255.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=4	5	5	6.932	6.873	6.944	SERVER	set	3.466	575.0	1039.0	1255.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.204	1.197	1.206	SERVER	ALL	1.204	839.0	1263.0	1407.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.204	1.197	1.206	SERVER	get	1.204	839.0	1263.0	1407.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.696	2.674	2.707	SERVER	ALL	2.696	359.0	831.0	1103.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.696	2.674	2.707	SERVER	get	2.696	359.0	831.0	1103.0			
+B-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32	3	3	2.012	1.977	2.029	SERVER	ALL	2.012	16319.0	16767.0	23935.0			
+B-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32	3	3	2.012	1.977	2.029	SERVER	get	2.012	16319.0	16767.0	23935.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=32	5	5	2.737	2.737	2.737	LINE	ALL	2.737	11903.0	22399.0	31871.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=32	5	5	2.737	2.737	2.737	LINE	set	2.737	11903.0	22399.0	31871.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=1	5	5	2.850	2.831	2.861	SERVER	ALL	2.850	343.0	799.0	1103.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=1	5	5	2.850	2.831	2.861	SERVER	get	2.850	343.0	799.0	1103.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.175	1.167	1.182	SERVER	ALL	1.175	871.0	1287.0	1447.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.175	1.167	1.182	SERVER	set	1.175	871.0	1287.0	1447.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	9.717	9.717	9.718	LINE	ALL	9.717	799.0	27263.0	48639.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	9.717	9.717	9.718	LINE	set	9.717	799.0	27263.0	48639.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.720	3.720	3.740	SERVER	ALL	3.720	223.0	1567.0	3279.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.720	3.720	3.740	SERVER	get	1.860	223.0	1567.0	3279.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=64	3	3	3.720	3.720	3.740	SERVER	set	1.860	223.0	1559.0	3279.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.697	9.682	9.709	LINE	ALL	9.697	2991.0	8063.0	10559.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.697	9.682	9.709	LINE	set	9.697	2991.0	8063.0	10559.0			
+B-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.416	6.415	6.424	SERVER	ALL	6.416	4991.0	8639.0	10175.0			
+B-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.416	6.415	6.424	SERVER	get	6.416	4991.0	8639.0	10175.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.174	1.152	1.176	SERVER	ALL	1.174	863.0	1287.0	1439.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.174	1.152	1.176	SERVER	get	0.587	863.0	1287.0	1439.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=8	3	3	1.174	1.152	1.176	SERVER	set	0.587	863.0	1295.0	1439.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=4	5	5	2.722	2.722	2.723	LINE	ALL	2.722	239.0	17919.0	33279.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=4	5	5	2.722	2.722	2.723	LINE	set	2.722	239.0	17919.0	33279.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.652	2.644	2.673	SERVER	ALL	2.652	367.0	815.0	1079.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.652	2.644	2.673	SERVER	get	1.326	367.0	823.0	1079.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1	5	5	2.652	2.644	2.673	SERVER	set	1.326	367.0	815.0	1079.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.558	1.553	1.568	SERVER	ALL	1.558	663.0	1159.0	1335.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.558	1.553	1.568	SERVER	get	1.558	663.0	1159.0	1335.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.649	5.610	5.664	SERVER	ALL	5.649	5695.0	11263.0	14783.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.649	5.610	5.664	SERVER	get	2.824	5695.0	11327.0	14847.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	5.649	5.610	5.664	SERVER	set	2.824	5695.0	11199.0	14719.0			
+B-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.686	6.672	6.729	SERVER	ALL	6.686	4735.0	9983.0	12799.0			
+B-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	3	3	6.686	6.672	6.729	SERVER	set	6.686	4735.0	9983.0	12799.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	6.533	6.514	6.549	SERVER	ALL	6.533	4607.0	11647.0	12863.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	6.533	6.514	6.549	SERVER	get	0.653	4607.0	11647.0	12863.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=32,cores=8	3	3	6.533	6.514	6.549	SERVER	set	5.879	4607.0	11647.0	12863.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=4	5	5	8.704	8.680	8.794	SERVER	ALL	8.704	447.0	887.0	1127.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=4	5	5	8.704	8.680	8.794	SERVER	get	8.704	447.0	887.0	1127.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=32	5	5	23.035	22.932	23.561	SERVER	ALL	23.035	1303.0	2687.0	3263.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=32,pipeline=32	5	5	23.035	22.932	23.561	SERVER	set	23.035	1303.0	2687.0	3263.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.668	2.657	2.678	SERVER	ALL	2.668	367.0	815.0	1087.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1	5	5	2.668	2.657	2.678	SERVER	set	2.668	367.0	815.0	1087.0			
+B-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.910	1.908	1.939	SERVER	ALL	1.910	543.0	607.0	767.0			
+B-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1	3	3	1.910	1.908	1.939	SERVER	set	1.910	543.0	607.0	767.0			
+B-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.045	2.045	2.048	SERVER	ALL	2.045	495.0	855.0	1031.0			
+B-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	3	3	2.045	2.045	2.048	SERVER	get	2.045	495.0	855.0	1031.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.850	3.713	3.915	SERVER	ALL	3.850	215.0	1519.0	3311.0			
+B-main	nic	C01	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.850	3.713	3.915	SERVER	get	3.850	215.0	1519.0	3311.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=16	5	5	2.738	2.738	2.738	LINE	ALL	2.738	5823.0	15871.0	26111.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=1024,pipeline=16	5	5	2.738	2.738	2.738	LINE	set	2.738	5823.0	15871.0	26111.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.609	10.598	10.612	LINE	ALL	10.609	1407.0	3599.0	6719.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.609	10.598	10.612	LINE	get	1.061	1407.0	3583.0	6815.0			
+B-main	nic	C05	tomokv-1s	1.1	0	1	0	pipeline=16	5	5	10.609	10.598	10.612	LINE	set	9.548	1407.0	3599.0	6719.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.592	3.584	3.614	SERVER	ALL	3.592	231.0	1311.0	2447.0			
+B-main	nic	C02	tomokv-1s	1.1	0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.592	3.584	3.614	SERVER	set	3.592	231.0	1311.0	2447.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.560	1.554	1.561	SERVER	ALL	1.560	655.0	1199.0	1359.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.560	1.554	1.561	SERVER	get	0.780	655.0	1207.0	1359.0			
+B-main	nic	C04	tomokv-1s	1.1	0	1	0	pipeline=1,cores=16	3	3	1.560	1.554	1.561	SERVER	set	0.780	655.0	1191.0	1351.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.576	8.365	8.698	SERVER	ALL	8.576	3663.0	7167.0	8959.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.576	8.365	8.698	SERVER	get	4.288	3663.0	7167.0	8959.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.576	8.365	8.698	SERVER	set	4.288	3663.0	7167.0	8959.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.362	8.240	8.372	SERVER	ALL	8.362	3807.0	6303.0	7551.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.362	8.240	8.372	SERVER	get	7.526	3807.0	6303.0	7551.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.362	8.240	8.372	SERVER	set	0.836	3807.0	6303.0	7551.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=4	5	5	4.109	4.091	4.144	SERVER	ALL	4.109	967.0	1695.0	2399.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=4	5	5	4.109	4.091	4.144	SERVER	get	0.411	959.0	1687.0	2399.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=4	5	5	4.109	4.091	4.144	SERVER	set	3.698	967.0	1695.0	2399.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32	5	5	11.054	11.051	11.055	LINE	ALL	11.054	247.0	28927.0	208895.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32	5	5	11.054	11.051	11.055	LINE	get	11.054	247.0	28927.0	208895.0			
+A-main	nic	C05	redis		0	1	0	pipeline=4	5	5	1.604	1.583	1.607	SERVER	ALL	1.604	2559.0	2799.0	2959.0			
+A-main	nic	C05	redis		0	1	0	pipeline=4	5	5	1.604	1.583	1.607	SERVER	get	0.160	2559.0	2799.0	2959.0			
+A-main	nic	C05	redis		0	1	0	pipeline=4	5	5	1.604	1.583	1.607	SERVER	set	1.443	2559.0	2799.0	2959.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=4	5	5	4.170	4.147	4.185	SERVER	ALL	4.170	959.0	1583.0	1911.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=4	5	5	4.170	4.147	4.185	SERVER	get	4.170	959.0	1583.0	1911.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.556	3.521	3.580	SERVER	ALL	3.556	8703.0	20607.0	26111.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.556	3.521	3.580	SERVER	get	0.356	8703.0	20607.0	26111.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.556	3.521	3.580	SERVER	set	3.201	8703.0	20607.0	26111.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=64	3	3	1.377	1.377	1.381	SERVER	ALL	1.377	23167.0	46335.0	46847.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=64	3	3	1.377	1.377	1.381	SERVER	get	0.689	23167.0	46335.0	46847.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=64	3	3	1.377	1.377	1.381	SERVER	set	0.689	23167.0	46335.0	46847.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.414	3.379	3.444	SERVER	ALL	3.414	255.0	1135.0	1999.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.414	3.379	3.444	SERVER	get	0.341	255.0	1135.0	1991.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.414	3.379	3.444	SERVER	set	3.073	255.0	1135.0	1999.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=4	5	5	1.775	1.772	1.790	SERVER	ALL	1.775	2303.0	2543.0	2671.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=4	5	5	1.775	1.772	1.790	SERVER	set	1.775	2303.0	2543.0	2671.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=4	5	5	5.110	5.078	5.229	SERVER	ALL	5.110	791.0	1207.0	1431.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=4	5	5	5.110	5.078	5.229	SERVER	get	5.110	791.0	1207.0	1431.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=64	3	3	1.114	1.113	1.119	SERVER	ALL	1.114	959.0	1415.0	1679.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=64	3	3	1.114	1.113	1.119	SERVER	get	0.111	959.0	1415.0	1671.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=64	3	3	1.114	1.113	1.119	SERVER	set	1.002	959.0	1415.0	1679.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=1	5	5	2.054	2.042	2.102	SERVER	ALL	2.054	495.0	855.0	1031.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=1	5	5	2.054	2.042	2.102	SERVER	set	2.054	495.0	855.0	1031.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.799	0.797	0.811	SERVER	ALL	0.799	1375.0	1783.0	1999.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.799	0.797	0.811	SERVER	get	0.799	1375.0	1783.0	1999.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.299	2.282	2.306	SERVER	ALL	2.299	13055.0	35839.0	47359.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.299	2.282	2.306	SERVER	set	2.299	13055.0	35839.0	47359.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=16	5	5	2.837	2.837	2.838	LINE	ALL	2.837	5791.0	7807.0	11199.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=16	5	5	2.837	2.837	2.838	LINE	get	2.837	5791.0	7807.0	11199.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=4	5	5	4.170	4.138	4.195	SERVER	ALL	4.170	951.0	1647.0	2335.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=4	5	5	4.170	4.138	4.195	SERVER	set	4.170	951.0	1647.0	2335.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=8	3	3	0.935	0.933	0.936	SERVER	ALL	0.935	1095.0	1159.0	1311.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=8	3	3	0.935	0.933	0.936	SERVER	get	0.841	1095.0	1159.0	1311.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=8	3	3	0.935	0.933	0.936	SERVER	set	0.093	1095.0	1159.0	1319.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=16	5	5	10.730	10.652	10.799	LINE	ALL	10.730	1527.0	2127.0	9023.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=16	5	5	10.730	10.652	10.799	LINE	get	10.730	1527.0	2127.0	9023.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=4	5	5	1.061	1.052	1.068	SERVER	ALL	1.061	3855.0	4095.0	4287.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=4	5	5	1.061	1.052	1.068	SERVER	set	1.061	3855.0	4095.0	4287.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=16	3	3	10.648	10.643	10.649	LINE	ALL	10.648	1559.0	12735.0	16767.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=16	3	3	10.648	10.643	10.649	LINE	get	1.065	1559.0	12735.0	16767.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=16	3	3	10.648	10.643	10.649	LINE	set	9.583	1559.0	12735.0	16767.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=4	5	5	3.971	3.962	3.991	SERVER	ALL	3.971	1015.0	1655.0	1999.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=4	5	5	3.971	3.962	3.991	SERVER	set	3.971	1015.0	1655.0	1999.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.666	3.659	3.675	SERVER	ALL	3.666	8767.0	15679.0	18559.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.666	3.659	3.675	SERVER	get	3.666	8767.0	15679.0	18559.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.120	1.118	1.121	SERVER	ALL	1.120	951.0	1303.0	1447.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.120	1.118	1.121	SERVER	set	1.120	951.0	1303.0	1447.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.790	0.784	0.794	SERVER	ALL	0.790	1391.0	1807.0	2015.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.790	0.784	0.794	SERVER	get	0.711	1391.0	1807.0	2015.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.790	0.784	0.794	SERVER	set	0.079	1391.0	1807.0	2031.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1	5	5	1.936	1.924	1.941	SERVER	ALL	1.936	535.0	599.0	751.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1	5	5	1.936	1.924	1.941	SERVER	get	0.968	535.0	599.0	751.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1	5	5	1.936	1.924	1.941	SERVER	set	0.968	535.0	599.0	751.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	2.086	2.040	2.091	SERVER	ALL	2.086	15743.0	16255.0	22271.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	2.086	2.040	2.091	SERVER	get	2.086	15743.0	16255.0	22271.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.401	3.386	3.498	SERVER	ALL	3.401	255.0	1215.0	2191.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.401	3.386	3.498	SERVER	get	1.700	255.0	1215.0	2191.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.401	3.386	3.498	SERVER	set	1.700	255.0	1215.0	2191.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.115	1.109	1.119	SERVER	ALL	1.115	959.0	1303.0	1447.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.115	1.109	1.119	SERVER	get	0.111	959.0	1303.0	1439.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.115	1.109	1.119	SERVER	set	1.003	959.0	1303.0	1447.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=16	5	5	9.647	9.646	9.654	LINE	ALL	9.647	359.0	19839.0	38399.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=16	5	5	9.647	9.646	9.654	LINE	set	9.647	359.0	19839.0	38399.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.317	3.305	3.330	SERVER	ALL	3.317	9407.0	21375.0	26623.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.317	3.305	3.330	SERVER	get	1.658	9407.0	21375.0	26751.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.317	3.305	3.330	SERVER	set	1.658	9407.0	21375.0	26623.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=1	5	5	1.862	1.848	1.866	SERVER	ALL	1.862	543.0	927.0	1111.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=1	5	5	1.862	1.848	1.866	SERVER	get	1.862	543.0	927.0	1111.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=4	5	5	1.762	1.741	1.771	SERVER	ALL	1.762	2335.0	2751.0	3279.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=4	5	5	1.762	1.741	1.771	SERVER	get	1.762	2335.0	2751.0	3279.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	1.529	1.523	1.532	SERVER	ALL	1.529	21375.0	21759.0	43007.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	1.529	1.523	1.532	SERVER	set	1.529	21375.0	21759.0	43007.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.095	1.094	1.101	SERVER	ALL	1.095	935.0	1231.0	1415.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.095	1.094	1.101	SERVER	set	1.095	935.0	1231.0	1415.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=32	5	5	2.842	2.840	2.842	LINE	ALL	2.842	11583.0	16767.0	23167.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=32	5	5	2.842	2.840	2.842	LINE	get	2.842	11583.0	16767.0	23167.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.954	0.946	0.962	SERVER	ALL	0.954	1063.0	1767.0	2015.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.954	0.946	0.962	SERVER	set	0.954	1063.0	1767.0	2015.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1	5	5	1.082	1.069	1.085	SERVER	ALL	1.082	943.0	1575.0	1759.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1	5	5	1.082	1.069	1.085	SERVER	get	1.082	943.0	1575.0	1759.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=64	3	3	12.248	12.243	12.252	LINE	ALL	12.248	191.0	27647.0	243711.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=64	3	3	12.248	12.243	12.252	LINE	get	11.023	191.0	27647.0	243711.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=64	3	3	12.248	12.243	12.252	LINE	set	1.225	191.0	27647.0	241663.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32	5	5	10.658	10.657	10.658	LINE	ALL	10.658	271.0	20479.0	37375.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32	5	5	10.658	10.657	10.658	LINE	get	1.066	271.0	20223.0	36863.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32	5	5	10.658	10.657	10.658	LINE	set	9.592	271.0	20607.0	37375.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=64	3	3	1.097	1.088	1.097	SERVER	ALL	1.097	927.0	1559.0	1735.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=64	3	3	1.097	1.088	1.097	SERVER	get	0.987	927.0	1559.0	1735.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=64	3	3	1.097	1.088	1.097	SERVER	set	0.110	927.0	1559.0	1743.0			
+A-main	nic	C05	redis		0	1	0	pipeline=16	5	5	1.743	1.699	1.745	SERVER	ALL	1.743	9407.0	10047.0	17535.0			
+A-main	nic	C05	redis		0	1	0	pipeline=16	5	5	1.743	1.699	1.745	SERVER	get	0.174	9407.0	10047.0	17407.0			
+A-main	nic	C05	redis		0	1	0	pipeline=16	5	5	1.743	1.699	1.745	SERVER	set	1.568	9407.0	10047.0	17535.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32	5	5	6.644	6.570	6.678	SERVER	ALL	6.644	4735.0	10303.0	13503.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32	5	5	6.644	6.570	6.678	SERVER	set	6.644	4735.0	10303.0	13503.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=4	5	5	2.743	2.742	2.743	LINE	ALL	2.743	1423.0	3311.0	12991.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=4	5	5	2.743	2.742	2.743	LINE	set	2.743	1423.0	3311.0	12991.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.141	1.140	1.151	SERVER	ALL	1.141	935.0	1279.0	1415.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.141	1.140	1.151	SERVER	get	1.141	935.0	1279.0	1415.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=64	3	3	1.092	1.090	1.098	SERVER	ALL	1.092	967.0	1503.0	1711.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=64	3	3	1.092	1.090	1.098	SERVER	get	0.546	967.0	1503.0	1711.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=64	3	3	1.092	1.090	1.098	SERVER	set	0.546	967.0	1503.0	1719.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.076	1.072	1.088	SERVER	ALL	1.076	967.0	1279.0	1471.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	1.076	1.072	1.088	SERVER	get	1.076	967.0	1279.0	1471.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=16	3	3	1.246	1.242	1.253	SERVER	ALL	1.246	823.0	855.0	975.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=16	3	3	1.246	1.242	1.253	SERVER	get	1.121	823.0	855.0	975.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=16	3	3	1.246	1.242	1.253	SERVER	set	0.125	823.0	855.0	983.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.759	0.757	0.764	SERVER	ALL	0.759	1447.0	1903.0	2127.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.759	0.757	0.764	SERVER	get	0.076	1447.0	1903.0	2127.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.759	0.757	0.764	SERVER	set	0.683	1447.0	1903.0	2127.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1	5	5	2.410	2.376	2.416	SERVER	ALL	2.410	415.0	735.0	911.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1	5	5	2.410	2.376	2.416	SERVER	get	0.241	415.0	727.0	911.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1	5	5	2.410	2.376	2.416	SERVER	set	2.169	415.0	735.0	911.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.942	0.933	0.943	SERVER	ALL	0.942	1087.0	1143.0	1383.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.942	0.933	0.943	SERVER	get	0.942	1087.0	1143.0	1383.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=4	5	5	1.599	1.565	1.603	SERVER	ALL	1.599	2559.0	3071.0	3359.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=4	5	5	1.599	1.565	1.603	SERVER	set	1.599	2559.0	3071.0	3359.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=16	5	5	8.478	8.383	8.563	SERVER	ALL	8.478	1839.0	3679.0	4543.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=16	5	5	8.478	8.383	8.563	SERVER	get	8.478	1839.0	3679.0	4543.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32	5	5	1.997	1.988	2.030	SERVER	ALL	1.997	16511.0	17023.0	23935.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32	5	5	1.997	1.988	2.030	SERVER	get	1.997	16511.0	17023.0	23935.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1	5	5	1.108	1.096	1.116	SERVER	ALL	1.108	959.0	1407.0	1671.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1	5	5	1.108	1.096	1.116	SERVER	get	0.111	959.0	1399.0	1671.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1	5	5	1.108	1.096	1.116	SERVER	set	0.997	959.0	1407.0	1671.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	ALL	2.744	4799.0	23679.0	43519.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	set	2.744	4799.0	23679.0	43519.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.342	1.327	1.348	SERVER	ALL	1.342	751.0	1055.0	1167.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.342	1.327	1.348	SERVER	get	1.342	751.0	1055.0	1167.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.688	3.685	3.699	SERVER	ALL	3.688	8703.0	15679.0	18687.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.688	3.685	3.699	SERVER	get	3.688	8703.0	15679.0	18687.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=4	5	5	2.556	2.554	2.565	SERVER	ALL	2.556	1599.0	2239.0	2495.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=1024,pipeline=4	5	5	2.556	2.554	2.565	SERVER	get	2.556	1599.0	2239.0	2495.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=4	5	5	2.763	2.761	2.764	LINE	ALL	2.763	975.0	11007.0	20351.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=4	5	5	2.763	2.761	2.764	LINE	get	2.763	975.0	11007.0	20351.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=64	3	3	7.867	7.858	7.906	SERVER	ALL	7.867	4031.0	7519.0	9215.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=64	3	3	7.867	7.858	7.906	SERVER	get	3.934	4031.0	7519.0	9215.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=64	3	3	7.867	7.858	7.906	SERVER	set	3.934	4031.0	7519.0	9215.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.309	1.301	1.323	SERVER	ALL	1.309	775.0	1095.0	1239.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.309	1.301	1.323	SERVER	get	0.654	775.0	1095.0	1239.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.309	1.301	1.323	SERVER	set	0.654	775.0	1095.0	1239.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=1	5	5	2.539	2.524	2.564	SERVER	ALL	2.539	391.0	719.0	919.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=1	5	5	2.539	2.524	2.564	SERVER	set	2.539	391.0	719.0	919.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.316	8.157	8.338	SERVER	ALL	8.316	3807.0	7263.0	9023.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.316	8.157	8.338	SERVER	set	8.316	3807.0	7263.0	9023.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1	5	5	2.447	2.414	2.469	SERVER	ALL	2.447	407.0	727.0	911.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1	5	5	2.447	2.414	2.469	SERVER	get	2.202	407.0	727.0	911.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1	5	5	2.447	2.414	2.469	SERVER	set	0.245	407.0	727.0	919.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	ALL	2.744	4671.0	22911.0	41215.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	set	2.744	4671.0	22911.0	41215.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	1.500	1.496	1.507	SERVER	ALL	1.500	21887.0	22143.0	43775.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	1.500	1.496	1.507	SERVER	set	1.500	21887.0	22143.0	43775.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=16	5	5	5.827	5.799	5.888	SERVER	ALL	5.827	2751.0	4319.0	5119.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=16	5	5	5.827	5.799	5.888	SERVER	get	5.827	2751.0	4319.0	5119.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=4	5	5	6.541	6.499	6.572	SERVER	ALL	6.541	623.0	711.0	887.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=4	5	5	6.541	6.499	6.572	SERVER	get	3.270	623.0	711.0	887.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=4	5	5	6.541	6.499	6.572	SERVER	set	3.270	623.0	711.0	887.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=16	3	3	1.252	1.231	1.257	SERVER	ALL	1.252	823.0	855.0	967.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=16	3	3	1.252	1.231	1.257	SERVER	get	0.626	823.0	855.0	967.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=16	3	3	1.252	1.231	1.257	SERVER	set	0.626	823.0	855.0	967.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1	5	5	1.922	1.902	1.935	SERVER	ALL	1.922	535.0	599.0	775.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1	5	5	1.922	1.902	1.935	SERVER	set	1.922	535.0	599.0	775.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=1	5	5	2.166	2.144	2.172	SERVER	ALL	2.166	471.0	823.0	1007.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=1	5	5	2.166	2.144	2.172	SERVER	get	2.166	471.0	823.0	1007.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.206	2.204	2.210	SERVER	ALL	2.206	14335.0	28287.0	34559.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.206	2.204	2.210	SERVER	get	2.206	14335.0	28287.0	34559.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=64	3	3	1.343	1.333	1.356	SERVER	ALL	1.343	24447.0	24959.0	48639.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=64	3	3	1.343	1.333	1.356	SERVER	get	0.134	24447.0	24959.0	48639.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=64	3	3	1.343	1.333	1.356	SERVER	set	1.208	24447.0	24959.0	48639.0			
+A-main	nic	C03	redis		0	1	0	pipeline=4	5	5	1.960	1.944	1.966	SERVER	ALL	1.960	2095.0	2271.0	2399.0			
+A-main	nic	C03	redis		0	1	0	pipeline=4	5	5	1.960	1.944	1.966	SERVER	get	1.764	2095.0	2271.0	2399.0			
+A-main	nic	C03	redis		0	1	0	pipeline=4	5	5	1.960	1.944	1.966	SERVER	set	0.196	2095.0	2271.0	2399.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32	5	5	1.340	1.329	1.345	SERVER	ALL	1.340	24447.0	24959.0	48895.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32	5	5	1.340	1.329	1.345	SERVER	get	0.134	24447.0	24959.0	48895.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32	5	5	1.340	1.329	1.345	SERVER	set	1.206	24447.0	24959.0	48895.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.466	8.450	8.552	SERVER	ALL	8.466	3775.0	6143.0	7423.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.466	8.450	8.552	SERVER	get	8.466	3775.0	6143.0	7423.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.415	8.384	8.498	SERVER	ALL	8.415	3791.0	5951.0	7263.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.415	8.384	8.498	SERVER	get	7.573	3791.0	5951.0	7263.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	8.415	8.384	8.498	SERVER	set	0.841	3791.0	5951.0	7263.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=4	5	5	3.936	3.907	3.959	SERVER	ALL	3.936	1023.0	1671.0	2039.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=4	5	5	3.936	3.907	3.959	SERVER	get	0.394	1023.0	1671.0	2031.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=4	5	5	3.936	3.907	3.959	SERVER	set	3.542	1023.0	1671.0	2039.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=64	3	3	2.647	2.623	2.690	SERVER	ALL	2.647	327.0	1255.0	3679.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=64	3	3	2.647	2.623	2.690	SERVER	get	2.382	327.0	1255.0	3679.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1,cores=64	3	3	2.647	2.623	2.690	SERVER	set	0.265	327.0	1255.0	3743.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=64	3	3	10.672	10.667	10.673	LINE	ALL	10.672	2927.0	11903.0	20735.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=64	3	3	10.672	10.667	10.673	LINE	get	1.067	2911.0	11903.0	20607.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=64	3	3	10.672	10.667	10.673	LINE	set	9.605	2927.0	11967.0	20863.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=64	3	3	2.904	2.699	2.944	SERVER	ALL	2.904	311.0	951.0	2383.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=64	3	3	2.904	2.699	2.944	SERVER	get	1.452	311.0	951.0	2367.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=64	3	3	2.904	2.699	2.944	SERVER	set	1.452	311.0	959.0	2399.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=4	5	5	4.052	4.037	4.059	SERVER	ALL	4.052	991.0	1615.0	1951.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=4	5	5	4.052	4.037	4.059	SERVER	get	3.647	991.0	1615.0	1951.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=4	5	5	4.052	4.037	4.059	SERVER	set	0.405	991.0	1615.0	1959.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.759	9.759	9.759	LINE	ALL	9.759	1631.0	28543.0	53503.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.759	9.759	9.759	LINE	set	9.759	1631.0	28543.0	53503.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=4	5	5	7.388	7.343	7.434	SERVER	ALL	7.388	551.0	647.0	831.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=4	5	5	7.388	7.343	7.434	SERVER	get	7.388	551.0	647.0	831.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.760	0.755	0.764	SERVER	ALL	0.760	1447.0	1895.0	2111.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.760	0.755	0.764	SERVER	set	0.760	1447.0	1895.0	2111.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=16	5	5	12.188	12.184	12.194	LINE	ALL	12.188	999.0	2703.0	14079.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=16	5	5	12.188	12.184	12.194	LINE	get	10.969	999.0	2703.0	14079.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=16	5	5	12.188	12.184	12.194	LINE	set	1.219	999.0	2703.0	14143.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=32	5	5	29.827	29.494	30.393	SERVER	ALL	29.827	895.0	2447.0	3727.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=32	5	5	29.827	29.494	30.393	SERVER	set	29.827	895.0	2447.0	3727.0			
+A-main	nic	C04	redis		0	1	0	pipeline=4	5	5	1.494	1.471	1.502	SERVER	ALL	1.494	2751.0	2975.0	3167.0			
+A-main	nic	C04	redis		0	1	0	pipeline=4	5	5	1.494	1.471	1.502	SERVER	get	0.747	2751.0	2975.0	3167.0			
+A-main	nic	C04	redis		0	1	0	pipeline=4	5	5	1.494	1.471	1.502	SERVER	set	0.747	2751.0	2975.0	3167.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=16	5	5	21.039	20.907	21.116	SERVER	ALL	21.039	743.0	1103.0	1399.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=16	5	5	21.039	20.907	21.116	SERVER	set	21.039	743.0	1103.0	1399.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	1.088	1.088	1.092	SERVER	ALL	1.088	895.0	1607.0	1775.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	1.088	1.088	1.092	SERVER	get	1.088	895.0	1607.0	1775.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=16	5	5	6.078	6.066	6.111	SERVER	ALL	6.078	2575.0	5279.0	6463.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=16	5	5	6.078	6.066	6.111	SERVER	get	0.608	2575.0	5279.0	6463.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=16	5	5	6.078	6.066	6.111	SERVER	set	5.470	2575.0	5279.0	6463.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32	5	5	1.843	1.819	1.877	SERVER	ALL	1.843	17791.0	18303.0	25599.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32	5	5	1.843	1.819	1.877	SERVER	get	1.658	17791.0	18303.0	25599.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32	5	5	1.843	1.819	1.877	SERVER	set	0.184	17919.0	18303.0	25727.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=8	3	3	6.006	5.992	6.012	SERVER	ALL	6.006	5471.0	5887.0	8447.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=8	3	3	6.006	5.992	6.012	SERVER	get	5.405	5471.0	5887.0	8447.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=8	3	3	6.006	5.992	6.012	SERVER	set	0.601	5471.0	5887.0	8447.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=4	5	5	2.735	2.733	2.735	LINE	ALL	2.735	1223.0	9087.0	19199.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=4	5	5	2.735	2.733	2.735	LINE	set	2.735	1223.0	9087.0	19199.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.631	8.391	8.783	SERVER	ALL	8.631	3647.0	7167.0	8959.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.631	8.391	8.783	SERVER	set	8.631	3647.0	7167.0	8959.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=32	5	5	2.748	2.747	2.748	LINE	ALL	2.748	11711.0	25215.0	38143.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=32	5	5	2.748	2.747	2.748	LINE	set	2.748	11711.0	25215.0	38143.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=16	5	5	2.836	2.835	2.837	LINE	ALL	2.836	5791.0	7935.0	11263.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=16	5	5	2.836	2.835	2.837	LINE	get	2.836	5791.0	7935.0	11263.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=32	5	5	2.742	2.741	2.742	LINE	ALL	2.742	11903.0	22399.0	31999.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=32	5	5	2.742	2.741	2.742	LINE	set	2.742	11903.0	22399.0	31999.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=32	5	5	2.843	2.842	2.843	LINE	ALL	2.843	11583.0	16319.0	23167.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=32	5	5	2.843	2.842	2.843	LINE	get	2.843	11583.0	16319.0	23167.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.456	3.430	3.460	SERVER	ALL	3.456	8959.0	21119.0	26879.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.456	3.430	3.460	SERVER	get	0.346	8959.0	21119.0	26879.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.456	3.430	3.460	SERVER	set	3.110	8959.0	21119.0	26879.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=4	5	5	4.080	4.042	4.114	SERVER	ALL	4.080	975.0	1631.0	2079.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=4	5	5	4.080	4.042	4.114	SERVER	get	2.040	975.0	1631.0	2079.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=4	5	5	4.080	4.042	4.114	SERVER	set	2.040	975.0	1631.0	2079.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.312	1.297	1.312	SERVER	ALL	1.312	767.0	1087.0	1303.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.312	1.297	1.312	SERVER	get	0.131	767.0	1087.0	1295.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.312	1.297	1.312	SERVER	set	1.181	767.0	1087.0	1303.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=32	5	5	1.349	1.341	1.368	SERVER	ALL	1.349	28543.0	29951.0	30591.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=32	5	5	1.349	1.341	1.368	SERVER	set	1.349	28543.0	29951.0	30591.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=16	5	5	7.632	7.619	7.755	SERVER	ALL	7.632	2063.0	3951.0	4863.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=16	5	5	7.632	7.619	7.755	SERVER	set	7.632	2063.0	3951.0	4863.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32	5	5	1.368	1.348	1.378	SERVER	ALL	1.368	23295.0	46591.0	47103.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32	5	5	1.368	1.348	1.378	SERVER	get	0.684	23295.0	46591.0	47103.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32	5	5	1.368	1.348	1.378	SERVER	set	0.684	23295.0	46591.0	47103.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=4	5	5	6.577	6.488	6.601	SERVER	ALL	6.577	623.0	711.0	919.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=4	5	5	6.577	6.488	6.601	SERVER	set	6.577	623.0	711.0	919.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.329	1.323	1.342	SERVER	ALL	1.329	759.0	1055.0	1175.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.329	1.323	1.342	SERVER	get	1.196	759.0	1055.0	1175.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=16	3	3	1.329	1.323	1.342	SERVER	set	0.133	767.0	1055.0	1183.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=4	5	5	6.843	6.799	6.873	SERVER	ALL	6.843	591.0	695.0	871.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=4	5	5	6.843	6.799	6.873	SERVER	get	6.158	591.0	695.0	871.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=4	5	5	6.843	6.799	6.873	SERVER	set	0.684	591.0	695.0	871.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=16	3	3	9.543	9.532	9.559	SERVER	ALL	9.543	3439.0	3567.0	4767.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=16	3	3	9.543	9.532	9.559	SERVER	get	8.589	3439.0	3567.0	4767.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32,cores=16	3	3	9.543	9.532	9.559	SERVER	set	0.954	3439.0	3567.0	4799.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=4	5	5	2.703	2.702	2.703	LINE	ALL	2.703	479.0	15807.0	32639.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=4	5	5	2.703	2.702	2.703	LINE	set	2.703	479.0	15807.0	32639.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=8	3	3	0.958	0.951	0.963	SERVER	ALL	0.958	1055.0	1791.0	2023.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=8	3	3	0.958	0.951	0.963	SERVER	get	0.096	1055.0	1791.0	2023.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=8	3	3	0.958	0.951	0.963	SERVER	set	0.863	1055.0	1791.0	2023.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1	5	5	1.941	1.907	1.972	SERVER	ALL	1.941	535.0	607.0	759.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1	5	5	1.941	1.907	1.972	SERVER	get	1.747	535.0	607.0	751.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=1	5	5	1.941	1.907	1.972	SERVER	set	0.194	535.0	607.0	767.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32	5	5	6.130	6.099	6.155	SERVER	ALL	6.130	5215.0	9023.0	10751.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32	5	5	6.130	6.099	6.155	SERVER	get	5.517	5215.0	9023.0	10751.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32	5	5	6.130	6.099	6.155	SERVER	set	0.613	5215.0	9023.0	10751.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.814	9.793	9.847	SERVER	ALL	9.814	3343.0	3455.0	4703.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	9.814	9.793	9.847	SERVER	get	9.814	3343.0	3455.0	4703.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32	5	5	1.543	1.514	1.555	SERVER	ALL	1.543	21247.0	21503.0	42495.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32	5	5	1.543	1.514	1.555	SERVER	set	1.543	21247.0	21503.0	42495.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=16	3	3	1.317	1.308	1.323	SERVER	ALL	1.317	24831.0	25343.0	49663.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=16	3	3	1.317	1.308	1.323	SERVER	get	0.132	24831.0	25343.0	49663.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=16	3	3	1.317	1.308	1.323	SERVER	set	1.185	24831.0	25343.0	49663.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=1	5	5	1.026	1.020	1.036	SERVER	ALL	1.026	1007.0	1631.0	1823.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=1	5	5	1.026	1.020	1.036	SERVER	get	1.026	1007.0	1631.0	1823.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=16	5	5	8.275	8.212	8.307	SERVER	ALL	8.275	1879.0	3871.0	4799.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=16	5	5	8.275	8.212	8.307	SERVER	get	8.275	1879.0	3871.0	4799.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.212	2.208	2.215	SERVER	ALL	2.212	13631.0	36607.0	48639.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.212	2.208	2.215	SERVER	get	0.221	13631.0	36607.0	48639.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.212	2.208	2.215	SERVER	set	1.991	13631.0	36607.0	48639.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.877	0.872	0.883	SERVER	ALL	0.877	1159.0	1615.0	1751.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.877	0.872	0.883	SERVER	set	0.877	1159.0	1615.0	1751.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.121	2.114	2.121	SERVER	ALL	2.121	14975.0	29823.0	36607.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.121	2.114	2.121	SERVER	get	1.909	14975.0	29823.0	36607.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.121	2.114	2.121	SERVER	set	0.212	14975.0	29823.0	36607.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	1.555	1.534	1.555	SERVER	ALL	1.555	21119.0	21375.0	42239.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	1.555	1.534	1.555	SERVER	set	1.555	21119.0	21375.0	42239.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.040	3.040	3.058	SERVER	ALL	3.040	311.0	927.0	1431.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.040	3.040	3.058	SERVER	get	0.304	311.0	927.0	1431.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.040	3.040	3.058	SERVER	set	2.736	311.0	927.0	1431.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=16	5	5	13.907	13.838	14.038	SERVER	ALL	13.907	1159.0	1311.0	1695.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=16	5	5	13.907	13.838	14.038	SERVER	get	6.953	1159.0	1311.0	1695.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=16	5	5	13.907	13.838	14.038	SERVER	set	6.953	1159.0	1311.0	1695.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	5	5	2.005	1.988	2.018	SERVER	ALL	2.005	503.0	871.0	1047.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1	5	5	2.005	1.988	2.018	SERVER	set	2.005	503.0	871.0	1047.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.058	2.031	2.060	SERVER	ALL	2.058	14783.0	38655.0	49919.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.058	2.031	2.060	SERVER	get	1.029	14783.0	38655.0	49919.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32,cores=8	3	3	2.058	2.031	2.060	SERVER	set	1.029	14783.0	38655.0	49919.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=16	5	5	6.364	6.272	6.409	SERVER	ALL	6.364	2463.0	4927.0	6079.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=16	5	5	6.364	6.272	6.409	SERVER	get	5.727	2463.0	4927.0	6079.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=16	5	5	6.364	6.272	6.409	SERVER	set	0.636	2463.0	4927.0	6111.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=16	3	3	1.082	1.082	1.090	SERVER	ALL	1.082	967.0	1343.0	1551.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=16	3	3	1.082	1.082	1.090	SERVER	get	0.108	967.0	1335.0	1551.0			
+A-main	nic	C05	redis		0	1	0	pipeline=1,cores=16	3	3	1.082	1.082	1.090	SERVER	set	0.974	967.0	1343.0	1551.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=32	5	5	31.066	30.837	31.138	SERVER	ALL	31.066	855.0	2815.0	4095.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=32	5	5	31.066	30.837	31.138	SERVER	get	31.066	855.0	2815.0	4095.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	ALL	2.744	5919.0	14847.0	23679.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=16	5	5	2.744	2.744	2.744	LINE	set	2.744	5919.0	14847.0	23679.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.911	0.906	0.917	SERVER	ALL	0.911	1119.0	1519.0	1615.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.911	0.906	0.917	SERVER	get	0.819	1119.0	1519.0	1615.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.911	0.906	0.917	SERVER	set	0.091	1119.0	1527.0	1623.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.125	2.102	2.136	SERVER	ALL	2.125	14207.0	37631.0	49151.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.125	2.102	2.136	SERVER	get	1.062	14207.0	37631.0	49151.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.125	2.102	2.136	SERVER	set	1.062	14207.0	37631.0	49151.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=4	5	5	2.189	2.169	2.206	SERVER	ALL	2.189	1871.0	2039.0	2175.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=4	5	5	2.189	2.169	2.206	SERVER	get	2.189	1871.0	2039.0	2175.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=16	3	3	1.068	1.059	1.071	SERVER	ALL	1.068	991.0	1511.0	1727.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=16	3	3	1.068	1.059	1.071	SERVER	get	0.961	991.0	1511.0	1727.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=16	3	3	1.068	1.059	1.071	SERVER	set	0.107	991.0	1511.0	1727.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.063	1.062	1.066	SERVER	ALL	1.063	991.0	1543.0	1735.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.063	1.062	1.066	SERVER	get	1.063	991.0	1543.0	1735.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=16	5	5	7.474	7.461	7.496	SERVER	ALL	7.474	2095.0	4191.0	5151.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=16	5	5	7.474	7.461	7.496	SERVER	set	7.474	2095.0	4191.0	5151.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=1	5	5	2.587	2.558	2.599	SERVER	ALL	2.587	383.0	711.0	919.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=1	5	5	2.587	2.558	2.599	SERVER	get	2.587	383.0	711.0	919.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=8	3	3	0.919	0.918	0.921	SERVER	ALL	0.919	1111.0	1167.0	1335.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=8	3	3	0.919	0.918	0.921	SERVER	get	0.459	1111.0	1167.0	1327.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=1,cores=8	3	3	0.919	0.918	0.921	SERVER	set	0.459	1111.0	1167.0	1335.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=16	5	5	2.191	2.157	2.205	SERVER	ALL	2.191	7487.0	7775.0	8255.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=16	5	5	2.191	2.157	2.205	SERVER	get	2.191	7487.0	7775.0	8255.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.918	0.915	0.921	SERVER	ALL	0.918	1111.0	1167.0	1375.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.918	0.915	0.921	SERVER	set	0.918	1111.0	1167.0	1375.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=4	5	5	4.801	4.789	4.812	SERVER	ALL	4.801	839.0	1375.0	1679.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=4	5	5	4.801	4.789	4.812	SERVER	get	4.801	839.0	1375.0	1679.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=1	5	5	1.717	1.713	1.724	SERVER	ALL	1.717	591.0	999.0	1175.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=1	5	5	1.717	1.713	1.724	SERVER	set	1.717	591.0	999.0	1175.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	9.768	9.768	9.768	LINE	ALL	9.768	3167.0	13887.0	23807.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	9.768	9.768	9.768	LINE	set	9.768	3167.0	13887.0	23807.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=8	3	3	1.311	1.305	1.311	SERVER	ALL	1.311	24191.0	48383.0	49151.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=8	3	3	1.311	1.305	1.311	SERVER	get	0.655	24191.0	48383.0	49151.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=8	3	3	1.311	1.305	1.311	SERVER	set	0.655	24191.0	48383.0	49151.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=32	5	5	1.185	1.184	1.191	SERVER	ALL	1.185	27647.0	28159.0	55039.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=32	5	5	1.185	1.184	1.191	SERVER	set	1.185	27647.0	28159.0	55039.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=64	3	3	1.872	1.849	1.891	SERVER	ALL	1.872	17535.0	18175.0	24959.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=64	3	3	1.872	1.849	1.891	SERVER	get	1.685	17535.0	18175.0	24959.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=64	3	3	1.872	1.849	1.891	SERVER	set	0.187	17535.0	18175.0	25087.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1	5	5	2.066	2.064	2.080	SERVER	ALL	2.066	487.0	847.0	1023.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1	5	5	2.066	2.064	2.080	SERVER	get	1.859	487.0	847.0	1023.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1	5	5	2.066	2.064	2.080	SERVER	set	0.207	495.0	855.0	1031.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.909	8.546	8.917	SERVER	ALL	8.909	3599.0	5599.0	6719.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	8.909	8.546	8.917	SERVER	get	8.909	3599.0	5599.0	6719.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=4	5	5	4.353	4.315	4.373	SERVER	ALL	4.353	911.0	1807.0	2287.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=4	5	5	4.353	4.315	4.373	SERVER	set	4.353	911.0	1807.0	2287.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=8	3	3	1.073	1.073	1.084	SERVER	ALL	1.073	975.0	1311.0	1495.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=8	3	3	1.073	1.073	1.084	SERVER	get	0.965	975.0	1311.0	1495.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1,cores=8	3	3	1.073	1.073	1.084	SERVER	set	0.107	975.0	1311.0	1495.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.438	8.348	8.441	SERVER	ALL	8.438	3727.0	7327.0	9151.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.438	8.348	8.441	SERVER	get	0.844	3727.0	7327.0	9151.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32,cores=64	3	3	8.438	8.348	8.441	SERVER	set	7.594	3727.0	7327.0	9151.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=8	3	3	6.495	6.481	6.600	SERVER	ALL	6.495	103.0	34815.0	1196031.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=8	3	3	6.495	6.481	6.600	SERVER	get	3.248	103.0	34815.0	1196031.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=8	3	3	6.495	6.481	6.600	SERVER	set	3.248	103.0	34815.0	1196031.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32	5	5	6.415	6.357	6.563	SERVER	ALL	6.415	4895.0	11007.0	14207.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32	5	5	6.415	6.357	6.563	SERVER	get	0.641	4895.0	11007.0	14207.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32	5	5	6.415	6.357	6.563	SERVER	set	5.773	4895.0	11007.0	14207.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	7.175	7.143	7.192	SERVER	ALL	7.175	4735.0	5119.0	7615.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	7.175	7.143	7.192	SERVER	set	7.175	4735.0	5119.0	7615.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.536	3.443	3.549	SERVER	ALL	3.536	247.0	1239.0	2287.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.536	3.443	3.549	SERVER	get	3.182	247.0	1239.0	2287.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=1,cores=64	3	3	3.536	3.443	3.549	SERVER	set	0.354	247.0	1239.0	2287.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=4	5	5	3.878	3.858	3.909	SERVER	ALL	3.878	1039.0	1695.0	2063.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=4	5	5	3.878	3.858	3.909	SERVER	get	1.939	1039.0	1695.0	2063.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=4	5	5	3.878	3.858	3.909	SERVER	set	1.939	1039.0	1695.0	2063.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=1	5	5	2.134	2.112	2.137	SERVER	ALL	2.134	471.0	799.0	999.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=1	5	5	2.134	2.112	2.137	SERVER	get	2.134	471.0	799.0	999.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1	5	5	2.413	2.376	2.443	SERVER	ALL	2.413	415.0	735.0	919.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1	5	5	2.413	2.376	2.443	SERVER	get	1.207	415.0	735.0	919.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1	5	5	2.413	2.376	2.443	SERVER	set	1.207	415.0	735.0	919.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32	5	5	15.734	15.677	15.846	LINE/SERVER	ALL	15.734	295.0	4479.0	132095.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32	5	5	15.734	15.677	15.846	LINE/SERVER	get	7.867	295.0	4479.0	132095.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32	5	5	15.734	15.677	15.846	LINE/SERVER	set	7.867	295.0	4479.0	132095.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.314	1.313	1.315	SERVER	ALL	1.314	767.0	1095.0	1215.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.314	1.313	1.315	SERVER	set	1.314	767.0	1095.0	1215.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.093	3.070	3.111	SERVER	ALL	3.093	303.0	959.0	1511.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.093	3.070	3.111	SERVER	get	1.547	303.0	959.0	1511.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.093	3.070	3.111	SERVER	set	1.547	303.0	959.0	1511.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32	5	5	6.651	6.501	6.737	SERVER	ALL	6.651	4799.0	8255.0	9791.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32	5	5	6.651	6.501	6.737	SERVER	get	6.651	4799.0	8255.0	9791.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1	5	5	2.001	1.995	2.007	SERVER	ALL	2.001	511.0	871.0	1039.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1	5	5	2.001	1.995	2.007	SERVER	get	0.200	503.0	871.0	1039.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=1	5	5	2.001	1.995	2.007	SERVER	set	1.801	511.0	871.0	1039.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	11.055	11.053	11.057	LINE	ALL	11.055	167.0	33535.0	215039.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=64	3	3	11.055	11.053	11.057	LINE	get	11.055	167.0	33535.0	215039.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=16	5	5	10.607	10.605	10.609	LINE	ALL	10.607	863.0	10495.0	23295.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=16	5	5	10.607	10.605	10.609	LINE	get	1.061	863.0	10751.0	23679.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=16	5	5	10.607	10.605	10.609	LINE	set	9.546	863.0	10495.0	23167.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.486	3.430	3.493	SERVER	ALL	3.486	9215.0	16639.0	19839.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.486	3.430	3.493	SERVER	get	3.137	9215.0	16639.0	19839.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=32,cores=16	3	3	3.486	3.430	3.493	SERVER	set	0.349	9215.0	16639.0	19839.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=4	5	5	4.358	4.337	4.368	SERVER	ALL	4.358	927.0	1391.0	1695.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=4	5	5	4.358	4.337	4.368	SERVER	get	4.358	927.0	1391.0	1695.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.118	3.111	3.137	SERVER	ALL	3.118	295.0	991.0	1615.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.118	3.111	3.137	SERVER	set	3.118	295.0	991.0	1615.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=32	5	5	10.051	9.995	10.100	SERVER	ALL	10.051	3135.0	6303.0	7775.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=32,pipeline=32	5	5	10.051	9.995	10.100	SERVER	get	10.051	3135.0	6303.0	7775.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=4	5	5	2.353	2.315	2.382	SERVER	ALL	2.353	1743.0	1895.0	1999.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=4	5	5	2.353	2.315	2.382	SERVER	get	2.353	1743.0	1895.0	1999.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=4	5	5	4.675	4.652	4.708	SERVER	ALL	4.675	863.0	1319.0	1599.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=4	5	5	4.675	4.652	4.708	SERVER	set	4.675	863.0	1319.0	1599.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1	5	5	2.431	2.409	2.468	SERVER	ALL	2.431	407.0	727.0	927.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1	5	5	2.431	2.409	2.468	SERVER	get	2.431	407.0	727.0	927.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.536	3.505	3.584	SERVER	ALL	3.536	9087.0	16127.0	19199.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.536	3.505	3.584	SERVER	get	3.182	9087.0	16127.0	19199.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.536	3.505	3.584	SERVER	set	0.354	9087.0	16127.0	19199.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.255	2.253	2.257	SERVER	ALL	2.255	14079.0	27903.0	34047.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.255	2.253	2.257	SERVER	get	2.255	14079.0	27903.0	34047.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=16	5	5	5.973	5.940	5.980	SERVER	ALL	5.973	2607.0	5503.0	6783.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=16	5	5	5.973	5.940	5.980	SERVER	get	5.376	2607.0	5503.0	6783.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=16	5	5	5.973	5.940	5.980	SERVER	set	0.597	2607.0	5503.0	6783.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32	5	5	6.318	6.261	6.371	SERVER	ALL	6.318	4991.0	10175.0	12735.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32	5	5	6.318	6.261	6.371	SERVER	get	3.159	4991.0	10175.0	12735.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32	5	5	6.318	6.261	6.371	SERVER	set	3.159	4991.0	10175.0	12735.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=1	5	5	0.863	0.851	0.876	SERVER	ALL	0.863	1183.0	1383.0	1487.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=1	5	5	0.863	0.851	0.876	SERVER	set	0.863	1183.0	1383.0	1487.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=16	5	5	6.069	6.064	6.101	SERVER	ALL	6.069	2575.0	5087.0	6271.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=16	5	5	6.069	6.064	6.101	SERVER	get	3.034	2575.0	5087.0	6271.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=16	5	5	6.069	6.064	6.101	SERVER	set	3.034	2575.0	5087.0	6271.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=4	5	5	6.940	6.906	6.972	SERVER	ALL	6.940	583.0	679.0	879.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=4	5	5	6.940	6.906	6.972	SERVER	get	6.940	583.0	679.0	879.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=16	5	5	1.637	1.590	1.660	SERVER	ALL	1.637	9599.0	19327.0	20223.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=16	5	5	1.637	1.590	1.660	SERVER	set	1.637	9599.0	19327.0	20223.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32	5	5	12.222	12.221	12.228	LINE	ALL	12.222	791.0	23807.0	66047.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32	5	5	12.222	12.221	12.228	LINE	get	11.000	791.0	23807.0	66047.0			
+A-main	nic	C03	garnet		0	1	0	pipeline=32	5	5	12.222	12.221	12.228	LINE	set	1.222	783.0	23807.0	66047.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32	5	5	9.755	9.754	9.757	LINE	ALL	9.755	471.0	20735.0	37375.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=32	5	5	9.755	9.754	9.757	LINE	set	9.755	471.0	20735.0	37375.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=32	5	5	10.312	10.128	10.496	SERVER	ALL	10.312	3071.0	5983.0	7359.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=32,pipeline=32	5	5	10.312	10.128	10.496	SERVER	get	10.312	3071.0	5983.0	7359.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=16	5	5	1.876	1.870	1.879	SERVER	ALL	1.876	8767.0	9343.0	16063.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=16	5	5	1.876	1.870	1.879	SERVER	set	1.876	8767.0	9343.0	16063.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.472	3.441	3.486	SERVER	ALL	3.472	9023.0	20351.0	25599.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.472	3.441	3.486	SERVER	get	1.736	9023.0	20351.0	25599.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=32,cores=16	3	3	3.472	3.441	3.486	SERVER	set	1.736	9023.0	20351.0	25599.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.645	3.590	3.674	SERVER	ALL	3.645	8511.0	20095.0	25471.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.645	3.590	3.674	SERVER	set	3.645	8511.0	20095.0	25471.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1	5	5	2.014	2.004	2.021	SERVER	ALL	2.014	503.0	863.0	1039.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1	5	5	2.014	2.004	2.021	SERVER	get	1.007	503.0	863.0	1031.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1	5	5	2.014	2.004	2.021	SERVER	set	1.007	503.0	863.0	1039.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=32	5	5	8.867	8.709	8.965	SERVER	ALL	8.867	3583.0	7071.0	9023.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=32,pipeline=32	5	5	8.867	8.709	8.965	SERVER	set	8.867	3583.0	7071.0	9023.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=32	5	5	1.787	1.781	1.793	SERVER	ALL	1.787	18431.0	19071.0	26495.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=32	5	5	1.787	1.781	1.793	SERVER	get	1.787	18431.0	19071.0	26495.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=1	5	5	1.796	1.791	1.810	SERVER	ALL	1.796	575.0	639.0	823.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=1024,pipeline=1	5	5	1.796	1.791	1.810	SERVER	set	1.796	575.0	639.0	823.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=16	5	5	5.808	5.778	5.823	SERVER	ALL	5.808	2687.0	5567.0	6879.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=16	5	5	5.808	5.778	5.823	SERVER	get	2.904	2687.0	5567.0	6879.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=16	5	5	5.808	5.778	5.823	SERVER	set	2.904	2687.0	5567.0	6879.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	2.767	2.647	3.073	SERVER	ALL	2.767	319.0	1151.0	3183.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	2.767	2.647	3.073	SERVER	get	2.767	319.0	1151.0	3183.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=4	5	5	4.292	4.279	4.310	SERVER	ALL	4.292	935.0	1415.0	1671.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=4	5	5	4.292	4.279	4.310	SERVER	get	3.863	935.0	1415.0	1671.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=4	5	5	4.292	4.279	4.310	SERVER	set	0.429	943.0	1415.0	1671.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=64	3	3	2.750	2.617	2.818	SERVER	ALL	2.750	319.0	1135.0	3151.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=64	3	3	2.750	2.617	2.818	SERVER	get	0.275	319.0	1127.0	3135.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=64	3	3	2.750	2.617	2.818	SERVER	set	2.475	319.0	1135.0	3167.0			
+A-main	nic	C04	redis		0	1	0	pipeline=16	5	5	1.834	1.811	1.857	SERVER	ALL	1.834	8959.0	9343.0	9919.0			
+A-main	nic	C04	redis		0	1	0	pipeline=16	5	5	1.834	1.811	1.857	SERVER	get	0.917	8959.0	9343.0	9919.0			
+A-main	nic	C04	redis		0	1	0	pipeline=16	5	5	1.834	1.811	1.857	SERVER	set	0.917	8959.0	9343.0	9919.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.252	1.251	1.253	SERVER	ALL	1.252	823.0	855.0	999.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.252	1.251	1.253	SERVER	set	1.252	823.0	855.0	999.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.256	2.246	2.269	SERVER	ALL	2.256	13247.0	36351.0	47871.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.256	2.246	2.269	SERVER	get	0.226	13247.0	36351.0	47871.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.256	2.246	2.269	SERVER	set	2.031	13247.0	36351.0	47871.0			
+A-main	nic	C03	redis		0	1	0	pipeline=16	5	5	2.177	2.139	2.194	SERVER	ALL	2.177	7519.0	7935.0	8639.0			
+A-main	nic	C03	redis		0	1	0	pipeline=16	5	5	2.177	2.139	2.194	SERVER	get	1.960	7519.0	7935.0	8639.0			
+A-main	nic	C03	redis		0	1	0	pipeline=16	5	5	2.177	2.139	2.194	SERVER	set	0.218	7519.0	7935.0	8639.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=16	5	5	6.299	6.175	6.326	SERVER	ALL	6.299	2495.0	4895.0	6015.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=16	5	5	6.299	6.175	6.326	SERVER	set	6.299	2495.0	4895.0	6015.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	1.133	1.121	1.134	SERVER	ALL	1.133	943.0	1375.0	1655.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	1.133	1.121	1.134	SERVER	set	1.133	943.0	1375.0	1655.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	5	5	2.067	2.061	2.078	SERVER	ALL	2.067	487.0	847.0	1031.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1	5	5	2.067	2.061	2.078	SERVER	get	2.067	487.0	847.0	1031.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=16	5	5	1.127	1.126	1.138	SERVER	ALL	1.127	14527.0	14975.0	15231.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=32,pipeline=16	5	5	1.127	1.126	1.138	SERVER	set	1.127	14527.0	14975.0	15231.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=16	3	3	1.245	1.241	1.253	SERVER	ALL	1.245	823.0	855.0	975.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=16	3	3	1.245	1.241	1.253	SERVER	get	0.125	823.0	855.0	975.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=16	3	3	1.245	1.241	1.253	SERVER	set	1.121	823.0	855.0	983.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	9.021	8.323	9.100	SERVER	ALL	9.021	3487.0	6751.0	8511.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	9.021	8.323	9.100	SERVER	get	0.902	3487.0	6751.0	8511.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=32,cores=64	3	3	9.021	8.323	9.100	SERVER	set	8.119	3487.0	6751.0	8511.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.195	3.165	3.219	SERVER	ALL	3.195	279.0	1063.0	1791.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.195	3.165	3.219	SERVER	get	2.875	279.0	1063.0	1791.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=64	3	3	3.195	3.165	3.219	SERVER	set	0.320	287.0	1071.0	1807.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=16	5	5	5.581	5.533	5.584	SERVER	ALL	5.581	2831.0	5023.0	6047.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=16	5	5	5.581	5.533	5.584	SERVER	get	5.581	2831.0	5023.0	6047.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32	5	5	6.067	6.043	6.090	SERVER	ALL	6.067	5215.0	10367.0	12607.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32	5	5	6.067	6.043	6.090	SERVER	get	3.033	5215.0	10367.0	12607.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=32	5	5	6.067	6.043	6.090	SERVER	set	3.033	5215.0	10367.0	12607.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=16	5	5	6.217	6.064	6.263	SERVER	ALL	6.217	2527.0	4959.0	6111.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=16	5	5	6.217	6.064	6.263	SERVER	get	0.622	2527.0	4959.0	6111.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=16	5	5	6.217	6.064	6.263	SERVER	set	5.595	2527.0	4959.0	6111.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1	5	5	2.423	2.412	2.443	SERVER	ALL	2.423	415.0	727.0	919.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1	5	5	2.423	2.412	2.443	SERVER	set	2.423	415.0	727.0	919.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.928	0.918	0.940	SERVER	ALL	0.928	1095.0	1527.0	1767.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=8	3	3	0.928	0.918	0.940	SERVER	get	0.928	1095.0	1527.0	1767.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=8	2	3	7.078	7.064	7.092	SERVER	ALL	7.078	4751.0	5279.0	7695.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=8	2	3	7.078	7.064	7.092	SERVER	get	0.708	4751.0	5279.0	7663.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=32,cores=8	2	3	7.078	7.064	7.092	SERVER	set	6.370	4751.0	5279.0	7695.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1	5	5	1.122	1.120	1.130	SERVER	ALL	1.122	943.0	1351.0	1615.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=256,pipeline=1	5	5	1.122	1.120	1.130	SERVER	set	1.122	943.0	1351.0	1615.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.267	2.261	2.268	SERVER	ALL	2.267	13311.0	35839.0	47871.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	2.267	2.261	2.268	SERVER	set	2.267	13311.0	35839.0	47871.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.872	0.868	0.876	SERVER	ALL	0.872	1167.0	1639.0	1759.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.872	0.868	0.876	SERVER	get	0.436	1167.0	1639.0	1759.0			
+A-main	nic	C04	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.872	0.868	0.876	SERVER	set	0.436	1159.0	1639.0	1759.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.755	0.746	0.758	SERVER	ALL	0.755	1455.0	1895.0	2127.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.755	0.746	0.758	SERVER	get	0.378	1455.0	1895.0	2127.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=8	3	3	0.755	0.746	0.758	SERVER	set	0.378	1455.0	1895.0	2127.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.454	3.428	3.501	SERVER	ALL	3.454	255.0	1143.0	2007.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.454	3.428	3.501	SERVER	set	3.454	255.0	1143.0	2007.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=32	5	5	2.840	2.840	2.841	LINE	ALL	2.840	11711.0	47871.0	111615.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=32	5	5	2.840	2.840	2.841	LINE	get	2.840	11711.0	47871.0	111615.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=1	5	5	1.880	1.873	1.891	SERVER	ALL	1.880	543.0	623.0	799.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=1	5	5	1.880	1.873	1.891	SERVER	get	1.880	543.0	623.0	799.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=64	3	3	16.852	16.636	16.857	LINE	ALL	16.852	807.0	7711.0	14079.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=64	3	3	16.852	16.636	16.857	LINE	get	8.426	807.0	7711.0	14079.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=64	3	3	16.852	16.636	16.857	LINE	set	8.426	807.0	7711.0	14079.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.261	1.252	1.264	SERVER	ALL	1.261	815.0	847.0	1023.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1,cores=16	3	3	1.261	1.252	1.264	SERVER	get	1.261	815.0	847.0	1023.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=16	5	5	2.653	2.647	2.667	SERVER	ALL	2.653	6175.0	6431.0	6815.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=16	5	5	2.653	2.647	2.667	SERVER	get	2.653	6175.0	6431.0	6815.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=8	3	3	1.053	1.037	1.077	SERVER	ALL	1.053	959.0	1287.0	1575.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=8	3	3	1.053	1.037	1.077	SERVER	get	0.527	959.0	1287.0	1575.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=8	3	3	1.053	1.037	1.077	SERVER	set	0.527	959.0	1287.0	1575.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=16	3	3	1.809	1.784	1.814	SERVER	ALL	1.809	18175.0	18687.0	26623.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=16	3	3	1.809	1.784	1.814	SERVER	get	1.628	18175.0	18687.0	26623.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=16	3	3	1.809	1.784	1.814	SERVER	set	0.181	18175.0	18687.0	26623.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=1	5	5	1.971	1.965	1.996	SERVER	ALL	1.971	527.0	599.0	767.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=1	5	5	1.971	1.965	1.996	SERVER	set	1.971	527.0	599.0	767.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=4	5	5	2.761	2.737	2.768	LINE	ALL	2.761	1471.0	2047.0	2351.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=4	5	5	2.761	2.737	2.768	LINE	get	2.761	1471.0	2047.0	2351.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32	5	5	6.511	6.372	6.592	SERVER	ALL	6.511	4927.0	8383.0	9919.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32	5	5	6.511	6.372	6.592	SERVER	get	5.860	4927.0	8383.0	9919.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32	5	5	6.511	6.372	6.592	SERVER	set	0.651	4927.0	8383.0	9919.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=4	5	5	6.549	6.522	6.606	SERVER	ALL	6.549	623.0	719.0	895.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=4	5	5	6.549	6.522	6.606	SERVER	get	0.655	623.0	719.0	895.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=4	5	5	6.549	6.522	6.606	SERVER	set	5.894	623.0	719.0	895.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=8	3	3	1.724	1.722	1.758	SERVER	ALL	1.724	19071.0	19583.0	27647.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=8	3	3	1.724	1.722	1.758	SERVER	get	1.551	19071.0	19583.0	27647.0			
+A-main	nic	C03	redis		0	1	0	pipeline=32,cores=8	3	3	1.724	1.722	1.758	SERVER	set	0.172	19071.0	19583.0	27647.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1	5	5	1.937	1.911	1.958	SERVER	ALL	1.937	535.0	607.0	783.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=1	5	5	1.937	1.911	1.958	SERVER	get	1.937	535.0	607.0	783.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=1	5	5	1.966	1.928	1.986	SERVER	ALL	1.966	527.0	607.0	831.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=1	5	5	1.966	1.928	1.986	SERVER	get	1.966	527.0	607.0	831.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=4	5	5	7.276	7.219	7.333	SERVER	ALL	7.276	559.0	655.0	831.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=32,pipeline=4	5	5	7.276	7.219	7.333	SERVER	set	7.276	559.0	655.0	831.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	1.972	1.960	1.984	SERVER	ALL	1.972	16639.0	17151.0	24319.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	1.972	1.960	1.984	SERVER	get	1.972	16639.0	17151.0	24319.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.146	2.111	2.151	SERVER	ALL	2.146	14719.0	29823.0	36607.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.146	2.111	2.151	SERVER	get	1.932	14719.0	29823.0	36607.0			
+A-main	nic	C03	dragonfly-classic		0	1	0	pipeline=32,cores=8	3	3	2.146	2.111	2.151	SERVER	set	0.215	14719.0	29823.0	36607.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.537	3.522	3.538	SERVER	ALL	3.537	8767.0	20735.0	26367.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32,cores=16	3	3	3.537	3.522	3.538	SERVER	set	3.537	8767.0	20735.0	26367.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=16	5	5	1.988	1.954	2.025	SERVER	ALL	1.988	8255.0	8639.0	11135.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=1024,pipeline=16	5	5	1.988	1.954	2.025	SERVER	get	1.988	8255.0	8639.0	11135.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=8	3	3	0.920	0.919	0.922	SERVER	ALL	0.920	1111.0	1167.0	1319.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=8	3	3	0.920	0.919	0.922	SERVER	get	0.092	1111.0	1167.0	1319.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1,cores=8	3	3	0.920	0.919	0.922	SERVER	set	0.828	1111.0	1167.0	1327.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=16	3	3	1.343	1.338	1.352	SERVER	ALL	1.343	23679.0	47359.0	47871.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=16	3	3	1.343	1.338	1.352	SERVER	get	0.672	23679.0	47359.0	47871.0			
+A-main	nic	C04	redis		0	1	0	pipeline=32,cores=16	3	3	1.343	1.338	1.352	SERVER	set	0.672	23679.0	47359.0	47871.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=1	5	5	2.003	1.983	2.015	SERVER	ALL	2.003	503.0	839.0	1039.0			
+A-main	nic	C02	dragonfly-classic		0	1	0	value_bytes=1024,pipeline=1	5	5	2.003	1.983	2.015	SERVER	set	2.003	503.0	839.0	1039.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1	5	5	1.086	1.077	1.091	SERVER	ALL	1.086	975.0	1487.0	1719.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1	5	5	1.086	1.077	1.091	SERVER	get	0.543	975.0	1479.0	1719.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1	5	5	1.086	1.077	1.091	SERVER	set	0.543	975.0	1487.0	1727.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	5	5	6.391	6.376	6.418	SERVER	ALL	6.391	5023.0	8639.0	10175.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=32	5	5	6.391	6.376	6.418	SERVER	get	6.391	5023.0	8639.0	10175.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	6.139	6.139	6.152	SERVER	ALL	6.139	5343.0	5823.0	8383.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	6.139	6.139	6.152	SERVER	get	6.139	5343.0	5823.0	8383.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=32	5	5	8.494	8.428	8.561	SERVER	ALL	8.494	3711.0	7807.0	10303.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=32,pipeline=32	5	5	8.494	8.428	8.561	SERVER	set	8.494	3711.0	7807.0	10303.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=16	3	3	10.348	10.335	10.420	SERVER	ALL	10.348	159.0	5983.0	614399.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=16	3	3	10.348	10.335	10.420	SERVER	get	5.174	159.0	5983.0	614399.0			
+A-main	nic	C04	garnet		0	1	0	pipeline=32,cores=16	3	3	10.348	10.335	10.420	SERVER	set	5.174	159.0	5983.0	614399.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.605	3.519	3.605	SERVER	ALL	3.605	239.0	1255.0	2351.0			
+A-main	nic	C01	dragonfly-classic		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.605	3.519	3.605	SERVER	get	3.605	239.0	1255.0	2351.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=16	5	5	21.686	21.398	21.724	SERVER	ALL	21.686	719.0	1039.0	1311.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=32,pipeline=16	5	5	21.686	21.398	21.724	SERVER	get	21.686	719.0	1039.0	1311.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=1	5	5	0.933	0.926	0.936	SERVER	ALL	0.933	983.0	1911.0	2287.0			
+A-main	nic	C02	redis		0	1	0	value_bytes=1024,pipeline=1	5	5	0.933	0.926	0.936	SERVER	set	0.933	983.0	1911.0	2287.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=16	5	5	6.148	6.130	6.163	SERVER	ALL	6.148	2543.0	5247.0	6431.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=16	5	5	6.148	6.130	6.163	SERVER	set	6.148	2543.0	5247.0	6431.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=1	5	5	1.117	1.112	1.121	SERVER	ALL	1.117	887.0	1559.0	1727.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=1	5	5	1.117	1.112	1.121	SERVER	get	1.117	887.0	1559.0	1727.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=16	5	5	2.837	2.836	2.837	LINE	ALL	2.837	1167.0	39167.0	207871.0			
+A-main	nic	C01	garnet		0	1	0	value_bytes=1024,pipeline=16	5	5	2.837	2.836	2.837	LINE	get	2.837	1167.0	39167.0	207871.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=16	3	3	1.064	1.061	1.068	SERVER	ALL	1.064	999.0	1455.0	1727.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=16	3	3	1.064	1.061	1.068	SERVER	get	0.532	999.0	1455.0	1727.0			
+A-main	nic	C04	redis		0	1	0	pipeline=1,cores=16	3	3	1.064	1.061	1.068	SERVER	set	0.532	999.0	1455.0	1727.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.209	3.208	3.213	SERVER	ALL	3.209	287.0	1039.0	1727.0			
+A-main	nic	C01	dragonfly		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	3.209	3.208	3.213	SERVER	get	3.209	287.0	1039.0	1727.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=8	3	3	1.299	1.297	1.301	SERVER	ALL	1.299	25215.0	25727.0	50431.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=8	3	3	1.299	1.297	1.301	SERVER	get	0.130	25215.0	25727.0	50431.0			
+A-main	nic	C05	redis		0	1	0	pipeline=32,cores=8	3	3	1.299	1.297	1.301	SERVER	set	1.169	25215.0	25727.0	50431.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1	5	5	1.078	1.077	1.080	SERVER	ALL	1.078	967.0	1551.0	1735.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1	5	5	1.078	1.077	1.080	SERVER	get	0.970	967.0	1551.0	1735.0			
+A-main	nic	C03	redis		0	1	0	pipeline=1	5	5	1.078	1.077	1.080	SERVER	set	0.108	967.0	1551.0	1743.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.868	0.857	0.872	SERVER	ALL	0.868	1175.0	1631.0	1751.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.868	0.857	0.872	SERVER	get	0.087	1175.0	1631.0	1751.0			
+A-main	nic	C05	dragonfly-classic		0	1	0	pipeline=1,cores=8	3	3	0.868	0.857	0.872	SERVER	set	0.781	1175.0	1631.0	1751.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=32	5	5	2.748	2.746	2.748	LINE	ALL	2.748	11647.0	24703.0	36351.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=1024,pipeline=32	5	5	2.748	2.746	2.748	LINE	set	2.748	11647.0	24703.0	36351.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1	5	5	1.928	1.905	1.947	SERVER	ALL	1.928	535.0	599.0	751.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1	5	5	1.928	1.905	1.947	SERVER	get	0.193	535.0	599.0	743.0			
+A-main	nic	C05	garnet		0	1	0	pipeline=1	5	5	1.928	1.905	1.947	SERVER	set	1.736	535.0	599.0	751.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.137	1.131	1.139	SERVER	ALL	1.137	935.0	1279.0	1423.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.137	1.131	1.139	SERVER	get	1.023	935.0	1279.0	1423.0			
+A-main	nic	C03	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.137	1.131	1.139	SERVER	set	0.114	935.0	1287.0	1431.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	1.884	1.873	1.896	SERVER	ALL	1.884	17407.0	17919.0	25087.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=256,pipeline=32,cores=8	3	3	1.884	1.873	1.896	SERVER	get	1.884	17407.0	17919.0	25087.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32	5	5	6.491	6.465	6.512	SERVER	ALL	6.491	4831.0	10623.0	13695.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32	5	5	6.491	6.465	6.512	SERVER	get	0.649	4831.0	10623.0	13695.0			
+A-main	nic	C05	dragonfly		0	1	0	pipeline=32	5	5	6.491	6.465	6.512	SERVER	set	5.842	4831.0	10623.0	13695.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.118	1.105	1.125	SERVER	ALL	1.118	951.0	1295.0	1447.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.118	1.105	1.125	SERVER	get	0.559	951.0	1295.0	1447.0			
+A-main	nic	C04	dragonfly		0	1	0	pipeline=1,cores=16	3	3	1.118	1.105	1.125	SERVER	set	0.559	951.0	1303.0	1447.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	2.746	2.534	2.788	SERVER	ALL	2.746	327.0	1079.0	2991.0			
+A-main	nic	C02	garnet		0	1	0	value_bytes=256,pipeline=1,cores=64	3	3	2.746	2.534	2.788	SERVER	set	2.746	327.0	1079.0	2991.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=32	5	5	2.120	2.105	2.137	SERVER	ALL	2.120	15487.0	15807.0	16639.0			
+A-main	nic	C01	redis		0	1	0	value_bytes=32,pipeline=32	5	5	2.120	2.105	2.137	SERVER	get	2.120	15487.0	15807.0	16639.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	5	5	6.690	6.647	6.750	SERVER	ALL	6.690	4735.0	9983.0	12799.0			
+A-main	nic	C02	dragonfly		0	1	0	value_bytes=256,pipeline=32	5	5	6.690	6.647	6.750	SERVER	set	6.690	4735.0	9983.0	12799.0			

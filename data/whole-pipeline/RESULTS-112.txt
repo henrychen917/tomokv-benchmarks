@@ -1,0 +1,8 @@
+deepread-get-p16-tomokv112-rl rc=2: 23.456 M/s (min 22.981, max 23.472; SERVER)
+deepread-get-p16-tomokv112 rc=2: 15.414 M/s (min 15.404, max 15.441; SERVER)
+deepread-91-p16-tomokv112-rl rc=2: 20.093 M/s (min 19.867, max 20.248; SERVER)
+deepread-91-p16-tomokv112 rc=2: 15.187 M/s (min 15.183, max 15.240; SERVER)
+deepread-get-p8-tomokv112-rl rc=2: 18.358 M/s (min 18.270, max 18.402; SERVER)
+deepread-91-p8-tomokv112-rl rc=2: 16.655 M/s (min 16.551, max 16.657; SERVER)
+deepread-get-p32-tomokv112-rl rc=2: 24.601 M/s (min 24.487, max 24.763; SERVER)
+deepread-91-p32-tomokv112-rl rc=2: 21.456 M/s (min 21.420, max 21.503; SERVER)

@@ -1,0 +1,19 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+spot112	nic	C01	tomokv-1s	1.1.2	0	1	0	value_bytes=256,pipeline=1	3	3	2.700	2.691	2.702	SERVER	ALL	2.700	367.0	767.0	1047.0			
+spot112	nic	C01	tomokv-1s	1.1.2	0	1	0	value_bytes=256,pipeline=1	3	3	2.700	2.691	2.702	SERVER	get	2.700	367.0	767.0	1047.0			
+spot112	nic	C02	tomokv-1s	1.1.2	0	1	0	value_bytes=256,pipeline=32	3	3	9.723	9.723	9.724	LINE	ALL	9.723	1055.0	18815.0	31103.0			
+spot112	nic	C02	tomokv-1s	1.1.2	0	1	0	value_bytes=256,pipeline=32	3	3	9.723	9.723	9.724	LINE	set	9.723	1055.0	18815.0	31103.0			
+spot112	nic	C04	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	9.658	9.619	9.661	SERVER	ALL	9.658	831.0	1343.0	1727.0			
+spot112	nic	C04	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	9.658	9.619	9.661	SERVER	get	4.829	831.0	1343.0	1727.0			
+spot112	nic	C04	tomokv-1s	1.1.2	0	1	0	pipeline=8	3	3	9.658	9.619	9.661	SERVER	set	4.829	831.0	1343.0	1727.0			
+spot112	nic	C01	tomokv-1s	1.1.2	1	1	0	value_bytes=256,pipeline=4	3	3	8.970	8.952	8.983	SERVER	ALL	8.970	439.0	863.0	1119.0			
+spot112	nic	C01	tomokv-1s	1.1.2	1	1	0	value_bytes=256,pipeline=4	3	3	8.970	8.952	8.983	SERVER	get	8.970	439.0	863.0	1119.0			
+spot112	nic	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.794	10.682	10.806	SERVER	ALL	10.794	743.0	1159.0	1399.0			
+spot112	nic	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.794	10.682	10.806	SERVER	get	9.715	743.0	1159.0	1399.0			
+spot112	nic	C03	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.794	10.682	10.806	SERVER	set	1.079	751.0	1167.0	1407.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=32	3	3	12.017	11.705	12.062	SERVER	ALL	12.017	2607.0	5471.0	6879.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=32	3	3	12.017	11.705	12.062	SERVER	get	6.008	2607.0	5535.0	6911.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=32	3	3	12.017	11.705	12.062	SERVER	set	6.008	2607.0	5375.0	6815.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.277	10.261	10.379	SERVER	ALL	10.277	783.0	1215.0	1463.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.277	10.261	10.379	SERVER	get	5.139	783.0	1215.0	1463.0			
+spot112	nic	C04	tomokv-1s	1.1.2	1	1	0	pipeline=8	3	3	10.277	10.261	10.379	SERVER	set	5.139	783.0	1215.0	1463.0			

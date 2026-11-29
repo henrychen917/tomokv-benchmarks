@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "tomokv-rl": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 595820.8,
+        "median": 592263.2,
+        "min": 583235.2,
+        "records": [
+          "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep1/record.json",
+          "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep2/record.json",
+          "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep3/record.json"
+        ],
+        "spread": 12585.600000000093,
+        "values": [
+          583235.2,
+          595820.8,
+          592263.2
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 595820.8,
+    "median": 592263.2,
+    "min": 583235.2,
+    "records": [
+      "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep1/record.json",
+      "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep2/record.json",
+      "cx-bench17/build/bench17/lowcore-c1-n256-fairwalk-rl/capacity-pplain-u100-atomokv-rl-rep3/record.json"
+    ],
+    "spread": 12585.600000000093,
+    "values": [
+      583235.2,
+      595820.8,
+      592263.2
+    ]
+  }
+}

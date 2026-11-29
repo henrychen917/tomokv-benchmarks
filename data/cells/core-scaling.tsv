@@ -1,0 +1,358 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.667	2.638	2.672	SERVER	ALL	2.667	7391.0	14271.0	15423.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.667	2.638	2.672	SERVER	get	1.333	7391.0	14271.0	15423.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.667	2.638	2.672	SERVER	set	1.333	7391.0	14271.0	15423.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	11.657	11.635	11.703	SERVER	ALL	11.657	1343.0	2383.0	2927.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	11.657	11.635	11.703	SERVER	get	5.828	1343.0	2383.0	2927.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	11.657	11.635	11.703	SERVER	set	5.828	1343.0	2383.0	2927.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=1	3	3	2.692	2.683	2.717	SERVER	ALL	2.692	359.0	823.0	1079.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=1	3	3	2.692	2.683	2.717	SERVER	get	1.346	287.0	671.0	919.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=1	3	3	2.692	2.683	2.717	SERVER	set	1.346	447.0	879.0	1143.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.149	1.145	1.156	SERVER	ALL	1.149	7391.0	64767.0	178175.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.149	1.145	1.156	SERVER	get	0.574	7391.0	64767.0	178175.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.149	1.145	1.156	SERVER	set	0.574	7391.0	64767.0	178175.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=1	3	3	3.908	3.779	3.973	SERVER	ALL	3.908	215.0	1503.0	3311.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=1	3	3	3.908	3.779	3.973	SERVER	get	1.954	175.0	1215.0	3183.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=1	3	3	3.908	3.779	3.973	SERVER	set	1.954	263.0	1791.0	3423.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.324	0.323	0.324	SERVER	ALL	0.324	6527.0	6943.0	27775.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.324	0.323	0.324	SERVER	get	0.162	6527.0	6943.0	27775.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.324	0.323	0.324	SERVER	set	0.162	6527.0	6943.0	27775.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=1	3	3	1.536	1.532	1.542	SERVER	ALL	1.536	687.0	1287.0	1471.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=1	3	3	1.536	1.532	1.542	SERVER	get	0.768	391.0	855.0	975.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=1	3	3	1.536	1.532	1.542	SERVER	set	0.768	903.0	1351.0	1535.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=1	3	3	1.097	1.095	1.100	SERVER	ALL	1.097	895.0	1383.0	1559.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=1	3	3	1.097	1.095	1.100	SERVER	get	0.549	831.0	991.0	1087.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=1	3	3	1.097	1.095	1.100	SERVER	set	0.549	1031.0	1455.0	1591.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	12.360	12.331	12.405	SERVER	ALL	12.360	1223.0	2895.0	3791.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	12.360	12.331	12.405	SERVER	get	6.180	1223.0	2895.0	3791.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	12.360	12.331	12.405	SERVER	set	6.180	1223.0	2895.0	3791.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	7.863	7.852	7.869	SERVER	ALL	7.863	1991.0	3263.0	4607.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	7.863	7.852	7.869	SERVER	get	3.932	1991.0	3263.0	4607.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	7.863	7.852	7.869	SERVER	set	3.932	1991.0	3263.0	4607.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=1	3	3	0.629	0.621	0.634	SERVER	ALL	0.629	1599.0	2031.0	2175.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=1	3	3	0.629	0.621	0.634	SERVER	get	0.314	1527.0	1815.0	1903.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=1	3	3	0.629	0.621	0.634	SERVER	set	0.314	1791.0	2079.0	2207.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.821	4.783	4.830	SERVER	ALL	4.821	4607.0	7071.0	11391.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.821	4.783	4.830	SERVER	get	2.410	4607.0	7071.0	11391.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.821	4.783	4.830	SERVER	set	2.410	4607.0	7071.0	11391.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=1	3	3	0.189	0.188	0.189	SERVER	ALL	0.189	5439.0	6655.0	7231.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=1	3	3	0.189	0.188	0.189	SERVER	get	0.094	5471.0	6527.0	7071.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=1	3	3	0.189	0.188	0.189	SERVER	set	0.094	5407.0	6751.0	7295.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=1	3	3	0.342	0.342	0.345	SERVER	ALL	0.342	3039.0	3407.0	3759.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=1	3	3	0.342	0.342	0.345	SERVER	get	0.171	3023.0	3199.0	3695.0			
+core-rl112	nic	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=1	3	3	0.342	0.342	0.345	SERVER	set	0.171	3055.0	3423.0	3823.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	10.607	10.480	10.710	SERVER	ALL	10.607	1391.0	3599.0	4735.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	10.607	10.480	10.710	SERVER	get	5.304	1391.0	3599.0	4767.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	10.607	10.480	10.710	SERVER	set	5.304	1391.0	3599.0	4735.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	11.027	11.010	11.057	SERVER	ALL	11.027	1431.0	2591.0	3263.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	11.027	11.010	11.057	SERVER	get	5.513	1431.0	2591.0	3263.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	11.027	11.010	11.057	SERVER	set	5.513	1431.0	2591.0	3263.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	8.025	8.014	8.026	SERVER	ALL	8.025	1911.0	3215.0	3743.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	8.025	8.014	8.026	SERVER	get	4.013	1911.0	3215.0	3743.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	8.025	8.014	8.026	SERVER	set	4.013	1911.0	3215.0	3743.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.256	3.253	3.274	SERVER	ALL	3.256	5471.0	6687.0	7071.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.256	3.253	3.274	SERVER	get	1.628	5471.0	6687.0	7071.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.256	3.253	3.274	SERVER	set	1.628	5471.0	6687.0	7071.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	5.233	5.198	5.273	SERVER	ALL	5.233	3311.0	3983.0	4575.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	5.233	5.198	5.273	SERVER	get	2.617	3311.0	3983.0	4575.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	5.233	5.198	5.273	SERVER	set	2.617	3311.0	3983.0	4575.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.071	1.067	1.082	SERVER	ALL	1.071	16511.0	20479.0	21759.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.071	1.067	1.082	SERVER	get	0.535	16511.0	20479.0	21759.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.071	1.067	1.082	SERVER	set	0.535	16511.0	20479.0	21759.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.954	1.953	1.956	SERVER	ALL	1.954	9471.0	11519.0	12223.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.954	1.953	1.956	SERVER	get	0.977	9471.0	11519.0	12223.0			
+core-rl0-112	nic	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.954	1.953	1.956	SERVER	set	0.977	9471.0	11519.0	12223.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=64,pipeline=16	3	3	12.185	11.989	12.207	SERVER	ALL	12.185	1239.0	2911.0	4031.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=64,pipeline=16	3	3	12.185	11.989	12.207	SERVER	get	6.093	1239.0	2911.0	4031.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=64,pipeline=16	3	3	12.185	11.989	12.207	SERVER	set	6.093	1239.0	2911.0	4031.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=32,pipeline=16	3	3	11.603	11.594	11.714	SERVER	ALL	11.603	1343.0	2335.0	2815.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=32,pipeline=16	3	3	11.603	11.594	11.714	SERVER	get	5.802	1343.0	2335.0	2815.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=32,pipeline=16	3	3	11.603	11.594	11.714	SERVER	set	5.802	1343.0	2335.0	2815.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=16,pipeline=16	3	3	7.880	7.863	7.881	SERVER	ALL	7.880	1991.0	3215.0	4255.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=16,pipeline=16	3	3	7.880	7.863	7.881	SERVER	get	3.940	1991.0	3215.0	4255.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=16,pipeline=16	3	3	7.880	7.863	7.881	SERVER	set	3.940	1991.0	3215.0	4255.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=4,pipeline=16	3	3	2.659	2.657	2.664	SERVER	ALL	2.659	7423.0	14399.0	15487.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=4,pipeline=16	3	3	2.659	2.657	2.664	SERVER	get	1.329	7423.0	14399.0	15487.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=4,pipeline=16	3	3	2.659	2.657	2.664	SERVER	set	1.329	7423.0	14399.0	15487.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=8,pipeline=16	3	3	4.799	4.783	4.803	SERVER	ALL	4.799	4703.0	7103.0	11455.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=8,pipeline=16	3	3	4.799	4.783	4.803	SERVER	get	2.399	4703.0	7103.0	11455.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=8,pipeline=16	3	3	4.799	4.783	4.803	SERVER	set	2.399	4703.0	7103.0	11455.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=1,pipeline=16	3	3	0.323	0.322	0.324	SERVER	ALL	0.323	6527.0	6975.0	40191.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=1,pipeline=16	3	3	0.323	0.322	0.324	SERVER	get	0.161	6527.0	6975.0	40191.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=1,pipeline=16	3	3	0.323	0.322	0.324	SERVER	set	0.161	6527.0	6975.0	40191.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=2,pipeline=16	3	3	1.155	1.128	1.157	SERVER	ALL	1.155	7423.0	64511.0	140287.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=2,pipeline=16	3	3	1.155	1.128	1.157	SERVER	get	0.578	7423.0	64511.0	140287.0			
+core-rl1-111	nic	C06	tomokv-1s	1.1.1	1	1	0	cores=2,pipeline=16	3	3	1.155	1.128	1.157	SERVER	set	0.578	7423.0	64511.0	140287.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=64,pipeline=16	3	3	21.370	21.278	21.386	SERVER	ALL	21.370	743.0	1015.0	2495.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=64,pipeline=16	3	3	21.370	21.278	21.386	SERVER	get	10.685	743.0	1015.0	2495.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=64,pipeline=16	3	3	21.370	21.278	21.386	SERVER	set	10.685	743.0	1015.0	2495.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=32,pipeline=16	3	3	18.885	18.780	18.934	SERVER	ALL	18.885	855.0	895.0	1191.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=32,pipeline=16	3	3	18.885	18.780	18.934	SERVER	get	9.443	855.0	895.0	1191.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=32,pipeline=16	3	3	18.885	18.780	18.934	SERVER	set	9.443	855.0	895.0	1191.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=16,pipeline=16	3	3	10.501	10.410	10.600	SERVER	ALL	10.501	1543.0	1847.0	2079.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=16,pipeline=16	3	3	10.501	10.410	10.600	SERVER	get	5.251	1543.0	1847.0	2079.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=16,pipeline=16	3	3	10.501	10.410	10.600	SERVER	set	5.251	1543.0	1847.0	2079.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=4,pipeline=16	3	3	2.876	2.833	2.894	SERVER	ALL	2.876	5727.0	5791.0	8063.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=4,pipeline=16	3	3	2.876	2.833	2.894	SERVER	get	1.438	5727.0	5791.0	8063.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=4,pipeline=16	3	3	2.876	2.833	2.894	SERVER	set	1.438	5727.0	5791.0	8063.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=8,pipeline=16	3	3	5.873	5.651	5.898	SERVER	ALL	5.873	2799.0	3087.0	3311.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=8,pipeline=16	3	3	5.873	5.651	5.898	SERVER	get	2.937	2799.0	3087.0	3311.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=8,pipeline=16	3	3	5.873	5.651	5.898	SERVER	set	2.937	2799.0	3087.0	3311.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=1,pipeline=16	3	3	0.625	0.624	0.632	SERVER	ALL	0.625	26111.0	26239.0	60671.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=1,pipeline=16	3	3	0.625	0.624	0.632	SERVER	get	0.313	26111.0	26239.0	60671.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=1,pipeline=16	3	3	0.625	0.624	0.632	SERVER	set	0.313	26111.0	26239.0	60671.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=2,pipeline=16	3	3	1.379	1.367	1.383	SERVER	ALL	1.379	11903.0	12095.0	13503.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=2,pipeline=16	3	3	1.379	1.367	1.383	SERVER	get	0.689	11903.0	12095.0	13503.0			
+core-loopback/core-loop-garnet	loopback	C06	garnet		0	1	0	cores=2,pipeline=16	3	3	1.379	1.367	1.383	SERVER	set	0.689	11903.0	12095.0	13503.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	13.861	13.841	14.192	SERVER	ALL	13.861	1103.0	2223.0	2783.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	13.861	13.841	14.192	SERVER	get	6.930	1103.0	2223.0	2783.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=64,pipeline=16	3	3	13.861	13.841	14.192	SERVER	set	6.931	1103.0	2223.0	2783.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	14.587	14.585	14.603	SERVER	ALL	14.587	1031.0	1895.0	2447.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	14.587	14.585	14.603	SERVER	get	7.293	1031.0	1895.0	2447.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=32,pipeline=16	3	3	14.587	14.585	14.603	SERVER	set	7.293	1031.0	1895.0	2447.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	10.137	10.131	10.144	SERVER	ALL	10.137	1511.0	2415.0	2943.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	10.137	10.131	10.144	SERVER	get	5.069	1511.0	2415.0	2943.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=16,pipeline=16	3	3	10.137	10.131	10.144	SERVER	set	5.069	1511.0	2415.0	2943.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.523	3.509	3.543	SERVER	ALL	3.523	5023.0	6047.0	6719.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.523	3.509	3.543	SERVER	get	1.761	5023.0	6047.0	6719.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=4,pipeline=16	3	3	3.523	3.509	3.543	SERVER	set	1.761	5023.0	6047.0	6719.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	6.039	6.038	6.083	SERVER	ALL	6.039	2847.0	3359.0	3631.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	6.039	6.038	6.083	SERVER	get	3.020	2847.0	3359.0	3631.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=8,pipeline=16	3	3	6.039	6.038	6.083	SERVER	set	3.020	2847.0	3359.0	3631.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.031	1.020	1.034	SERVER	ALL	1.031	17023.0	22911.0	24191.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.031	1.020	1.034	SERVER	get	0.516	17023.0	22911.0	24191.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=1,pipeline=16	3	3	1.031	1.020	1.034	SERVER	set	0.516	17023.0	22911.0	24191.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.849	1.843	1.851	SERVER	ALL	1.849	9087.0	12927.0	15423.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.849	1.843	1.851	SERVER	get	0.924	9087.0	12927.0	15423.0			
+core-loopback/core-loop-tomokv	loopback	C06	tomokv-1s	1.1.2	0	1	0	cores=2,pipeline=16	3	3	1.849	1.843	1.851	SERVER	set	0.924	9087.0	12927.0	15423.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	16.766	16.766	16.810	SERVER	ALL	16.766	935.0	1743.0	2127.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	16.766	16.766	16.810	SERVER	get	8.383	935.0	1743.0	2127.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=64,pipeline=16	3	3	16.766	16.766	16.810	SERVER	set	8.383	935.0	1743.0	2127.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	15.990	15.979	15.995	SERVER	ALL	15.990	951.0	1735.0	2191.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	15.990	15.979	15.995	SERVER	get	7.995	951.0	1735.0	2191.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=32,pipeline=16	3	3	15.990	15.979	15.995	SERVER	set	7.995	951.0	1735.0	2191.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	9.895	9.888	9.901	SERVER	ALL	9.895	1607.0	2319.0	2991.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	9.895	9.888	9.901	SERVER	get	4.947	1607.0	2319.0	2991.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=16,pipeline=16	3	3	9.895	9.888	9.901	SERVER	set	4.947	1607.0	2319.0	2991.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.724	2.706	2.726	SERVER	ALL	2.724	6975.0	13951.0	14975.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.724	2.706	2.726	SERVER	get	1.362	6975.0	13951.0	14975.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=4,pipeline=16	3	3	2.724	2.706	2.726	SERVER	set	1.362	6975.0	13951.0	14975.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.621	4.572	4.654	SERVER	ALL	4.621	3471.0	9023.0	10815.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.621	4.572	4.654	SERVER	get	2.311	3471.0	9023.0	10815.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=8,pipeline=16	3	3	4.621	4.572	4.654	SERVER	set	2.311	3471.0	9023.0	10815.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.306	0.304	0.313	SERVER	ALL	0.306	6879.0	12799.0	121855.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.306	0.304	0.313	SERVER	get	0.153	6879.0	12799.0	121855.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=1,pipeline=16	3	3	0.306	0.304	0.313	SERVER	set	0.153	6879.0	12799.0	121855.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.136	1.131	1.141	SERVER	ALL	1.136	7167.0	102911.0	1064959.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.136	1.131	1.141	SERVER	get	0.568	7167.0	102911.0	1064959.0			
+core-loopback/core-loop-tomokv-rl	loopback	C06	tomokv-1s	1.1.2	1	1	0	cores=2,pipeline=16	3	3	1.136	1.131	1.141	SERVER	set	0.568	7167.0	102911.0	1064959.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=16	5	5	10.564	10.541	10.661	SERVER	ALL	10.564	1359.0	4127.0	5791.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=16	5	5	10.564	10.541	10.661	SERVER	get	5.282	1359.0	4127.0	5791.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=16	5	5	10.564	10.541	10.661	SERVER	set	5.282	1359.0	4127.0	5791.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=1	5	5	3.590	3.508	3.748	SERVER	ALL	3.590	231.0	1367.0	2607.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=1	5	5	3.590	3.508	3.748	SERVER	get	1.795	231.0	1367.0	2623.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=64,pipeline=1	5	5	3.590	3.508	3.748	SERVER	set	1.795	231.0	1359.0	2607.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=1	5	5	0.357	0.351	0.364	SERVER	ALL	0.357	2895.0	3327.0	3711.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=1	5	5	0.357	0.351	0.364	SERVER	get	0.179	2879.0	3327.0	3711.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=1	5	5	0.357	0.351	0.364	SERVER	set	0.179	2895.0	3327.0	3711.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=1	5	5	2.658	2.655	2.676	SERVER	ALL	2.658	367.0	807.0	1079.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=1	5	5	2.658	2.655	2.676	SERVER	get	1.329	367.0	807.0	1079.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=1	5	5	2.658	2.655	2.676	SERVER	set	1.329	367.0	807.0	1079.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=1	5	5	1.167	1.166	1.171	SERVER	ALL	1.167	871.0	1295.0	1439.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=1	5	5	1.167	1.166	1.171	SERVER	get	0.583	871.0	1287.0	1439.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=1	5	5	1.167	1.166	1.171	SERVER	set	0.583	871.0	1295.0	1439.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=1	5	5	0.663	0.659	0.667	SERVER	ALL	0.663	1559.0	1999.0	2143.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=1	5	5	0.663	0.659	0.667	SERVER	get	0.332	1559.0	1999.0	2143.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=1	5	5	0.663	0.659	0.667	SERVER	set	0.332	1567.0	1999.0	2143.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=16	5	5	10.841	10.755	10.982	SERVER	ALL	10.841	1431.0	2831.0	3583.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=16	5	5	10.841	10.755	10.982	SERVER	get	5.421	1431.0	2831.0	3583.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=32,pipeline=16	5	5	10.841	10.755	10.982	SERVER	set	5.421	1431.0	2831.0	3583.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=1	5	5	0.197	0.196	0.197	SERVER	ALL	0.197	5215.0	6623.0	7551.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=1	5	5	0.197	0.196	0.197	SERVER	get	0.098	5215.0	6399.0	7103.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=1	5	5	0.197	0.196	0.197	SERVER	set	0.098	5247.0	6783.0	7679.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=1	5	5	1.550	1.541	1.558	SERVER	ALL	1.550	663.0	1239.0	1407.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=1	5	5	1.550	1.541	1.558	SERVER	get	0.775	663.0	1247.0	1415.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=1	5	5	1.550	1.541	1.558	SERVER	set	0.775	655.0	1231.0	1399.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=16	5	5	3.269	3.243	3.289	SERVER	ALL	3.269	5343.0	7167.0	7871.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=16	5	5	3.269	3.243	3.289	SERVER	get	1.635	5343.0	7167.0	7871.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=4,pipeline=16	5	5	3.269	3.243	3.289	SERVER	set	1.635	5343.0	7167.0	7871.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=16	5	5	1.078	1.077	1.084	SERVER	ALL	1.078	16383.0	20351.0	21503.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=16	5	5	1.078	1.077	1.084	SERVER	get	0.539	16383.0	20351.0	21503.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=1,pipeline=16	5	5	1.078	1.077	1.084	SERVER	set	0.539	16383.0	20351.0	21503.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=16	5	5	5.277	5.227	5.298	SERVER	ALL	5.277	3263.0	4191.0	4863.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=16	5	5	5.277	5.227	5.298	SERVER	get	2.638	3263.0	4191.0	4863.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=8,pipeline=16	5	5	5.277	5.227	5.298	SERVER	set	2.638	3263.0	4191.0	4863.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=16	5	5	8.007	7.958	8.076	SERVER	ALL	8.007	1935.0	3599.0	4319.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=16	5	5	8.007	7.958	8.076	SERVER	get	4.004	1935.0	3599.0	4319.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=16,pipeline=16	5	5	8.007	7.958	8.076	SERVER	set	4.004	1935.0	3599.0	4319.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=16	5	5	1.944	1.941	1.954	SERVER	ALL	1.944	9471.0	11711.0	12543.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=16	5	5	1.944	1.941	1.954	SERVER	get	0.972	9471.0	11711.0	12543.0			
+B-main	nic	C06	tomokv-1s	1.1	0	1	0	cores=2,pipeline=16	5	5	1.944	1.941	1.954	SERVER	set	0.972	9471.0	11711.0	12543.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=16	5	5	0.796	0.793	0.800	SERVER	ALL	0.796	20095.0	40447.0	40703.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=16	5	5	0.796	0.793	0.800	SERVER	get	0.398	20095.0	40447.0	40703.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=16	5	5	0.796	0.793	0.800	SERVER	set	0.398	20095.0	40447.0	40703.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=16	5	5	1.841	1.823	1.872	SERVER	ALL	1.841	8895.0	9279.0	9727.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=16	5	5	1.841	1.823	1.872	SERVER	get	0.920	8895.0	9279.0	9727.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=16	5	5	1.841	1.823	1.872	SERVER	set	0.920	8895.0	9279.0	9727.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=16	5	5	0.346	0.345	0.347	SERVER	ALL	0.346	47359.0	48639.0	49919.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=16	5	5	0.346	0.345	0.347	SERVER	get	0.173	47359.0	48639.0	49919.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=16	5	5	0.346	0.345	0.347	SERVER	set	0.173	47359.0	48639.0	49919.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=1	5	5	1.070	1.061	1.077	SERVER	ALL	1.070	991.0	1431.0	1679.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=1	5	5	1.070	1.061	1.077	SERVER	get	0.535	991.0	1431.0	1671.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=1	5	5	1.070	1.061	1.077	SERVER	set	0.535	991.0	1431.0	1679.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=16	5	5	1.084	1.083	1.096	SERVER	ALL	1.084	12671.0	47359.0	65279.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=16	5	5	1.084	1.083	1.096	SERVER	get	0.542	12671.0	47359.0	65279.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=16	5	5	1.084	1.083	1.096	SERVER	set	0.542	12671.0	47359.0	65279.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=16	5	5	1.867	1.846	1.880	SERVER	ALL	1.867	8767.0	9151.0	9599.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=16	5	5	1.867	1.846	1.880	SERVER	get	0.933	8767.0	9151.0	9599.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=16	5	5	1.867	1.846	1.880	SERVER	set	0.933	8767.0	9151.0	9599.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=1	5	5	1.082	1.078	1.088	SERVER	ALL	1.082	983.0	1479.0	1727.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=1	5	5	1.082	1.078	1.088	SERVER	get	0.541	983.0	1479.0	1719.0			
+A-main	nic	C06	redis		0	1	0	cores=32,pipeline=1	5	5	1.082	1.078	1.088	SERVER	set	0.541	983.0	1479.0	1727.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=16	5	5	0.763	0.754	0.767	SERVER	ALL	0.763	21503.0	21759.0	43007.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=16	5	5	0.763	0.754	0.767	SERVER	get	0.382	21503.0	21759.0	43007.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=16	5	5	0.763	0.754	0.767	SERVER	set	0.382	21503.0	21759.0	43007.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=1	5	5	1.060	1.042	1.073	SERVER	ALL	1.060	959.0	1279.0	1527.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=1	5	5	1.060	1.042	1.073	SERVER	get	0.530	959.0	1279.0	1519.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=1	5	5	1.060	1.042	1.073	SERVER	set	0.530	959.0	1279.0	1527.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=1	5	5	0.233	0.232	0.238	SERVER	ALL	0.233	3759.0	10943.0	12479.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=1	5	5	0.233	0.232	0.238	SERVER	get	0.117	3759.0	10943.0	12479.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=1	5	5	0.233	0.232	0.238	SERVER	set	0.117	3759.0	11007.0	12479.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=1	5	5	1.913	1.879	1.918	SERVER	ALL	1.913	543.0	615.0	767.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=1	5	5	1.913	1.879	1.918	SERVER	get	0.956	543.0	615.0	767.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=1	5	5	1.913	1.879	1.918	SERVER	set	0.956	543.0	615.0	767.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=16	5	5	1.140	1.119	1.155	SERVER	ALL	1.140	13759.0	18303.0	20479.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=16	5	5	1.140	1.119	1.155	SERVER	get	0.570	13759.0	18303.0	20479.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=16	5	5	1.140	1.119	1.155	SERVER	set	0.570	13759.0	18303.0	20479.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=16	5	5	1.669	1.664	1.678	SERVER	ALL	1.669	9855.0	10175.0	10751.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=16	5	5	1.669	1.664	1.678	SERVER	get	0.834	9855.0	10175.0	10751.0			
+A-main	nic	C06	redis		0	1	0	cores=8,pipeline=16	5	5	1.669	1.664	1.678	SERVER	set	0.834	9855.0	10175.0	10751.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=16	5	5	8.643	8.547	8.681	SERVER	ALL	8.643	1887.0	1967.0	2351.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=16	5	5	8.643	8.547	8.681	SERVER	get	4.321	1887.0	1967.0	2351.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=16	5	5	8.643	8.547	8.681	SERVER	set	4.321	1887.0	1967.0	2351.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=1	5	5	2.014	1.995	2.019	SERVER	ALL	2.014	503.0	863.0	1039.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=1	5	5	2.014	1.995	2.019	SERVER	get	1.007	503.0	863.0	1031.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=1	5	5	2.014	1.995	2.019	SERVER	set	1.007	503.0	863.0	1039.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=16	5	5	0.321	0.317	0.327	SERVER	ALL	0.321	50943.0	51967.0	64511.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=16	5	5	0.321	0.317	0.327	SERVER	get	0.161	50943.0	51967.0	64511.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=16	5	5	0.321	0.317	0.327	SERVER	set	0.161	50943.0	51967.0	64511.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=1	5	5	0.163	0.161	0.163	SERVER	ALL	0.163	6271.0	6527.0	12607.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=1	5	5	0.163	0.161	0.163	SERVER	get	0.081	6271.0	6527.0	12607.0			
+A-main	nic	C06	redis		0	1	0	cores=1,pipeline=1	5	5	0.163	0.161	0.163	SERVER	set	0.081	6303.0	6527.0	12607.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=1	5	5	3.120	3.050	3.127	SERVER	ALL	3.120	295.0	1023.0	1679.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=1	5	5	3.120	3.050	3.127	SERVER	get	1.560	295.0	1023.0	1679.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=1	5	5	3.120	3.050	3.127	SERVER	set	1.560	295.0	1023.0	1679.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=16	5	5	6.075	5.972	6.114	SERVER	ALL	6.075	2575.0	5119.0	6303.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=16	5	5	6.075	5.972	6.114	SERVER	get	3.038	2575.0	5119.0	6303.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=16	5	5	6.075	5.972	6.114	SERVER	set	3.038	2575.0	5119.0	6303.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=1	5	5	1.247	1.239	1.251	SERVER	ALL	1.247	823.0	855.0	975.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=1	5	5	1.247	1.239	1.251	SERVER	get	0.623	823.0	855.0	975.0			
+A-main	nic	C06	garnet		0	1	0	cores=16,pipeline=1	5	5	1.247	1.239	1.251	SERVER	set	0.623	823.0	855.0	975.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=1	5	5	0.036	0.035	0.036	SERVER	ALL	0.036	33023.0	34047.0	95231.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=1	5	5	0.036	0.035	0.036	SERVER	get	0.018	33023.0	34047.0	98303.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=1	5	5	0.036	0.035	0.036	SERVER	set	0.018	33023.0	34047.0	89087.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=16	5	5	13.938	13.886	14.061	SERVER	ALL	13.938	1159.0	1311.0	1671.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=16	5	5	13.938	13.886	14.061	SERVER	get	6.969	1159.0	1311.0	1671.0			
+A-main	nic	C06	garnet		0	1	0	cores=32,pipeline=16	5	5	13.938	13.886	14.061	SERVER	set	6.969	1159.0	1311.0	1671.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=1	5	5	0.119	0.118	0.120	SERVER	ALL	0.119	8639.0	8959.0	9663.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=1	5	5	0.119	0.118	0.120	SERVER	get	0.059	8639.0	8959.0	9599.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=1,pipeline=1	5	5	0.119	0.118	0.120	SERVER	set	0.059	8639.0	8959.0	9727.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=16	5	5	8.102	8.068	8.114	SERVER	ALL	8.102	1919.0	3487.0	4351.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=16	5	5	8.102	8.068	8.114	SERVER	get	4.051	1919.0	3487.0	4351.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=64,pipeline=16	5	5	8.102	8.068	8.114	SERVER	set	4.051	1919.0	3487.0	4351.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=16	5	5	5.770	5.762	5.833	SERVER	ALL	5.770	2703.0	5567.0	6847.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=16	5	5	5.770	5.762	5.833	SERVER	get	2.885	2703.0	5567.0	6847.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=32,pipeline=16	5	5	5.770	5.762	5.833	SERVER	set	2.885	2703.0	5567.0	6847.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=16	5	5	3.258	3.234	3.312	SERVER	ALL	3.258	4831.0	10431.0	12991.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=16	5	5	3.258	3.234	3.312	SERVER	get	1.629	4831.0	10431.0	12991.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=16	5	5	3.258	3.234	3.312	SERVER	set	1.629	4831.0	10431.0	12991.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=1	5	5	0.437	0.434	0.439	SERVER	ALL	0.437	2351.0	2495.0	3711.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=1	5	5	0.437	0.434	0.439	SERVER	get	0.218	2351.0	2495.0	3727.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=1	5	5	0.437	0.434	0.439	SERVER	set	0.218	2351.0	2495.0	3711.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=1	5	5	0.869	0.850	0.883	SERVER	ALL	0.869	1167.0	1631.0	1759.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=1	5	5	0.869	0.850	0.883	SERVER	get	0.434	1167.0	1631.0	1759.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=1	5	5	0.869	0.850	0.883	SERVER	set	0.434	1167.0	1631.0	1767.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=16	5	5	1.945	1.944	1.947	SERVER	ALL	1.945	7903.0	19711.0	25471.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=16	5	5	1.945	1.944	1.947	SERVER	get	0.973	7903.0	19711.0	25471.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=16	5	5	1.945	1.944	1.947	SERVER	set	0.973	7903.0	19711.0	25471.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=1	5	5	3.448	3.291	3.494	SERVER	ALL	3.448	255.0	1175.0	2079.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=1	5	5	3.448	3.291	3.494	SERVER	get	1.724	255.0	1175.0	2079.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=1	5	5	3.448	3.291	3.494	SERVER	set	1.724	255.0	1167.0	2079.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=16	5	5	2.630	2.549	2.647	SERVER	ALL	2.630	6463.0	7295.0	9727.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=16	5	5	2.630	2.549	2.647	SERVER	get	1.315	6463.0	7295.0	9727.0			
+A-main	nic	C06	garnet		0	1	0	cores=4,pipeline=16	5	5	2.630	2.549	2.647	SERVER	set	1.315	6463.0	7295.0	9727.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=1	5	5	0.196	0.195	0.199	SERVER	ALL	0.196	5023.0	7647.0	8191.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=1	5	5	0.196	0.195	0.199	SERVER	get	0.098	5023.0	7647.0	8191.0			
+A-main	nic	C06	garnet		0	1	0	cores=2,pipeline=1	5	5	0.196	0.195	0.199	SERVER	set	0.098	5023.0	7647.0	8191.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=16	5	5	5.384	5.339	5.400	SERVER	ALL	5.384	3039.0	3295.0	3791.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=16	5	5	5.384	5.339	5.400	SERVER	get	2.692	3039.0	3295.0	3791.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=16	5	5	5.384	5.339	5.400	SERVER	set	2.692	3039.0	3295.0	3791.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=1	5	5	0.551	0.548	0.553	SERVER	ALL	0.551	1735.0	3487.0	3615.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=1	5	5	0.551	0.548	0.553	SERVER	get	0.275	1735.0	3487.0	3615.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=1	5	5	0.551	0.548	0.553	SERVER	set	0.275	1735.0	3487.0	3615.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=16	5	5	16.128	15.857	16.265	LINE	ALL	16.128	959.0	1687.0	3887.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=16	5	5	16.128	15.857	16.265	LINE	get	8.064	959.0	1687.0	3887.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=16	5	5	16.128	15.857	16.265	LINE	set	8.064	959.0	1687.0	3887.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=16	5	5	1.781	1.745	1.782	SERVER	ALL	1.781	9215.0	9599.0	10111.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=16	5	5	1.781	1.745	1.782	SERVER	get	0.891	9215.0	9599.0	10111.0			
+A-main	nic	C06	redis		0	1	0	cores=16,pipeline=16	5	5	1.781	1.745	1.782	SERVER	set	0.891	9215.0	9599.0	10111.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=1	5	5	2.412	2.372	2.420	SERVER	ALL	2.412	415.0	735.0	919.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=1	5	5	2.412	2.372	2.420	SERVER	get	1.206	415.0	735.0	911.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=32,pipeline=1	5	5	2.412	2.372	2.420	SERVER	set	1.206	415.0	735.0	919.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=16	5	5	0.602	0.600	0.605	SERVER	ALL	0.602	24319.0	76799.0	106495.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=16	5	5	0.602	0.600	0.605	SERVER	get	0.301	24319.0	76799.0	106495.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=16	5	5	0.602	0.600	0.605	SERVER	set	0.301	24319.0	76799.0	106495.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=16	5	5	1.089	1.084	1.101	SERVER	ALL	1.089	13055.0	42239.0	57087.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=16	5	5	1.089	1.084	1.101	SERVER	get	0.544	13055.0	42239.0	57087.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=16	5	5	1.089	1.084	1.101	SERVER	set	0.544	13055.0	42239.0	57087.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=16	5	5	1.500	1.496	1.506	SERVER	ALL	1.500	10943.0	11391.0	11775.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=16	5	5	1.500	1.496	1.506	SERVER	get	0.750	10943.0	11391.0	11775.0			
+A-main	nic	C06	redis		0	1	0	cores=4,pipeline=16	5	5	1.500	1.496	1.506	SERVER	set	0.750	10943.0	11391.0	11775.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=16	5	5	8.219	8.185	8.362	SERVER	ALL	8.219	1903.0	3263.0	3983.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=16	5	5	8.219	8.185	8.362	SERVER	get	4.110	1903.0	3263.0	3983.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=64,pipeline=16	5	5	8.219	8.185	8.362	SERVER	set	4.110	1903.0	3263.0	3983.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=1	5	5	1.096	1.090	1.098	SERVER	ALL	1.096	959.0	1503.0	1727.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=1	5	5	1.096	1.090	1.098	SERVER	get	0.548	959.0	1503.0	1727.0			
+A-main	nic	C06	redis		0	1	0	cores=64,pipeline=1	5	5	1.096	1.090	1.098	SERVER	set	0.548	967.0	1503.0	1727.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=16	5	5	1.976	1.951	1.998	SERVER	ALL	1.976	7743.0	19583.0	25471.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=16	5	5	1.976	1.951	1.998	SERVER	get	0.988	7743.0	19583.0	25471.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=8,pipeline=16	5	5	1.976	1.951	1.998	SERVER	set	0.988	7743.0	19583.0	25471.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=16	5	5	0.293	0.285	0.320	SERVER	ALL	0.293	60159.0	74751.0	190463.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=16	5	5	0.293	0.285	0.320	SERVER	get	0.146	60159.0	74751.0	190463.0			
+A-main	nic	C06	garnet		0	1	0	cores=1,pipeline=16	5	5	0.293	0.285	0.320	SERVER	set	0.146	60159.0	74751.0	190463.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=1	5	5	0.454	0.448	0.454	SERVER	ALL	0.454	2303.0	3183.0	3519.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=1	5	5	0.454	0.448	0.454	SERVER	get	0.227	2303.0	3183.0	3503.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=4,pipeline=1	5	5	0.454	0.448	0.454	SERVER	set	0.227	2303.0	3183.0	3519.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=16	5	5	0.596	0.593	0.598	SERVER	ALL	0.596	22271.0	120831.0	192511.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=16	5	5	0.596	0.593	0.598	SERVER	get	0.298	22271.0	120831.0	192511.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=2,pipeline=16	5	5	0.596	0.593	0.598	SERVER	set	0.298	22271.0	120831.0	192511.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=1	5	5	0.406	0.405	0.409	SERVER	ALL	0.406	2303.0	8895.0	11903.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=1	5	5	0.406	0.405	0.409	SERVER	get	0.203	2303.0	8895.0	11903.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=4,pipeline=1	5	5	0.406	0.405	0.409	SERVER	set	0.203	2303.0	8895.0	11903.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=1	5	5	2.666	2.606	2.781	SERVER	ALL	2.666	327.0	1159.0	3215.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=1	5	5	2.666	2.606	2.781	SERVER	get	1.333	327.0	1159.0	3199.0			
+A-main	nic	C06	garnet		0	1	0	cores=64,pipeline=1	5	5	2.666	2.606	2.781	SERVER	set	1.333	327.0	1159.0	3215.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=1	5	5	0.913	0.904	0.920	SERVER	ALL	0.913	1119.0	1175.0	1327.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=1	5	5	0.913	0.904	0.920	SERVER	get	0.457	1119.0	1175.0	1327.0			
+A-main	nic	C06	garnet		0	1	0	cores=8,pipeline=1	5	5	0.913	0.904	0.920	SERVER	set	0.457	1119.0	1175.0	1327.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=1	5	5	0.210	0.205	0.212	SERVER	ALL	0.210	4799.0	9599.0	9727.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=1	5	5	0.210	0.205	0.212	SERVER	get	0.105	4799.0	9599.0	9727.0			
+A-main	nic	C06	redis		0	1	0	cores=2,pipeline=1	5	5	0.210	0.205	0.212	SERVER	set	0.105	4799.0	9599.0	9727.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=1	5	5	1.115	1.113	1.126	SERVER	ALL	1.115	951.0	1295.0	1431.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=1	5	5	1.115	1.113	1.126	SERVER	get	0.558	951.0	1295.0	1431.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=1	5	5	1.115	1.113	1.126	SERVER	set	0.558	951.0	1295.0	1431.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=1	5	5	1.303	1.299	1.312	SERVER	ALL	1.303	775.0	1087.0	1191.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=1	5	5	1.303	1.299	1.312	SERVER	get	0.651	775.0	1087.0	1191.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=16,pipeline=1	5	5	1.303	1.299	1.312	SERVER	set	0.651	775.0	1087.0	1191.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=16	5	5	3.201	3.190	3.219	SERVER	ALL	3.201	4895.0	10751.0	13311.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=16	5	5	3.201	3.190	3.219	SERVER	get	1.600	4895.0	10751.0	13311.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=16,pipeline=16	5	5	3.201	3.190	3.219	SERVER	set	1.600	4895.0	10751.0	13311.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=1	5	5	0.204	0.204	0.205	SERVER	ALL	0.204	2799.0	15615.0	18047.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=1	5	5	0.204	0.204	0.205	SERVER	get	0.102	2799.0	15615.0	17919.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=2,pipeline=1	5	5	0.204	0.204	0.205	SERVER	set	0.102	2783.0	15615.0	18047.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=1	5	5	0.121	0.120	0.122	SERVER	ALL	0.121	8511.0	8831.0	9535.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=1	5	5	0.121	0.120	0.122	SERVER	get	0.060	8511.0	8831.0	9471.0			
+A-main	nic	C06	dragonfly-classic		0	1	0	cores=1,pipeline=1	5	5	0.121	0.120	0.122	SERVER	set	0.060	8511.0	8831.0	9663.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=1	5	5	0.759	0.754	0.763	SERVER	ALL	0.759	1447.0	1879.0	2095.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=1	5	5	0.759	0.754	0.763	SERVER	get	0.380	1447.0	1879.0	2095.0			
+A-main	nic	C06	dragonfly		0	1	0	cores=8,pipeline=1	5	5	0.759	0.754	0.763	SERVER	set	0.380	1447.0	1879.0	2095.0			

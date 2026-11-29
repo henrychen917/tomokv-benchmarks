@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "redis": {
+      "plain": {
+        "engine": "redis",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 1582616,
+        "median": 1572905.6,
+        "min": 1560291.2,
+        "records": [
+          "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep1/record.json",
+          "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep2/record.json",
+          "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep3/record.json"
+        ],
+        "spread": 22324.800000000047,
+        "values": [
+          1582616,
+          1572905.6,
+          1560291.2
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "redis",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 1582616,
+    "median": 1572905.6,
+    "min": 1560291.2,
+    "records": [
+      "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep1/record.json",
+      "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep2/record.json",
+      "cx-bench17/build/bench17/deepread-set-p32-redis/capacity-pplain-u100-aredis-rep3/record.json"
+    ],
+    "spread": 22324.800000000047,
+    "values": [
+      1582616,
+      1572905.6,
+      1560291.2
+    ]
+  }
+}

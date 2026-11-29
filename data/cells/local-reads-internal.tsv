@@ -1,0 +1,144 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+V11-presentation	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	10	10	2.971	2.849	3.083	SERVER	ALL	2.971	323.0	807.0	1167.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	10	10	2.971	2.849	3.083	SERVER	get	2.971	323.0	807.0	1167.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	10	10	23.156	11.022	35.551	CLIENT/LINE	ALL	23.156	1879.0	2779.0	3955.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	10	10	23.156	11.022	35.551	CLIENT/LINE	get	23.156	1879.0	2779.0	3955.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	10	10	2.761	2.667	2.851	SERVER	ALL	2.761	351.0	795.0	1103.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	10	10	2.761	2.667	2.851	SERVER	get	2.761	351.0	795.0	1103.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	10	10	16.767	10.970	23.080	LINE/SERVER	ALL	16.767	2135.0	3735.0	4415.0			
+V11-presentation	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	10	10	16.767	10.970	23.080	LINE/SERVER	get	16.767	2135.0	3735.0	4415.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	9.721	9.721	9.722	LINE	ALL	9.721	919.0	20607.0	34559.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	9.721	9.721	9.722	LINE	set	9.721	919.0	20607.0	34559.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.639	2.627	2.655	SERVER	ALL	2.639	375.0	799.0	1063.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.639	2.627	2.655	SERVER	set	2.639	375.0	799.0	1063.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.641	2.624	2.654	SERVER	ALL	2.641	375.0	807.0	1071.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.641	2.624	2.654	SERVER	get	1.321	375.0	807.0	1071.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.641	2.624	2.654	SERVER	set	1.321	375.0	807.0	1071.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.668	2.654	2.697	SERVER	ALL	2.668	359.0	879.0	1135.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.668	2.654	2.697	SERVER	get	1.334	279.0	695.0	951.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.668	2.654	2.697	SERVER	set	1.334	447.0	943.0	1207.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.361	11.313	11.407	SERVER	ALL	11.361	2655.0	6303.0	8511.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.361	11.313	11.407	SERVER	get	5.680	2655.0	6303.0	8511.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.361	11.313	11.407	SERVER	set	5.680	2655.0	6303.0	8511.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.103	12.054	12.126	SERVER	ALL	12.103	2495.0	6047.0	8255.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.103	12.054	12.126	SERVER	get	6.052	2495.0	6079.0	8319.0			
+V11-presentation	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.103	12.054	12.126	SERVER	set	6.052	2495.0	6015.0	8191.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.678	2.665	2.689	SERVER	ALL	2.678	367.0	799.0	1071.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.678	2.665	2.689	SERVER	set	2.678	367.0	799.0	1071.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	9.720	9.719	9.721	LINE	ALL	9.720	639.0	25087.0	44031.0			
+V11-presentation	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	9.720	9.719	9.721	LINE	set	9.720	639.0	25087.0	44031.0			
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=1,pipeline=16	10	10	2.300	2.299	2.302	LINE	ALL	2.300						
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=1,pipeline=16	10	10	2.300	2.299	2.302	LINE	oracle_read	1.150	1118.8	5692.2	7446.6	0.0	0.0	0.0
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=1,pipeline=16	10	10	2.300	2.299	2.302	LINE	oracle_write	1.150	1158.4	5692.2	7446.6	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=1,pipeline=32	6	6	14.451	14.399	14.527	CLIENT	ALL	14.451						
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=1,pipeline=32	6	6	14.451	14.399	14.527	CLIENT	get	7.225	2073.3	5127.4	7120.4	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=1,pipeline=32	6	6	14.451	14.399	14.527	CLIENT	set	7.225	2073.3	5127.4	7120.4	0.0	0.0	0.0
+B-main	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.900	2.871	2.924	SERVER	ALL	2.900	335.0	807.0	1151.0			
+B-main	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.900	2.871	2.924	SERVER	get	2.900	335.0	807.0	1151.0			
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=1,pipeline=16	10	10	1.933	1.920	1.975	SERVER	ALL	1.933						
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=1,pipeline=16	10	10	1.933	1.920	1.975	SERVER	oracle_read	0.966	1982.5	5102.5	6163.8	0.0	0.0	0.0
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=1,pipeline=16	10	10	1.933	1.920	1.975	SERVER	oracle_write	0.967	1886.3	4782.7	5806.6	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0,pipeline=32	6	6	13.102	12.945	13.202	CLIENT	ALL	13.102						
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0,pipeline=32	6	6	13.102	12.945	13.202	CLIENT	get	6.551	2313.2	5581.7	7521.8	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0,pipeline=32	6	6	13.102	12.945	13.202	CLIENT	set	6.551	2313.2	5608.9	7597.0	0.0	0.0	0.0
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.680	2.654	2.684	SERVER	ALL	2.680	359.0	887.0	1151.0			
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.680	2.654	2.684	SERVER	get	1.340	279.0	703.0	959.0			
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.680	2.654	2.684	SERVER	set	1.340	447.0	951.0	1223.0			
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=8,pipeline=16	10	10	1.539	1.517	1.562	SERVER	ALL	1.539						
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=8,pipeline=16	10	10	1.539	1.517	1.562	SERVER	oracle_read	0.770	2542.4	6225.5	7558.8	0.0	0.0	0.0
+B-main	nic	I06	tomokv-1s	1.1	0	1	0	atomic=1,owner_fanout=8,pipeline=16	10	10	1.539	1.517	1.562	SERVER	oracle_write	0.770	2359.6	5835.8	7050.3	0.0	0.0	0.0
+B-main	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	11.023	11.022	11.024	LINE	ALL	11.023	2927.0	4511.0	6527.0			
+B-main	nic	I03	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	11.023	11.022	11.024	LINE	get	11.023	2927.0	4511.0	6527.0			
+B-main	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.688	2.678	2.690	SERVER	ALL	2.688	367.0	799.0	1071.0			
+B-main	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.688	2.678	2.690	SERVER	set	2.688	367.0	799.0	1071.0			
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1024,owner_fanout=8,pipeline=16	6	6	1.521	1.492	1.559	SERVER	ALL	1.521						
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1024,owner_fanout=8,pipeline=16	6	6	1.521	1.492	1.559	SERVER	oracle_read	0.761	2492.6	7053.0	8475.7	0.0	0.0	0.0
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1024,owner_fanout=8,pipeline=16	6	6	1.521	1.492	1.559	SERVER	oracle_write	0.761	2348.1	6545.0	7944.4	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=1,pipeline=32	6	6	13.583	13.509	13.609	CLIENT	ALL	13.583						
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=1,pipeline=32	6	6	13.583	13.509	13.609	CLIENT	get	6.792	2179.0	5952.8	8023.8	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=1,pipeline=32	6	6	13.583	13.509	13.609	CLIENT	set	6.792	2179.0	5952.8	8023.8	0.0	0.0	0.0
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=8,pipeline=16	10	10	2.069	1.798	2.308	LINE	ALL	2.069						
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=8,pipeline=16	10	10	2.069	1.798	2.308	LINE	oracle_read	0.916	1523.0	4202.2	5670.9	0.0	0.0	0.0
+B-main	nic	I06	tomokv-1s	1.1	0	0	0	atomic=0,owner_fanout=8,pipeline=16	10	10	2.069	1.798	2.308	LINE	oracle_write	1.154	1577.0	4265.4	5727.6	0.0	0.0	0.0
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.654	2.651	2.669	SERVER	ALL	2.654	367.0	799.0	1055.0			
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.654	2.651	2.669	SERVER	get	1.327	367.0	799.0	1055.0			
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.654	2.651	2.669	SERVER	set	1.327	367.0	799.0	1055.0			
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0.5,pipeline=32	6	6	13.412	13.372	13.547	CLIENT	ALL	13.412						
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0.5,pipeline=32	6	6	13.412	13.372	13.547	CLIENT	get	6.706	2200.9	6013.5	8350.9	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0.5,pipeline=32	6	6	13.412	13.372	13.547	CLIENT	set	6.706	2200.9	6013.5	8350.9	0.0	0.0	0.0
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.200	11.010	11.345	LINE/SERVER	ALL	11.200	2847.0	4895.0	5567.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.200	11.010	11.345	LINE/SERVER	get	10.080	2847.0	4895.0	5567.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.200	11.010	11.345	LINE/SERVER	set	1.120	2847.0	4895.0	5567.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.412	11.285	11.525	LINE/SERVER	ALL	11.412	2783.0	4991.0	5727.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.412	11.285	11.525	LINE/SERVER	get	10.271	2783.0	4991.0	5727.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.412	11.285	11.525	LINE/SERVER	set	1.141	2799.0	4991.0	5727.0			
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0.5,pipeline=32	6	6	13.693	13.581	13.771	CLIENT	ALL	13.693						
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0.5,pipeline=32	6	6	13.693	13.581	13.771	CLIENT	get	6.847	2222.8	5335.6	7051.3	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	0	1	0	read_local=0,pair_density=0.5,pipeline=32	6	6	13.693	13.581	13.771	CLIENT	set	6.847	2222.8	5362.3	7121.8	0.0	0.0	0.0
+B-main	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	9.721	9.721	9.722	LINE	ALL	9.721	903.0	20351.0	34303.0			
+B-main	nic	I04	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	9.721	9.721	9.722	LINE	set	9.721	903.0	20351.0	34303.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.393	11.359	11.490	SERVER	ALL	11.393	2783.0	6847.0	9279.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.393	11.359	11.490	SERVER	get	5.696	2783.0	6847.0	9279.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=best	5	5	11.393	11.359	11.490	SERVER	set	5.696	2783.0	6847.0	9279.0			
+B-main	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.634	2.597	2.646	SERVER	ALL	2.634	375.0	799.0	1063.0			
+B-main	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=1	5	5	2.634	2.597	2.646	SERVER	set	2.634	375.0	799.0	1063.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.577	0.571	0.582	SERVER	ALL	0.577	1735.0	2111.0	2223.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.577	0.571	0.582	SERVER	get	0.288	1735.0	2095.0	2223.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.577	0.571	0.582	SERVER	set	0.288	1743.0	2111.0	2223.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.651	2.650	2.662	SERVER	ALL	2.651	367.0	831.0	1095.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.651	2.650	2.662	SERVER	get	1.325	367.0	831.0	1095.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.651	2.650	2.662	SERVER	set	1.325	367.0	831.0	1095.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.632	2.616	2.655	SERVER	ALL	2.632	367.0	807.0	1047.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.632	2.616	2.655	SERVER	get	2.369	367.0	807.0	1047.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.632	2.616	2.655	SERVER	set	0.263	375.0	815.0	1063.0			
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0,pipeline=32	6	6	13.849	13.654	13.916	CLIENT	ALL	13.849						
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0,pipeline=32	6	6	13.849	13.654	13.916	CLIENT	get	6.924	2168.2	5554.7	7679.8	0.0	0.0	0.0
+B-main	nic	I10	tomokv-1s	1.1	1	1	0	read_local=1,pair_density=0,pipeline=32	6	6	13.849	13.654	13.916	CLIENT	set	6.924	2168.2	5554.7	7679.8	0.0	0.0	0.0
+B-main	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.703	2.684	2.710	SERVER	ALL	2.703	359.0	815.0	1095.0			
+B-main	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=1	5	5	2.703	2.684	2.710	SERVER	get	2.703	359.0	815.0	1095.0			
+B-main	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	10.968	10.966	10.976	LINE	ALL	10.968	2927.0	5023.0	6271.0			
+B-main	nic	I03	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	10.968	10.966	10.976	LINE	get	10.968	2927.0	5023.0	6271.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.140	11.124	11.163	LINE/SERVER	ALL	11.140	2879.0	5311.0	6591.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.140	11.124	11.163	LINE/SERVER	get	10.026	2879.0	5311.0	6591.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.140	11.124	11.163	LINE/SERVER	set	1.114	2895.0	5343.0	6591.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	4.889	4.865	4.921	SERVER	ALL	4.889	7167.0	9151.0	9727.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	4.889	4.865	4.921	SERVER	get	4.400	7167.0	9151.0	9727.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	4.889	4.865	4.921	SERVER	set	0.489	7167.0	9151.0	9727.0			
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=64,owner_fanout=8,pipeline=16	6	6	1.130	1.052	1.348	SERVER	ALL	1.130						
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=64,owner_fanout=8,pipeline=16	6	6	1.130	1.052	1.348	SERVER	oracle_read	0.565	3294.1	10140.2	14587.7	0.0	0.0	0.0
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=64,owner_fanout=8,pipeline=16	6	6	1.130	1.052	1.348	SERVER	oracle_write	0.565	3119.1	9506.4	13677.0	0.0	0.0	0.0
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.579	0.573	0.583	SERVER	ALL	0.579	1727.0	2143.0	2223.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.579	0.573	0.583	SERVER	get	0.521	1727.0	2143.0	2223.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=bad	5	5	0.579	0.573	0.583	SERVER	set	0.058	1719.0	2127.0	2223.0			
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.298	11.283	11.374	SERVER	ALL	11.298	2671.0	6335.0	8447.0			
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.298	11.283	11.374	SERVER	get	5.649	2671.0	6335.0	8447.0			
+B-main	nic	I05	tomokv-1s	1.1	0	1	0	read_local=0,pipeline=32	5	5	11.298	11.283	11.374	SERVER	set	5.649	2671.0	6303.0	8447.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.247	11.193	11.262	SERVER	ALL	11.247	2911.0	5343.0	6975.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.247	11.193	11.262	SERVER	get	5.623	2911.0	5343.0	6943.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=half-half	5	5	11.247	11.193	11.262	SERVER	set	5.624	2911.0	5343.0	6975.0			
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1,owner_fanout=8,pipeline=16	6	6	0.002	0.001	0.002	SERVER	ALL	0.002						
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1,owner_fanout=8,pipeline=16	6	6	0.002	0.001	0.002	SERVER	oracle_read	0.001	2028294.6	5922712.3	7396546.1	0.0	0.0	0.0
+B-main	nic	I11	tomokv-1s	1.1	0	1	0	n_groups=1,owner_fanout=8,pipeline=16	6	6	0.002	0.001	0.002	SERVER	oracle_write	0.001	2058616.6	5948806.6	7179014.7	0.0	0.0	0.0
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	5.690	5.639	5.715	SERVER	ALL	5.690	5823.0	10623.0	12863.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	5.690	5.639	5.715	SERVER	get	2.845	5823.0	10623.0	12863.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=32,role=bad	5	5	5.690	5.639	5.715	SERVER	set	2.845	5823.0	10623.0	12927.0			
+B-main	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	9.721	9.719	9.721	LINE	ALL	9.721	655.0	25983.0	45823.0			
+B-main	nic	I04	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	9.721	9.719	9.721	LINE	set	9.721	655.0	25983.0	45823.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.693	2.675	2.725	SERVER	ALL	2.693	367.0	799.0	1063.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.693	2.675	2.725	SERVER	get	2.424	367.0	799.0	1063.0			
+B-main	nic	I02	tomokv-1s	1.1	0	1	0	pipeline=1,role=1s	5	5	2.693	2.675	2.725	SERVER	set	0.269	367.0	807.0	1071.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.664	1.655	1.678	SERVER	ALL	1.664	615.0	1159.0	1295.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.664	1.655	1.678	SERVER	get	1.497	615.0	1159.0	1295.0			
+B-main	nic	I02	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.664	1.655	1.678	SERVER	set	0.166	631.0	1167.0	1303.0			
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.048	12.032	12.118	SERVER	ALL	12.048	2495.0	6047.0	8255.0			
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.048	12.032	12.118	SERVER	get	6.024	2495.0	6111.0	8319.0			
+B-main	nic	I05	tomokv-1s	1.1	1	1	0	read_local=1,pipeline=32	5	5	12.048	12.032	12.118	SERVER	set	6.024	2495.0	6015.0	8191.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.322	11.260	11.378	SERVER	ALL	11.322	2671.0	6207.0	8191.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.322	11.260	11.378	SERVER	get	5.661	2671.0	6239.0	8191.0			
+B-main	nic	I01	tomokv-1s	1.1	0	1	0	pipeline=32,role=1s	5	5	11.322	11.260	11.378	SERVER	set	5.661	2671.0	6207.0	8159.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.618	2.592	2.639	SERVER	ALL	2.618	375.0	807.0	1047.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.618	2.592	2.639	SERVER	get	1.309	375.0	807.0	1047.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=best	5	5	2.618	2.592	2.639	SERVER	set	1.309	375.0	807.0	1047.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.672	1.661	1.681	SERVER	ALL	1.672	615.0	1159.0	1295.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.672	1.661	1.681	SERVER	get	0.836	615.0	1167.0	1295.0			
+B-main	nic	I01	tomokv-2s	1.1	0	1	0	pipeline=1,role=half-half	5	5	1.672	1.661	1.681	SERVER	set	0.836	615.0	1159.0	1287.0			

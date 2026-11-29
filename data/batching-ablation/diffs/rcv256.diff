@@ -1,0 +1,11 @@
+--- a/src/core/io_loop.h
++++ b/src/core/io_loop.h
+@@ -1077,7 +1077,7 @@
+             self_->sig().sqe_starved++;
+             return;
+         }  // retried from flush_ready next pass
+-        io_uring_prep_recv(s, c->fd(), dst, avail, 0);
++        io_uring_prep_recv(s, c->fd(), dst, std::min<size_t>(avail, 256), 0);  // batching-ablation build
+         s->user_data = ur_tag(UrKind::Recv, c);
+         c->set_recv_armed(true);
+     }

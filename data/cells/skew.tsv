@@ -1,0 +1,137 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+recheck-dragonfly	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	3	3	2.474	2.315	2.483	SERVER	ALL	2.474						
+recheck-dragonfly	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	3	3	2.474	2.315	2.483	SERVER	get	2.227	385.8	916.9	3766.5	0.0	0.0	0.0
+recheck-dragonfly	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	3	3	2.474	2.315	2.483	SERVER	set	0.248	385.8	916.9	3766.5	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	3	3	21.092	20.389	21.264	SERVER	ALL	21.092						
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	3	3	21.092	20.389	21.264	SERVER	get	18.982	751.4	1022.9	1785.8	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	3	3	21.092	20.389	21.264	SERVER	set	2.109	751.4	1022.9	1785.8	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	3	3	18.088	17.924	18.108	SERVER	ALL	18.088						
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	3	3	18.088	17.924	18.108	SERVER	get	16.279	889.9	1420.5	1507.9	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	3	3	18.088	17.924	18.108	SERVER	set	1.809	889.9	1420.5	1507.9	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=uniform,pipeline=16	3	3	20.731	20.691	20.778	SERVER	ALL	20.731						
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=uniform,pipeline=16	3	3	20.731	20.691	20.778	SERVER	get	18.658	781.9	805.6	821.8	0.0	0.0	0.0
+skew-loopback/skew-garnet-p16	loopback	C09	garnet		0	1	0	distribution=uniform,pipeline=16	3	3	20.731	20.691	20.778	SERVER	set	2.073	781.9	797.6	813.7	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:0.9,pipeline=16	3	3	15.564	15.564	15.568	SERVER	ALL	15.564						
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:0.9,pipeline=16	3	3	15.564	15.564	15.568	SERVER	get	14.008	992.8	1716.1	2114.9	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:0.9,pipeline=16	3	3	15.564	15.564	15.568	SERVER	set	1.556	992.8	1750.6	2136.1	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:1.2,pipeline=16	3	3	9.569	9.502	9.647	SERVER	ALL	9.569						
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:1.2,pipeline=16	3	3	9.569	9.502	9.647	SERVER	get	8.612	1858.3	2359.6	3619.5	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=zipf:1.2,pipeline=16	3	3	9.569	9.502	9.647	SERVER	set	0.957	1858.3	2359.6	3619.5	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=uniform,pipeline=16	3	3	15.234	15.211	15.285	SERVER	ALL	15.234						
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=uniform,pipeline=16	3	3	15.234	15.211	15.285	SERVER	get	13.710	1033.1	1682.3	2094.0	0.0	0.0	0.0
+skew-loopback/skew-tomokv-p16	loopback	C09	tomokv-1s	1.1.2	0	1	0	distribution=uniform,pipeline=16	3	3	15.234	15.211	15.285	SERVER	set	1.523	1033.1	1699.1	2094.0	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=1	3	3	3.314	3.309	3.326	CLIENT	ALL	3.314						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=1	3	3	3.314	3.309	3.326	CLIENT	get	2.983	267.0	480.2	580.1	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=1	3	3	3.314	3.309	3.326	CLIENT	set	0.331	563.1	898.8	1053.9	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=1	3	3	3.399	3.391	3.436	CLIENT	ALL	3.399						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=1	3	3	3.399	3.391	3.436	CLIENT	get	3.059	259.1	466.1	563.1	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=1	3	3	3.399	3.391	3.436	CLIENT	set	0.340	557.5	889.9	1043.5	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	11.408	10.952	11.593	LINE/SERVER	ALL	11.408						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	11.408	10.952	11.593	LINE/SERVER	get	10.268	249.0	4202.2	6382.2	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	11.408	10.952	11.593	LINE/SERVER	set	1.141	2606.4	4329.5	6641.3	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	12.100	12.097	12.100	LINE	ALL	12.100						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	12.100	12.097	12.100	LINE	get	10.890	1298.8	2504.7	3655.7	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	12.100	12.097	12.100	LINE	set	1.210	1324.9	2739.4	3919.4	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=1	3	3	3.278	3.271	3.297	CLIENT	ALL	3.278						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=1	3	3	3.278	3.271	3.297	CLIENT	get	2.950	272.3	485.0	580.1	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=1	3	3	3.278	3.271	3.297	CLIENT	set	0.328	568.7	898.8	1043.5	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	12.096	12.095	12.098	LINE	ALL	12.096						
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	12.096	12.095	12.098	LINE	get	10.886	1298.8	2504.7	3619.5	0.0	0.0	0.0
+skew-112/skew-nic-tomokv-rl	nic	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	12.096	12.095	12.098	LINE	set	1.210	1338.2	2766.8	3919.4	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	19.521	19.429	19.553	SERVER	ALL	19.521						
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	19.521	19.429	19.553	SERVER	get	17.568	821.8	1406.4	1750.6	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:0.9,pipeline=16	3	3	19.521	19.429	19.553	SERVER	set	1.952	813.7	1406.4	1733.3	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	12.302	12.135	12.398	SERVER	ALL	12.302						
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	12.302	12.135	12.398	SERVER	get	11.072	200.0	3919.4	6072.4	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=zipf:1.2,pipeline=16	3	3	12.302	12.135	12.398	SERVER	set	1.230	2479.9	3998.2	6256.4	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	19.698	19.539	19.708	SERVER	ALL	19.698						
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	19.698	19.539	19.708	SERVER	get	17.728	813.7	1434.7	1699.1	0.0	0.0	0.0
+skew-112/skew-tomokv-rl-p16	loopback	C09	tomokv-1s	1.1.2	1	1	0	distribution=uniform,pipeline=16	3	3	19.698	19.539	19.708	SERVER	set	1.970	805.6	1420.5	1682.3	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=1	5	5	3.154	3.118	3.187	CLIENT	ALL	3.154						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=1	5	5	3.154	3.118	3.187	CLIENT	get	2.839	309.9	609.7	736.6	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=1	5	5	3.154	3.118	3.187	CLIENT	set	0.315	309.9	615.8	744.0	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=1	5	5	3.189	3.130	3.210	CLIENT	ALL	3.189						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=1	5	5	3.189	3.130	3.210	CLIENT	get	2.870	303.8	653.7	821.8	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=1	5	5	3.189	3.130	3.210	CLIENT	set	0.319	306.9	653.7	830.0	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=16	5	5	8.555	8.345	9.129	SERVER	ALL	8.555						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=16	5	5	8.555	8.345	9.129	SERVER	get	7.699	2094.0	2606.4	4244.2	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:1.2,pipeline=16	5	5	8.555	8.345	9.129	SERVER	set	0.855	2094.0	2632.5	4244.2	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=16	5	5	12.179	12.171	12.185	LINE	ALL	12.179						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=16	5	5	12.179	12.171	12.185	LINE	get	10.961	1298.8	2267.5	2966.4	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=16	5	5	12.179	12.171	12.185	LINE	set	1.218	1311.8	2290.2	2996.0	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=1	5	5	3.138	3.075	3.176	CLIENT	ALL	3.138						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=1	5	5	3.138	3.075	3.176	CLIENT	get	2.824	313.0	615.8	744.0	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=uniform,pipeline=1	5	5	3.138	3.075	3.176	CLIENT	set	0.314	316.2	615.8	751.4	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.157	12.156	12.167	LINE	ALL	12.157						
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.157	12.156	12.167	LINE	get	10.942	1286.0	2336.2	3056.2	0.0	0.0	0.0
+B-main	nic	C09	tomokv-1s	1.1	0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.157	12.156	12.167	LINE	set	1.216	1298.8	2359.6	3056.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=1	5	5	2.701	2.578	2.778	SERVER	ALL	2.701						
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=1	5	5	2.701	2.578	2.778	SERVER	get	2.431	370.7	541.1	609.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=1	5	5	2.701	2.578	2.778	SERVER	set	0.270	370.7	541.1	609.7	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.207	12.205	12.211	LINE	ALL	12.207						
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.207	12.205	12.211	LINE	get	10.987	122.9	17785.7	38266.3	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	12.207	12.205	12.211	LINE	set	1.221	122.9	17785.7	37887.5	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.386	2.223	2.470	SERVER	ALL	2.386						
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.386	2.223	2.470	SERVER	get	2.147	421.9	673.5	789.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.386	2.223	2.470	SERVER	set	0.238	421.9	673.5	797.6	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=16	5	5	2.159	2.067	2.196	SERVER	ALL	2.159						
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=16	5	5	2.159	2.067	2.196	SERVER	get	1.943	7558.5	7944.0	10086.8	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=16	5	5	2.159	2.067	2.196	SERVER	set	0.216	7558.5	7944.0	10086.8	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.986	1.925	2.010	SERVER	ALL	1.986						
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.986	1.925	2.010	SERVER	get	1.787	525.2	585.9	805.6	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.986	1.925	2.010	SERVER	set	0.199	525.2	585.9	821.8	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=1	5	5	1.989	1.938	1.992	SERVER	ALL	1.989						
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=1	5	5	1.989	1.938	1.992	SERVER	get	1.790	525.2	574.4	707.9	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=1	5	5	1.989	1.938	1.992	SERVER	set	0.199	525.2	574.4	714.9	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	2.192	2.125	2.252	SERVER	ALL	2.192						
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	2.192	2.125	2.252	SERVER	get	1.973	7483.6	7787.5	10187.7	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	2.192	2.125	2.252	SERVER	set	0.219	7483.6	7787.5	10289.5	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=16	5	5	6.067	6.014	6.095	SERVER	ALL	6.067						
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=16	5	5	6.067	6.014	6.095	SERVER	get	5.461	2555.1	5335.6	6575.6	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=16	5	5	6.067	6.014	6.095	SERVER	set	0.607	2580.6	5335.6	6575.6	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.514	6.434	6.669	SERVER	ALL	6.514						
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.514	6.434	6.669	SERVER	get	5.863	2359.6	5282.8	7336.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.514	6.434	6.669	SERVER	set	0.652	2359.6	5335.6	7336.2	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=1	5	5	1.189	1.171	1.240	SERVER	ALL	1.189						
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=1	5	5	1.189	1.171	1.240	SERVER	get	1.070	872.4	1392.5	1553.6	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=uniform,pipeline=1	5	5	1.189	1.171	1.240	SERVER	set	0.119	881.1	1392.5	1553.6	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.231	1.218	1.245	SERVER	ALL	1.231						
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.231	1.218	1.245	SERVER	get	1.108	846.7	1351.6	1523.0	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	1.231	1.218	1.245	SERVER	set	0.123	846.7	1351.6	1523.0	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:1.2,pipeline=1	0	5					ALL							
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=16	5	5	12.203	12.201	12.206	LINE	ALL	12.203						
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=16	5	5	12.203	12.201	12.206	LINE	get	10.982	163.9	17609.6	37140.9	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=uniform,pipeline=16	5	5	12.203	12.201	12.206	LINE	set	1.220	163.9	17435.3	36773.2	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	1.183	1.136	1.270	SERVER	ALL	1.183						
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	1.183	1.136	1.270	SERVER	get	1.065	805.6	1493.0	1600.7	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	1.183	1.136	1.270	SERVER	set	0.118	805.6	1493.0	1600.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.813	2.188	2.925	SERVER	ALL	2.813						
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.813	2.188	2.925	SERVER	get	2.532	4160.5	22359.5	35691.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.813	2.188	2.925	SERVER	set	0.281	4160.5	22359.5	35691.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.373	6.346	6.392	SERVER	ALL	6.373						
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.373	6.346	6.392	SERVER	get	5.736	2407.0	5389.0	7409.5	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:0.9,pipeline=16	5	5	6.373	6.346	6.392	SERVER	set	0.637	2407.0	5442.9	7409.5	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.799	2.755	2.825	SERVER	ALL	2.799						
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.799	2.755	2.825	SERVER	get	2.519	356.3	530.4	603.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=zipf:0.9,pipeline=1	5	5	2.799	2.755	2.825	SERVER	set	0.280	352.7	530.4	603.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=1	5	5	2.302	2.197	2.355	SERVER	ALL	2.302						
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=1	5	5	2.302	2.197	2.355	SERVER	get	2.071	439.1	680.2	789.7	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=uniform,pipeline=1	5	5	2.302	2.197	2.355	SERVER	set	0.230	443.4	687.0	797.6	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	2	5	2.332	2.213	2.451	SERVER	ALL	2.332						
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	2	5	2.332	2.213	2.451	SERVER	get	2.099	407.7	1020.7	4505.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=1	2	5	2.332	2.213	2.451	SERVER	set	0.233	409.8	1020.7	4505.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=16	5	5	6.371	6.236	6.422	SERVER	ALL	6.371						
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=16	5	5	6.371	6.236	6.422	SERVER	get	5.733	2455.4	4976.6	6133.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly-classic		0	1	0	distribution=uniform,pipeline=16	5	5	6.371	6.236	6.422	SERVER	set	0.637	2455.4	4976.6	6133.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.733	2.142	2.896	SERVER	ALL	2.733						
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.733	2.142	2.896	SERVER	get	2.459	4286.6	23037.0	36773.2	0.0	0.0	0.0
+A-main	nic	C09	dragonfly		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.733	2.142	2.896	SERVER	set	0.273	4286.6	23037.0	36409.1	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	12.210	12.208	12.211	LINE	ALL	12.210						
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	12.210	12.208	12.211	LINE	get	10.988	118.1	18324.6	43119.5	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	12.210	12.208	12.211	LINE	set	1.221	119.2	18143.2	41851.3	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	2.020	1.926	2.091	SERVER	ALL	2.020						
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	2.020	1.926	2.091	SERVER	get	1.818	520.0	580.1	963.6	0.0	0.0	0.0
+A-main	nic	C09	garnet		0	1	0	distribution=zipf:1.2,pipeline=1	5	5	2.020	1.926	2.091	SERVER	set	0.202	520.0	585.9	983.0	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.427	2.335	2.517	SERVER	ALL	2.427						
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.427	2.335	2.517	SERVER	get	2.184	6707.7	7120.4	9693.2	0.0	0.0	0.0
+A-main	nic	C09	redis		0	1	0	distribution=zipf:1.2,pipeline=16	5	5	2.427	2.335	2.517	SERVER	set	0.243	6707.7	7120.4	9888.0	0.0	0.0	0.0

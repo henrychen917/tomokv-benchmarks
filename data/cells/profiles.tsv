@@ -1,0 +1,195 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.325	0.325	0.325	SERVER	ALL	0.325						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.325	0.325	0.325	SERVER	mset	0.325	2766.8	8775.1	13595.5	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.912	0.912	0.912	SERVER	ALL	0.912						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.912	0.912	0.912	SERVER	mset	0.912	18324.6	231731.8	400554.0	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	1.028	1.028	1.028	SERVER	ALL	1.028						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	1.028	1.028	1.028	SERVER	mset	1.028	889.9	2606.4	3842.2	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.681	0.681	0.681	SERVER	ALL	0.681						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.681	0.681	0.681	SERVER	mset	0.681	48588.1	132736.0	165218.6	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.727	9.727	9.727	LINE	ALL	9.727	927.0	19711.0	33535.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.727	9.727	9.727	LINE	set	9.727	927.0	19711.0	33535.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=1	3	3	2.620	2.605	2.633	SERVER	ALL	2.620	375.0	783.0	1039.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=1	3	3	2.620	2.605	2.633	SERVER	set	2.620	375.0	783.0	1039.0			
+B-main	nic	I12-B	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	0	2					ALL							
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.630	2.630	2.630	SERVER	ALL	2.630	375.0	807.0	1095.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.630	2.630	2.630	SERVER	get	2.630	375.0	807.0	1095.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=1	3	3	0.550	0.485	0.574	SERVER	ALL	0.550						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=1	3	3	0.550	0.485	0.574	SERVER	mget	0.550	1821.7	3548.2	3958.6	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=32	3	3	1.207	1.196	1.218	SERVER	ALL	1.207						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=32	3	3	1.207	1.196	1.218	SERVER	mget	1.207	27282.9	45772.2	58118.5	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.487	0.487	0.487	SERVER	ALL	0.487						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.487	0.487	0.487	SERVER	mget	0.487	2052.7	3998.2	4416.5	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=32,profiled=1	1	1	10.957	10.957	10.957	LINE	ALL	10.957	2943.0	4927.0	6111.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=32,profiled=1	1	1	10.957	10.957	10.957	LINE	get	10.957	2943.0	4927.0	6111.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=1	3	3	2.649	2.645	2.653	SERVER	ALL	2.649	367.0	807.0	1063.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=1	3	3	2.649	2.645	2.653	SERVER	get	2.649	367.0	807.0	1063.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.197	1.197	1.197	SERVER	ALL	1.197						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.197	1.197	1.197	SERVER	mget	1.197	27555.7	51066.6	61694.0	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.635	2.635	2.635	SERVER	ALL	2.635	375.0	791.0	1063.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.635	2.635	2.635	SERVER	set	2.635	375.0	791.0	1063.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=1	3	3	0.339	0.317	0.352	SERVER	ALL	0.339						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=1	3	3	0.339	0.317	0.352	SERVER	mset	0.339	2658.8	8184.7	12307.8	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=32	3	3	0.692	0.670	0.695	SERVER	ALL	0.692						
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=MSET,pipeline=32	3	3	0.692	0.670	0.695	SERVER	mset	0.692	47159.1	130120.5	158771.8	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=1	3	3	2.701	2.684	2.702	SERVER	ALL	2.701	367.0	799.0	1079.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=1	3	3	2.701	2.684	2.702	SERVER	get	2.701	367.0	799.0	1079.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.719	9.719	9.719	LINE	ALL	9.719	775.0	22783.0	38911.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.719	9.719	9.719	LINE	set	9.719	775.0	22783.0	38911.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=1	3	3	1.275	1.231	1.275	LINE/SERVER	ALL	1.275						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=1	3	3	1.275	1.231	1.275	LINE/SERVER	mget	1.275	766.5	1523.0	1992.4	0.0	0.0	0.0
+B-main	nic	I12-A	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	0	2					ALL							
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=1	3	3	1.050	1.017	1.053	SERVER	ALL	1.050						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=1	3	3	1.050	1.017	1.053	SERVER	mset	1.050	898.8	2290.2	3342.6	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=32	3	3	9.722	9.721	9.722	LINE	ALL	9.722	815.0	21247.0	35327.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=32	3	3	9.722	9.721	9.722	LINE	set	9.722	815.0	21247.0	35327.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=32	3	3	10.993	10.992	10.993	LINE	ALL	10.993	2799.0	5567.0	7423.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=32	3	3	10.993	10.992	10.993	LINE	get	10.993	2799.0	5567.0	7423.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=32	3	3	0.922	0.922	0.932	SERVER	ALL	0.922						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MSET,pipeline=32	3	3	0.922	0.922	0.932	SERVER	mset	0.922	18507.9	224916.6	373604.0	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.113	1.113	1.113	SERVER	ALL	1.113						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.113	1.113	1.113	SERVER	mget	1.113	29250.9	60478.4	69518.3	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=1	3	3	2.664	2.663	2.675	SERVER	ALL	2.664	367.0	799.0	1071.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=1	3	3	2.664	2.663	2.675	SERVER	set	2.664	367.0	799.0	1071.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=32	3	3	1.102	1.097	1.109	SERVER	ALL	1.102						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=32	3	3	1.102	1.097	1.109	SERVER	mget	1.102	29838.9	61083.2	69518.3	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=32,profiled=1	1	1	10.986	10.986	10.986	LINE	ALL	10.986	2767.0	5567.0	7327.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=GET,pipeline=32,profiled=1	1	1	10.986	10.986	10.986	LINE	get	10.986	2767.0	5567.0	7327.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.646	2.646	2.646	SERVER	ALL	2.646	367.0	815.0	1087.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.646	2.646	2.646	SERVER	set	2.646	367.0	815.0	1087.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=32	3	3	9.730	9.730	9.731	LINE	ALL	9.730	1199.0	18815.0	31359.0			
+B-main	nic	PRF	tomokv-2s	1.1	0	1	0	operation=SET,pipeline=32	3	3	9.730	9.730	9.731	LINE	set	9.730	1199.0	18815.0	31359.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	1.266	1.266	1.266	LINE	ALL	1.266						
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	1.266	1.266	1.266	LINE	mget	1.266	766.5	1569.1	2179.0	0.0	0.0	0.0
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=32	3	3	10.973	10.969	10.976	LINE	ALL	10.973	2959.0	5151.0	6335.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=32	3	3	10.973	10.969	10.976	LINE	get	10.973	2959.0	5151.0	6335.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.706	2.706	2.706	SERVER	ALL	2.706	367.0	783.0	1087.0			
+B-main	nic	PRF	tomokv-1s	1.1	0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.706	2.706	2.706	SERVER	get	2.706	367.0	783.0	1087.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=1	3	3	2.071	2.068	2.081	SERVER	ALL	2.071	487.0	847.0	1031.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=1	3	3	2.071	2.068	2.081	SERVER	get	2.071	487.0	847.0	1031.0			
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	1.345	1.345	1.345	LINE	ALL	1.345						
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	1.345	1.345	1.345	LINE	mget	1.345	563.1	5076.7	10086.8	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=32	3	3	0.979	0.971	0.980	SERVER	ALL	0.979						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=32	3	3	0.979	0.971	0.980	SERVER	mset	0.979	32960.7	39425.8	43550.7	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=32	3	3	1.533	1.531	1.541	SERVER	ALL	1.533	21375.0	21631.0	42751.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=32	3	3	1.533	1.531	1.541	SERVER	set	1.533	21375.0	21631.0	42751.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=1	3	3	0.819	0.817	0.819	SERVER	ALL	0.819						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=1	3	3	0.819	0.817	0.819	SERVER	mset	0.819	1211.4	1750.6	2555.1	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.342	0.342	0.342	SERVER	ALL	0.342						
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.342	0.342	0.342	SERVER	mget	0.342	2966.4	3342.6	5952.8	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	1.249	1.249	1.249	LINE	ALL	1.249						
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	1.249	1.249	1.249	LINE	mset	1.249	774.2	1569.1	2114.9	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	1.514	1.514	1.514	SERVER	ALL	1.514	21503.0	31487.0	42495.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	1.514	1.514	1.514	SERVER	set	1.514	21503.0	31487.0	42495.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.994	1.994	1.994	SERVER	ALL	1.994	511.0	871.0	1063.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.994	1.994	1.994	SERVER	set	1.994	511.0	871.0	1063.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.414	2.414	2.414	SERVER	ALL	2.414	415.0	735.0	935.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.414	2.414	2.414	SERVER	get	2.414	415.0	735.0	935.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	11.040	11.040	11.040	LINE	ALL	11.040	247.0	28927.0	207871.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	11.040	11.040	11.040	LINE	get	11.040	247.0	28927.0	207871.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=1	3	3	2.005	1.997	2.018	SERVER	ALL	2.005	503.0	871.0	1055.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=1	3	3	2.005	1.997	2.018	SERVER	set	2.005	503.0	871.0	1055.0			
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.251	0.251	0.251	SERVER	ALL	0.251						
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.251	0.251	0.251	SERVER	mset	0.251	138125.6	163582.7	227165.7	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=1	3	3	0.886	0.854	0.900	SERVER	ALL	0.886						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=1	3	3	0.886	0.854	0.900	SERVER	mget	0.886	1129.9	1569.1	1914.6	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=1	3	3	0.331	0.324	0.331	SERVER	ALL	0.331						
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=1	3	3	0.331	0.324	0.331	SERVER	mset	0.331	3086.8	3409.8	5230.5	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=32	3	3	1.387	1.387	1.387	LINE	ALL	1.387						
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=32	3	3	1.387	1.387	1.387	LINE	mget	1.387	22359.5	49074.0	86530.6	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=32	3	3	0.271	0.269	0.274	SERVER	ALL	0.271						
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=32	3	3	0.271	0.269	0.274	SERVER	mset	0.271	130120.5	136758.0	136758.0	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=1	3	3	1.924	1.917	1.937	SERVER	ALL	1.924	535.0	599.0	775.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=1	3	3	1.924	1.917	1.937	SERVER	set	1.924	535.0	599.0	775.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.906	1.906	1.906	SERVER	ALL	1.906	543.0	607.0	791.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.906	1.906	1.906	SERVER	set	1.906	543.0	607.0	791.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=1	3	3	1.083	1.079	1.084	SERVER	ALL	1.083	935.0	1575.0	1759.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=1	3	3	1.083	1.079	1.084	SERVER	get	1.083	935.0	1575.0	1759.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.966	0.966	0.966	SERVER	ALL	0.966						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.966	0.966	0.966	SERVER	mset	0.966	33290.3	40218.3	59879.6	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.086	1.086	1.086	SERVER	ALL	1.086						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.086	1.086	1.086	SERVER	mget	1.086	29838.9	36409.1	44426.0	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=1	3	3	1.345	1.344	1.345	LINE	ALL	1.345						
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=1	3	3	1.345	1.344	1.345	LINE	mget	1.345	552.0	5076.7	8602.2	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.759	9.759	9.759	LINE	ALL	9.759	615.0	20607.0	36863.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	9.759	9.759	9.759	LINE	set	9.759	615.0	20607.0	36863.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=32	3	3	6.599	6.569	6.615	SERVER	ALL	6.599	4863.0	8255.0	9791.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=32	3	3	6.599	6.569	6.615	SERVER	get	6.599	4863.0	8255.0	9791.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=32	3	3	0.969	0.939	0.974	SERVER	ALL	0.969						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=32	3	3	0.969	0.939	0.974	SERVER	mset	0.969	33290.3	40218.3	43550.7	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=32	3	3	0.419	0.408	0.424	SERVER	ALL	0.419						
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=32	3	3	0.419	0.408	0.424	SERVER	mget	0.419	76031.2	152576.6	158771.8	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	1.269	1.269	1.269	LINE	ALL	1.269						
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	1.269	1.269	1.269	LINE	mset	1.269	25195.3	48107.0	71624.8	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=1	3	3	0.865	0.853	0.874	SERVER	ALL	0.865						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=1	3	3	0.865	0.853	0.874	SERVER	mget	0.865	1152.6	1785.8	2157.4	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	6.665	6.665	6.665	SERVER	ALL	6.665	4735.0	9983.0	13119.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	6.665	6.665	6.665	SERVER	set	6.665	4735.0	9983.0	13119.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=32	3	3	6.628	6.509	6.708	SERVER	ALL	6.628	4735.0	10495.0	13631.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=32	3	3	6.628	6.509	6.708	SERVER	set	6.628	4735.0	10495.0	13631.0			
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	0.395	0.395	0.395	SERVER	ALL	0.395						
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	0.395	0.395	0.395	SERVER	mget	0.395	79118.3	161963.1	168539.5	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.872	0.872	0.872	SERVER	ALL	0.872						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.872	0.872	0.872	SERVER	mget	0.872	1141.2	1768.1	2739.4	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	6.613	6.613	6.613	SERVER	ALL	6.613	4831.0	8255.0	9919.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	6.613	6.613	6.613	SERVER	get	6.613	4831.0	8255.0	9919.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.061	1.061	1.061	SERVER	ALL	1.061	975.0	2175.0	2927.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	1.061	1.061	1.061	SERVER	set	1.061	975.0	2175.0	2927.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.897	0.897	0.897	SERVER	ALL	0.897						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=1,profiled=1	1	1	0.897	0.897	0.897	SERVER	mget	0.897	1118.7	1538.2	2658.8	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.386	1.386	1.386	LINE	ALL	1.386						
+A-main	nic	PRF	garnet		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.386	1.386	1.386	LINE	mget	1.386	22359.5	48588.1	89152.5	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.065	2.065	2.065	SERVER	ALL	2.065	487.0	847.0	1039.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	2.065	2.065	2.065	SERVER	get	2.065	487.0	847.0	1039.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=32	3	3	6.696	6.657	6.724	SERVER	ALL	6.696	4703.0	10047.0	13055.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=SET,pipeline=32	3	3	6.696	6.657	6.724	SERVER	set	6.696	4703.0	10047.0	13055.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	1.923	1.923	1.923	SERVER	ALL	1.923	535.0	615.0	815.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	1.923	1.923	1.923	SERVER	get	1.923	535.0	615.0	815.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=1	3	3	0.765	0.760	0.767	SERVER	ALL	0.765						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=1	3	3	0.765	0.760	0.767	SERVER	mset	0.765	1298.8	2032.4	3376.0	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=32	3	3	1.081	1.075	1.082	SERVER	ALL	1.081						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MGET,pipeline=32	3	3	1.081	1.075	1.082	SERVER	mget	1.081	30137.3	36048.6	38649.0	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	1.069	1.069	1.069	SERVER	ALL	1.069	951.0	1599.0	1823.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=1,profiled=1	1	1	1.069	1.069	1.069	SERVER	get	1.069	951.0	1599.0	1823.0			
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.316	0.316	0.316	SERVER	ALL	0.316						
+A-main	nic	PRF	redis		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.316	0.316	0.316	SERVER	mset	0.316	3212.1	4329.5	6319.0	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=32	3	3	11.054	11.054	11.055	LINE	ALL	11.054	239.0	29183.0	208895.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=32	3	3	11.054	11.054	11.055	LINE	get	11.054	239.0	29183.0	208895.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=1	3	3	1.119	1.116	1.122	SERVER	ALL	1.119	951.0	1359.0	1623.0			
+A-main	nic	PRF	redis		0	1	0	operation=SET,pipeline=1	3	3	1.119	1.116	1.122	SERVER	set	1.119	951.0	1359.0	1623.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=1	3	3	2.418	2.407	2.450	SERVER	ALL	2.418	415.0	727.0	919.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=GET,pipeline=1	3	3	2.418	2.407	2.450	SERVER	get	2.418	415.0	727.0	919.0			
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=1	3	3	0.332	0.330	0.341	SERVER	ALL	0.332						
+A-main	nic	PRF	redis		0	1	0	operation=MGET,pipeline=1	3	3	0.332	0.330	0.341	SERVER	mget	0.332	3086.8	3309.5	4927.4	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.752	0.752	0.752	SERVER	ALL	0.752						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.752	0.752	0.752	SERVER	mset	0.752	1324.9	2032.4	3619.5	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=1	3	3	1.250	1.249	1.250	LINE	ALL	1.250						
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=1	3	3	1.250	1.249	1.250	LINE	mset	1.250	774.2	1569.1	2073.3	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.950	0.950	0.950	SERVER	ALL	0.950						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MSET,pipeline=32,profiled=1	1	1	0.950	0.950	0.950	SERVER	mset	0.950	33959.4	40620.5	57543.1	0.0	0.0	0.0
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=32	3	3	1.269	1.269	1.269	LINE	ALL	1.269						
+A-main	nic	PRF	garnet		0	1	0	operation=MSET,pipeline=32	3	3	1.269	1.269	1.269	LINE	mset	1.269	25195.3	47159.1	70915.6	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.404	2.404	2.404	SERVER	ALL	2.404	415.0	735.0	935.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=1,profiled=1	1	1	2.404	2.404	2.404	SERVER	set	2.404	415.0	735.0	935.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.738	0.738	0.738	SERVER	ALL	0.738						
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=MSET,pipeline=1,profiled=1	1	1	0.738	0.738	0.738	SERVER	mset	0.738	1351.6	1914.6	3376.0	0.0	0.0	0.0
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=32	3	3	2.017	1.993	2.024	SERVER	ALL	2.017	16255.0	16767.0	23807.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=32	3	3	2.017	1.993	2.024	SERVER	get	2.017	16255.0	16767.0	23807.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=1	3	3	2.433	2.415	2.442	SERVER	ALL	2.433	407.0	727.0	927.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=1	3	3	2.433	2.415	2.442	SERVER	set	2.433	407.0	727.0	927.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=32	3	3	1.046	1.007	1.053	SERVER	ALL	1.046						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=32	3	3	1.046	1.007	1.053	SERVER	mget	1.046	31050.5	38649.0	46692.2	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.018	1.018	1.018	SERVER	ALL	1.018						
+A-main	nic	PRF	dragonfly		0	1	0	operation=MGET,pipeline=32,profiled=1	1	1	1.018	1.018	1.018	SERVER	mget	1.018	31991.3	39425.8	48107.0	0.0	0.0	0.0
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=32	3	3	6.433	6.382	6.437	SERVER	ALL	6.433	4959.0	8639.0	10239.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=32	3	3	6.433	6.382	6.437	SERVER	get	6.433	4959.0	8639.0	10239.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=32	3	3	9.756	9.753	9.756	LINE	ALL	9.756	351.0	20735.0	37119.0			
+A-main	nic	PRF	garnet		0	1	0	operation=SET,pipeline=32	3	3	9.756	9.753	9.756	LINE	set	9.756	351.0	20735.0	37119.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	6.352	6.352	6.352	SERVER	ALL	6.352	5023.0	8767.0	10687.0			
+A-main	nic	PRF	dragonfly		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	6.352	6.352	6.352	SERVER	get	6.352	5023.0	8767.0	10687.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=1	3	3	1.950	1.948	1.952	SERVER	ALL	1.950	527.0	591.0	767.0			
+A-main	nic	PRF	garnet		0	1	0	operation=GET,pipeline=1	3	3	1.950	1.948	1.952	SERVER	get	1.950	527.0	591.0	767.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	6.494	6.494	6.494	SERVER	ALL	6.494	4863.0	10495.0	14015.0			
+A-main	nic	PRF	dragonfly-classic		0	1	0	operation=SET,pipeline=32,profiled=1	1	1	6.494	6.494	6.494	SERVER	set	6.494	4863.0	10495.0	14015.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	2.023	2.023	2.023	SERVER	ALL	2.023	16063.0	25727.0	28671.0			
+A-main	nic	PRF	redis		0	1	0	operation=GET,pipeline=32,profiled=1	1	1	2.023	2.023	2.023	SERVER	get	2.023	16063.0	25727.0	28671.0			

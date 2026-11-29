@@ -1,0 +1,10 @@
+--- a/src/net/uring.h
++++ b/src/net/uring.h
+@@ -248,6 +248,7 @@
+     // IoLoop selects network submission by engine, and persistence selects its syscall backend.
+     io_uring_sqe* sqe() {
+         if (__builtin_expect(wake_fd_ >= 0, false)) return nullptr;
++        if (io_uring_sq_ready(&r_) >= 1) { submit(); send_pending_ = false; }  // batching-ablation build
+         io_uring_sqe* s = io_uring_get_sqe(&r_);
+         if (!s) {
+             submit();

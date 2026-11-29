@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "rcv256": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 5052104,
+        "median": 5039652.8,
+        "min": 5007518.4,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep3/record.json"
+        ],
+        "spread": 44585.59999999963,
+        "values": [
+          5052104,
+          5039652.8,
+          5007518.4
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 5052104,
+    "median": 5039652.8,
+    "min": 5007518.4,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-get-p32-rcv256/capacity-pplain-u100-arcv256-rep3/record.json"
+    ],
+    "spread": 44585.59999999963,
+    "values": [
+      5052104,
+      5039652.8,
+      5007518.4
+    ]
+  }
+}

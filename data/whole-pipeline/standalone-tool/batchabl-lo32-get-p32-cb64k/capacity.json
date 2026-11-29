@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "cb64k": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 15478648,
+        "median": 15471188.8,
+        "min": 15405672,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep3/record.json"
+        ],
+        "spread": 72976,
+        "values": [
+          15405672,
+          15471188.8,
+          15478648
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 15478648,
+    "median": 15471188.8,
+    "min": 15405672,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-get-p32-cb64k/capacity-pplain-u100-acb64k-rep3/record.json"
+    ],
+    "spread": 72976,
+    "values": [
+      15405672,
+      15471188.8,
+      15478648
+    ]
+  }
+}

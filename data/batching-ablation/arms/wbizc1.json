@@ -1,0 +1,1 @@
+[{"label": "wbizc1", "binary": "v11-wave/paper3/batchabl/bin/tomokv-abl-wbi-c751168f", "sha256": "c751168f59ee559923f17710a936febd3841e0feebbec337488417d7e6db18a3", "read_local": 0, "reorder": 0, "extra_args": ["--zc-min", "1"], "capacity": true, "net_io": "epoll"}]

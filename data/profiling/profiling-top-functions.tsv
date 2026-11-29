@@ -1,0 +1,721 @@
+stage	engine	tomokv_version	operation	pipeline	rank	percent	object	symbol
+A-main	redis		GET	1	1	4.78	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	redis		GET	1	2	3.81	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	redis		GET	1	3	3.07	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	redis		GET	1	4	3.02	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	redis		GET	1	5	2.80	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		GET	1	6	2.78	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	redis		GET	1	7	2.42	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	redis		GET	1	8	2.37	[kernel.kallsyms]	kernel: tcp_ack
+A-main	redis		GET	1	9	2.04	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	redis		GET	1	10	1.90	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	redis		GET	1	11	1.78	[kernel.kallsyms]	kernel: mwait_idle
+A-main	redis		GET	1	12	1.74	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		GET	1	13	1.68	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		GET	1	14	1.48	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	redis		GET	1	15	1.47	[kernel.kallsyms]	kernel: __mod_timer
+A-main	dragonfly		GET	1	1	3.22	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly		GET	1	2	2.81	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly		GET	1	3	2.45	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	dragonfly		GET	1	4	2.45	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	dragonfly		GET	1	5	2.06	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly		GET	1	6	2.00	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	dragonfly		GET	1	7	1.94	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	dragonfly		GET	1	8	1.48	[kernel.kallsyms]	kernel: __alloc_skb
+A-main	dragonfly		GET	1	9	1.45	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly		GET	1	10	1.34	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	dragonfly		GET	1	11	1.26	[kernel.kallsyms]	kernel: _raw_spin_unlock_bh
+A-main	dragonfly		GET	1	12	1.24	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly		GET	1	13	1.17	[bnxt_en]	kernel: __bnxt_poll_work
+A-main	dragonfly		GET	1	14	1.14	[kernel.kallsyms]	kernel: read_tsc
+A-main	dragonfly		GET	1	15	1.12	[kernel.kallsyms]	kernel: tcp_ack
+A-main	dragonfly-classic		GET	1	1	4.05	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly-classic		GET	1	2	3.29	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	dragonfly-classic		GET	1	3	2.87	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly-classic		GET	1	4	2.53	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly-classic		GET	1	5	2.42	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	dragonfly-classic		GET	1	6	2.07	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	dragonfly-classic		GET	1	7	2.00	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly-classic		GET	1	8	1.83	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly-classic		GET	1	9	1.77	[kernel.kallsyms]	kernel: __alloc_skb
+A-main	dragonfly-classic		GET	1	10	1.48	dragonfly-x86_64	util::fb2::detail::Scheduler::Preempt(bool)
+A-main	dragonfly-classic		GET	1	11	1.41	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	dragonfly-classic		GET	1	12	1.40	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		GET	1	13	1.36	[kernel.kallsyms]	kernel: read_tsc
+A-main	dragonfly-classic		GET	1	14	1.29	[kernel.kallsyms]	kernel: tcp_ack
+A-main	dragonfly-classic		GET	1	15	1.20	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+A-main	garnet		GET	1	1	12.55	[kernel.kallsyms]	kernel: native_queued_spin_lock_slowpath
+A-main	garnet		GET	1	2	2.98	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		GET	1	3	2.29	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	garnet		GET	1	4	2.19	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	garnet		GET	1	5	1.97	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	garnet		GET	1	6	1.93	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	garnet		GET	1	7	1.93	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		GET	1	8	1.39	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	garnet		GET	1	9	1.36	[kernel.kallsyms]	kernel: __alloc_skb
+A-main	garnet		GET	1	10	1.25	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		GET	1	11	1.24	[kernel.kallsyms]	kernel: ep_send_events
+A-main	garnet		GET	1	12	1.23	[kernel.kallsyms]	kernel: tcp_recvmsg_locked
+A-main	garnet		GET	1	13	1.16	[kernel.kallsyms]	kernel: tcp_recvmsg
+A-main	garnet		GET	1	14	1.15	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		GET	1	15	1.08	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+B-main	tomokv-1s	1.1	GET	1	1	3.12	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	GET	1	2	2.98	[kernel.kallsyms]	kernel: tcp_write_xmit
+B-main	tomokv-1s	1.1	GET	1	3	2.85	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-1s	1.1	GET	1	4	2.79	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-1s	1.1	GET	1	5	2.73	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-1s	1.1	GET	1	6	2.56	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-1s	1.1	GET	1	7	2.37	[kernel.kallsyms]	kernel: __alloc_skb
+B-main	tomokv-1s	1.1	GET	1	8	2.13	[kernel.kallsyms]	kernel: io_arm_apoll
+B-main	tomokv-1s	1.1	GET	1	9	1.85	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-1s	1.1	GET	1	10	1.67	[bnxt_en]	kernel: __bnxt_poll_work
+B-main	tomokv-1s	1.1	GET	1	11	1.67	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	GET	1	12	1.64	[kernel.kallsyms]	kernel: _copy_from_iter
+B-main	tomokv-1s	1.1	GET	1	13	1.59	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	GET	1	14	1.41	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+B-main	tomokv-1s	1.1	GET	1	15	1.30	[kernel.kallsyms]	kernel: tcp_ack
+B-main	tomokv-2s	1.1	GET	1	1	3.06	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-2s	1.1	GET	1	2	2.90	[kernel.kallsyms]	kernel: tcp_write_xmit
+B-main	tomokv-2s	1.1	GET	1	3	2.76	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-2s	1.1	GET	1	4	2.69	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	GET	1	5	2.48	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-2s	1.1	GET	1	6	2.36	[kernel.kallsyms]	kernel: __alloc_skb
+B-main	tomokv-2s	1.1	GET	1	7	2.09	[kernel.kallsyms]	kernel: io_arm_apoll
+B-main	tomokv-2s	1.1	GET	1	8	1.92	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-2s	1.1	GET	1	9	1.66	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	GET	1	10	1.63	[kernel.kallsyms]	kernel: _copy_from_iter
+B-main	tomokv-2s	1.1	GET	1	11	1.59	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	GET	1	12	1.57	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-2s	1.1	GET	1	13	1.53	[bnxt_en]	kernel: __bnxt_poll_work
+B-main	tomokv-2s	1.1	GET	1	14	1.42	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	GET	1	15	1.41	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+A-main	redis		GET	32	1	12.23	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	redis		GET	32	2	4.08	redis-server	processEncodedBufferForWrite.lto_priv.0
+A-main	redis		GET	32	3	3.40	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		GET	32	4	2.97	redis-server	decrRefCount.part.0
+A-main	redis		GET	32	5	2.32	[vdso]	0x0000000000000e7e
+A-main	redis		GET	32	6	2.17	redis-server	closeClientOnOutputBufferLimitReached
+A-main	redis		GET	32	7	2.05	redis-server	addCommandToBatch
+A-main	redis		GET	32	8	1.90	redis-server	processInputBuffer
+A-main	redis		GET	32	9	1.86	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		GET	32	10	1.69	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		GET	32	11	1.59	redis-server	call
+A-main	redis		GET	32	12	1.59	redis-server	ull2string
+A-main	redis		GET	32	13	1.46	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		GET	32	14	1.33	redis-server	siphash
+A-main	redis		GET	32	15	1.12	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	dragonfly		GET	32	1	7.46	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly		GET	32	2	4.21	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly		GET	32	3	3.94	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	dragonfly		GET	32	4	3.29	dragonfly-x86_64	dfly::MultiCommandSquasher::SquashedHopCb(dfly::EngineShard*, facade::RespVersion)
+A-main	dragonfly		GET	32	5	3.20	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly		GET	32	6	2.76	dragonfly-x86_64	facade::OpResult<std::variant<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, cmn::BorrowedString, util::fb2::Future<nonstd::ex
+A-main	dragonfly		GET	32	7	2.31	dragonfly-x86_64	dfly::MultiCommandSquasher::ExecuteSquashed(facade::RedisReplyBuilder*)
+A-main	dragonfly		GET	32	8	2.29	dragonfly-x86_64	dfly::Transaction::StoreKeysInArgs(dfly::KeyIndex const&)
+A-main	dragonfly		GET	32	9	1.99	dragonfly-x86_64	dfly::Service::InvokeCmd(facade::ParsedArgs const&, dfly::CommandContext*)
+A-main	dragonfly		GET	32	10	1.75	dragonfly-x86_64	util::fb2::detail::FiberInterface::GetRunningTimeCycles() const
+A-main	dragonfly		GET	32	11	1.52	dragonfly-x86_64	facade::Connection::ParseRedis(base::IoBuf&, unsigned int, bool)
+A-main	dragonfly		GET	32	12	1.45	dragonfly-x86_64	facade::Connection::SquashPipelineV2()
+A-main	dragonfly		GET	32	13	1.33	dragonfly-x86_64	facade::Connection::ReleaseParsedCommand(facade::ParsedCommand*)
+A-main	dragonfly		GET	32	14	1.23	dragonfly-x86_64	_mi_page_free_collect
+A-main	dragonfly		GET	32	15	1.19	dragonfly-x86_64	dfly::LockTag::LockTag(std::basic_string_view<char, std::char_traits<char> >)
+A-main	dragonfly-classic		GET	32	1	8.01	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly-classic		GET	32	2	4.43	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly-classic		GET	32	3	3.81	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	dragonfly-classic		GET	32	4	3.45	dragonfly-x86_64	dfly::MultiCommandSquasher::SquashedHopCb(dfly::EngineShard*, facade::RespVersion)
+A-main	dragonfly-classic		GET	32	5	3.16	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly-classic		GET	32	6	2.77	dragonfly-x86_64	facade::OpResult<std::variant<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, cmn::BorrowedString, util::fb2::Future<nonstd::ex
+A-main	dragonfly-classic		GET	32	7	2.30	dragonfly-x86_64	dfly::MultiCommandSquasher::ExecuteSquashed(facade::RedisReplyBuilder*)
+A-main	dragonfly-classic		GET	32	8	2.20	dragonfly-x86_64	dfly::Transaction::StoreKeysInArgs(dfly::KeyIndex const&)
+A-main	dragonfly-classic		GET	32	9	1.99	dragonfly-x86_64	facade::Connection::ParseRedis(base::IoBuf&, unsigned int, bool)
+A-main	dragonfly-classic		GET	32	10	1.82	dragonfly-x86_64	dfly::Service::InvokeCmd(facade::ParsedArgs const&, dfly::CommandContext*)
+A-main	dragonfly-classic		GET	32	11	1.42	dragonfly-x86_64	facade::RespSrvParser::ParseLen(absl::lts_20250512::Span<unsigned char const>, long*)
+A-main	dragonfly-classic		GET	32	12	1.24	dragonfly-x86_64	util::fb2::detail::FiberActive()
+A-main	dragonfly-classic		GET	32	13	1.21	dragonfly-x86_64	facade::Connection::ReleaseParsedCommand(facade::ParsedCommand*)
+A-main	dragonfly-classic		GET	32	14	1.19	dragonfly-x86_64	dfly::LockTag::LockTag(std::basic_string_view<char, std::char_traits<char> >)
+A-main	dragonfly-classic		GET	32	15	1.08	dragonfly-x86_64	decltype(auto) std::__do_visit<void, std::__detail::__variant::_Variant_storage<false, std::monostate, decltype(nullptr), std::unique_ptr<std::pair<std::__cxx11
+A-main	garnet		GET	32	1	10.27	libcoreclr.so	0x000000000046e102
+A-main	garnet		GET	32	2	2.44	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		GET	32	3	2.32	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		GET	32	4	1.87	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		GET	32	5	1.61		memfd:doublemapper (deleted) [.] 0x0000000000e71ad6
+A-main	garnet		GET	32	6	1.41	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	garnet		GET	32	7	1.34	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		GET	32	8	1.26	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	garnet		GET	32	9	1.25	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	garnet		GET	32	10	1.13	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		GET	32	11	1.07		memfd:doublemapper (deleted) [.] 0x0000000000e71ac9
+A-main	garnet		GET	32	12	0.95		memfd:doublemapper (deleted) [.] 0x0000000000e71ac3
+A-main	garnet		GET	32	13	0.94		memfd:doublemapper (deleted) [.] 0x0000000000e71ad3
+A-main	garnet		GET	32	14	0.93		memfd:doublemapper (deleted) [.] 0x0000000000e71ac6
+A-main	garnet		GET	32	15	0.91	[kernel.kallsyms]	kernel: tcp_write_xmit
+B-main	tomokv-1s	1.1	GET	32	1	12.72	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-1s	1.1	GET	32	2	9.00	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-1s	1.1	GET	32	3	6.96	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::find(unsigned long, tomo_db0::Slice)
+B-main	tomokv-1s	1.1	GET	32	4	5.47	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+B-main	tomokv-1s	1.1	GET	32	5	3.46	tomokv-v1.1-3bf78478	tomo_db0::ThreadCtx::post_task_quiet(unsigned int, tomo_db0::Task const&, tomo_db0::LoopSignals&)
+B-main	tomokv-1s	1.1	GET	32	6	2.81	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	GET	32	7	2.71	[kernel.kallsyms]	kernel: _copy_from_iter
+B-main	tomokv-1s	1.1	GET	32	8	2.69	tomokv-v1.1-3bf78478	void tomo_db0::(anonymous namespace)::cmd_get<false, true>(tomo_db0::Shard&, tomo_db0::Op&)
+B-main	tomokv-1s	1.1	GET	32	9	2.42	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<true>::prefetch_owner_batch(tomo_db0::Task const*, unsigned int)
+B-main	tomokv-1s	1.1	GET	32	10	2.14	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	GET	32	11	1.51	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-1s	1.1	GET	32	12	1.35	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-1s	1.1	GET	32	13	1.31	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	GET	32	14	1.25	tomokv-v1.1-3bf78478	tomo_db0::WbEngine::serve_impl<false, false, false, true, false, true>(tomo_db0::Client&, bool*)::{lambda(tomo_db0::Op&)#1}::operator()(tomo_db0::Op&) const
+B-main	tomokv-1s	1.1	GET	32	15	1.23	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-2s	1.1	GET	32	1	11.57	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-2s	1.1	GET	32	2	6.32	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	GET	32	3	5.75	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::find(unsigned long, tomo_db0::Slice)
+B-main	tomokv-2s	1.1	GET	32	4	5.51	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+B-main	tomokv-2s	1.1	GET	32	5	4.44	tomokv-v1.1-3bf78478	tomo_db0::ThreadCtx::post_task_quiet(unsigned int, tomo_db0::Task const&, tomo_db0::LoopSignals&)
+B-main	tomokv-2s	1.1	GET	32	6	4.38	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	GET	32	7	2.80	tomokv-v1.1-3bf78478	void tomo_db0::(anonymous namespace)::cmd_get<false, true>(tomo_db0::Shard&, tomo_db0::Op&)
+B-main	tomokv-2s	1.1	GET	32	8	2.33	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::prefetch_chain_batch(tomo_db0::Task const*, unsigned int)
+B-main	tomokv-2s	1.1	GET	32	9	2.27	[kernel.kallsyms]	kernel: _copy_from_iter
+B-main	tomokv-2s	1.1	GET	32	10	1.66	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	GET	32	11	1.58	tomokv-v1.1-3bf78478	unsigned int tomo_db0::ThreadCtx::drain_tasks_capped<false, 128u, tomo_db0::ExLoopT<false>::drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&>(t
+B-main	tomokv-2s	1.1	GET	32	12	1.52	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<false>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-2s	1.1	GET	32	13	1.44	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	GET	32	14	1.41	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::run()
+B-main	tomokv-2s	1.1	GET	32	15	1.34	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		SET	1	1	5.27	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	redis		SET	1	2	3.75	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	redis		SET	1	3	3.20	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	redis		SET	1	4	3.10	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	redis		SET	1	5	2.96	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		SET	1	6	2.82	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	redis		SET	1	7	2.72	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		SET	1	8	2.25	[kernel.kallsyms]	kernel: tcp_ack
+A-main	redis		SET	1	9	1.97	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	redis		SET	1	10	1.75	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		SET	1	11	1.67	[kernel.kallsyms]	kernel: mwait_idle
+A-main	redis		SET	1	12	1.56	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	redis		SET	1	13	1.41	[kernel.kallsyms]	kernel: __rcu_read_lock
+A-main	redis		SET	1	14	1.31	[kernel.kallsyms]	kernel: ip_protocol_deliver_rcu
+A-main	redis		SET	1	15	1.21	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+A-main	dragonfly		SET	1	1	3.03	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly		SET	1	2	2.80	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly		SET	1	3	2.52	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly		SET	1	4	2.39	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	dragonfly		SET	1	5	2.37	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	dragonfly		SET	1	6	2.27	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	dragonfly		SET	1	7	1.94	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	dragonfly		SET	1	8	1.67	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly		SET	1	9	1.54	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly		SET	1	10	1.50	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly		SET	1	11	1.44	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly		SET	1	12	1.30	[kernel.kallsyms]	kernel: tcp_ack
+A-main	dragonfly		SET	1	13	1.22	[kernel.kallsyms]	kernel: _raw_spin_unlock_bh
+A-main	dragonfly		SET	1	14	1.18	[bnxt_en]	kernel: __bnxt_poll_work
+A-main	dragonfly		SET	1	15	1.05	[kernel.kallsyms]	kernel: read_tsc
+A-main	dragonfly-classic		SET	1	1	3.79	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly-classic		SET	1	2	3.06	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		SET	1	3	3.03	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly-classic		SET	1	4	2.90	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	dragonfly-classic		SET	1	5	2.70	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	dragonfly-classic		SET	1	6	2.45	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	dragonfly-classic		SET	1	7	1.94	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly-classic		SET	1	8	1.76	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly-classic		SET	1	9	1.67	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly-classic		SET	1	10	1.57	[kernel.kallsyms]	kernel: tcp_ack
+A-main	dragonfly-classic		SET	1	11	1.44	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly-classic		SET	1	12	1.20	[kernel.kallsyms]	kernel: __rcu_read_lock
+A-main	dragonfly-classic		SET	1	13	1.19	[kernel.kallsyms]	kernel: read_tsc
+A-main	dragonfly-classic		SET	1	14	1.18	dragonfly-x86_64	util::fb2::detail::FiberInterface::SwitchSetup()
+A-main	dragonfly-classic		SET	1	15	1.17	dragonfly-x86_64	dfly::(anonymous namespace)::CmdSet(dfly::(anonymous namespace)::CmdSet(facade::CmdArgParser, dfly::CommandContext*)::_ZN4dfly12_GLOBAL__N_16CmdSetEN6facade12Cm
+A-main	garnet		SET	1	1	11.75	[kernel.kallsyms]	kernel: native_queued_spin_lock_slowpath
+A-main	garnet		SET	1	2	2.98	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		SET	1	3	2.30	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		SET	1	4	2.25	[kernel.kallsyms]	kernel: tcp_write_xmit
+A-main	garnet		SET	1	5	2.18	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	garnet		SET	1	6	2.04	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	garnet		SET	1	7	2.02	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		SET	1	8	1.99	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	garnet		SET	1	9	1.41	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	garnet		SET	1	10	1.37	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		SET	1	11	1.26	[kernel.kallsyms]	kernel: ep_send_events
+A-main	garnet		SET	1	12	1.22	[kernel.kallsyms]	kernel: tcp_recvmsg_locked
+A-main	garnet		SET	1	13	1.19	[bnxt_en]	kernel: __bnxt_poll_work
+A-main	garnet		SET	1	14	1.04	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+A-main	garnet		SET	1	15	1.01	[kernel.kallsyms]	kernel: tcp_recvmsg
+B-main	tomokv-1s	1.1	SET	1	1	3.61	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	SET	1	2	3.03	[kernel.kallsyms]	kernel: tcp_write_xmit
+B-main	tomokv-1s	1.1	SET	1	3	2.95	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	SET	1	4	2.93	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-1s	1.1	SET	1	5	2.86	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-1s	1.1	SET	1	6	2.78	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-1s	1.1	SET	1	7	2.47	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-1s	1.1	SET	1	8	2.33	[kernel.kallsyms]	kernel: io_arm_apoll
+B-main	tomokv-1s	1.1	SET	1	9	1.80	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::store_string(tomo_db0::Shard&, tomo_db0::Slice, unsigned long, tomo_db0::Slice, long, bool, bool) [clone .isra.0]
+B-main	tomokv-1s	1.1	SET	1	10	1.70	[bnxt_en]	kernel: __bnxt_poll_work
+B-main	tomokv-1s	1.1	SET	1	11	1.63	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	SET	1	12	1.55	[kernel.kallsyms]	kernel: tcp_ack
+B-main	tomokv-1s	1.1	SET	1	13	1.49	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-1s	1.1	SET	1	14	1.39	[kernel.kallsyms]	kernel: __rcu_read_lock
+B-main	tomokv-1s	1.1	SET	1	15	1.36	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+B-main	tomokv-2s	1.1	SET	1	1	3.56	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	SET	1	2	2.92	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-2s	1.1	SET	1	3	2.91	[kernel.kallsyms]	kernel: tcp_write_xmit
+B-main	tomokv-2s	1.1	SET	1	4	2.87	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-2s	1.1	SET	1	5	2.78	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	SET	1	6	2.40	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-2s	1.1	SET	1	7	2.25	[kernel.kallsyms]	kernel: io_arm_apoll
+B-main	tomokv-2s	1.1	SET	1	8	1.69	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	SET	1	9	1.67	[bnxt_en]	kernel: __bnxt_poll_work
+B-main	tomokv-2s	1.1	SET	1	10	1.58	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-2s	1.1	SET	1	11	1.55	[kernel.kallsyms]	kernel: tcp_ack
+B-main	tomokv-2s	1.1	SET	1	12	1.50	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::store_string(tomo_db0::Shard&, tomo_db0::Slice, unsigned long, tomo_db0::Slice, long, bool, bool) [clone .isra.0]
+B-main	tomokv-2s	1.1	SET	1	13	1.49	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-2s	1.1	SET	1	14	1.38	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+B-main	tomokv-2s	1.1	SET	1	15	1.34	[kernel.kallsyms]	kernel: __rcu_read_lock
+A-main	redis		SET	32	1	4.97	redis-server	getKeysPrepareResult
+A-main	redis		SET	32	2	4.90	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		SET	32	3	3.90	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		SET	32	4	2.81	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		SET	32	5	2.73	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		SET	32	6	2.40	redis-server	moduleFireServerEvent
+A-main	redis		SET	32	7	2.31	redis-server	processInputBuffer
+A-main	redis		SET	32	8	2.20	redis-server	zfree.part.0
+A-main	redis		SET	32	9	1.93	[vdso]	0x0000000000000e7e
+A-main	redis		SET	32	10	1.56	[kernel.kallsyms]	kernel: __napi_busy_loop
+A-main	redis		SET	32	11	1.55	[kernel.kallsyms]	kernel: skb_defer_free_flush
+A-main	redis		SET	32	12	1.52	redis-server	call
+A-main	redis		SET	32	13	1.43	redis-server	processCommand
+A-main	redis		SET	32	14	1.36	redis-server	siphash
+A-main	redis		SET	32	15	1.32	redis-server	addCommandToBatch
+A-main	dragonfly		SET	32	1	6.82	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly		SET	32	2	5.34	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly		SET	32	3	3.48	dragonfly-x86_64	dfly::MultiCommandSquasher::SquashedHopCb(dfly::EngineShard*, facade::RespVersion)
+A-main	dragonfly		SET	32	4	3.41	dragonfly-x86_64	facade::RespSrvParser::Parse(absl::lts_20250512::Span<unsigned char const>, unsigned int*, cmn::BackedArguments*)
+A-main	dragonfly		SET	32	5	3.19	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	dragonfly		SET	32	6	2.93	dragonfly-x86_64	dfly::Transaction::StoreKeysInArgs(dfly::KeyIndex const&)
+A-main	dragonfly		SET	32	7	2.47	dragonfly-x86_64	facade::Connection::SquashPipelineV2()
+A-main	dragonfly		SET	32	8	2.09	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly		SET	32	9	1.61	dragonfly-x86_64	dfly::MultiCommandSquasher::ExecuteSquashed(facade::RedisReplyBuilder*)
+A-main	dragonfly		SET	32	10	1.59	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly		SET	32	11	1.56	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly		SET	32	12	1.53	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly		SET	32	13	1.48	dragonfly-x86_64	dfly::CommandContext::ReuseInternal()
+A-main	dragonfly		SET	32	14	1.39	dragonfly-x86_64	facade::RedisReplyBuilderBase::SendSimpleString(std::basic_string_view<char, std::char_traits<char> >)
+A-main	dragonfly		SET	32	15	1.34	dragonfly-x86_64	dfly::LockTag::LockTag(std::basic_string_view<char, std::char_traits<char> >)
+A-main	dragonfly-classic		SET	32	1	7.06	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly-classic		SET	32	2	5.13	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly-classic		SET	32	3	4.38	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly-classic		SET	32	4	3.34	dragonfly-x86_64	dfly::MultiCommandSquasher::SquashedHopCb(dfly::EngineShard*, facade::RespVersion)
+A-main	dragonfly-classic		SET	32	5	3.18	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	dragonfly-classic		SET	32	6	2.36	dragonfly-x86_64	dfly::Transaction::StoreKeysInArgs(dfly::KeyIndex const&)
+A-main	dragonfly-classic		SET	32	7	2.25	dragonfly-x86_64	facade::Connection::GetFromPoolOrCreate()
+A-main	dragonfly-classic		SET	32	8	2.11	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly-classic		SET	32	9	2.11	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		SET	32	10	2.10	dragonfly-x86_64	facade::RespSrvParser::Parse(absl::lts_20250512::Span<unsigned char const>, unsigned int*, cmn::BackedArguments*)
+A-main	dragonfly-classic		SET	32	11	2.03	dragonfly-x86_64	facade::RespSrvParser::ParseLen(absl::lts_20250512::Span<unsigned char const>, long*)
+A-main	dragonfly-classic		SET	32	12	1.55	dragonfly-x86_64	dfly::MultiCommandSquasher::ExecuteSquashed(facade::RedisReplyBuilder*)
+A-main	dragonfly-classic		SET	32	13	1.47	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly-classic		SET	32	14	1.30	dragonfly-x86_64	dfly::AccountObjectMemory(std::basic_string_view<char, std::char_traits<char> >, unsigned int, long, dfly::DbTable*, std::optional<unsigned short>)
+A-main	dragonfly-classic		SET	32	15	1.22	dragonfly-x86_64	XXH64
+A-main	garnet		SET	32	1	6.66	libcoreclr.so	0x000000000046e102
+A-main	garnet		SET	32	2	4.60	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		SET	32	3	3.53	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		SET	32	4	2.49	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		SET	32	5	1.74	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	garnet		SET	32	6	1.70	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		SET	32	7	1.68	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	garnet		SET	32	8	1.68	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	garnet		SET	32	9	1.41	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		SET	32	10	1.24	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	garnet		SET	32	11	1.06		memfd:doublemapper (deleted) [.] 0x0000000000be49ba
+A-main	garnet		SET	32	12	1.01	[kernel.kallsyms]	kernel: do_syscall_64
+A-main	garnet		SET	32	13	0.96	[kernel.kallsyms]	kernel: tcp_event_new_data_sent
+A-main	garnet		SET	32	14	0.90		memfd:doublemapper (deleted) [.] 0x0000000000be49b6
+A-main	garnet		SET	32	15	0.86	[kernel.kallsyms]	kernel: native_queued_spin_lock_slowpath
+B-main	tomokv-1s	1.1	SET	32	1	9.11	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-1s	1.1	SET	32	2	8.66	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::store_string(tomo_db0::Shard&, tomo_db0::Slice, unsigned long, tomo_db0::Slice, long, bool, bool) [clone .isra.0]
+B-main	tomokv-1s	1.1	SET	32	3	6.01	tomokv-v1.1-3bf78478	tomo_db0::good_size(unsigned long)
+B-main	tomokv-1s	1.1	SET	32	4	5.30	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	SET	32	5	2.84	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	SET	32	6	1.95	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-1s	1.1	SET	32	7	1.87	[vdso]	0x0000000000000997
+B-main	tomokv-1s	1.1	SET	32	8	1.68	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-1s	1.1	SET	32	9	1.55	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	SET	32	10	1.46	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	SET	32	11	1.39	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<true>::prefetch_owner_batch(tomo_db0::Task const*, unsigned int)
+B-main	tomokv-1s	1.1	SET	32	12	1.33	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-1s	1.1	SET	32	13	1.27	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-1s	1.1	SET	32	14	1.17	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+B-main	tomokv-1s	1.1	SET	32	15	1.07	tomokv-v1.1-3bf78478	bool tomo_db0::wb_rule::defer<tomo_db0::Client>(tomo_db0::Client&, tomo_db0::wb_rule::Settings const&, tomo_db0::wb_rule::Reason*)
+B-main	tomokv-2s	1.1	SET	32	1	7.22	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::store_string(tomo_db0::Shard&, tomo_db0::Slice, unsigned long, tomo_db0::Slice, long, bool, bool) [clone .isra.0]
+B-main	tomokv-2s	1.1	SET	32	2	6.21	tomokv-v1.1-3bf78478	tomo_db0::good_size(unsigned long)
+B-main	tomokv-2s	1.1	SET	32	3	6.03	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	SET	32	4	5.02	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	SET	32	5	4.29	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	SET	32	6	3.11	tomokv-v1.1-3bf78478	tomo_db0::ThreadCtx::post_task_quiet(unsigned int, tomo_db0::Task const&, tomo_db0::LoopSignals&)
+B-main	tomokv-2s	1.1	SET	32	7	2.80	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-2s	1.1	SET	32	8	2.41	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::run()
+B-main	tomokv-2s	1.1	SET	32	9	2.08	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	SET	32	10	1.89	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-2s	1.1	SET	32	11	1.79	tomokv-v1.1-3bf78478	unsigned int tomo_db0::ThreadCtx::drain_tasks_capped<false, 128u, tomo_db0::ExLoopT<false>::drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&>(t
+B-main	tomokv-2s	1.1	SET	32	12	1.42	tomokv-v1.1-3bf78478	void tomo_db0::(anonymous namespace)::cmd_set<false>(tomo_db0::Shard&, tomo_db0::Op&)
+B-main	tomokv-2s	1.1	SET	32	13	1.41	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-2s	1.1	SET	32	14	1.35	[bnxt_en]	kernel: __bnxt_tx_int
+B-main	tomokv-2s	1.1	SET	32	15	1.33	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::prefetch_chain_batch(tomo_db0::Task const*, unsigned int)
+A-main	redis		MGET	1	1	11.01	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	redis		MGET	1	2	2.84	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		MGET	1	3	2.82	redis-server	processEncodedBufferForWrite.lto_priv.0
+A-main	redis		MGET	1	4	2.67	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		MGET	1	5	2.36	[kernel.kallsyms]	kernel: mwait_idle
+A-main	redis		MGET	1	6	1.99	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	redis		MGET	1	7	1.83	redis-server	tryAddPayload.lto_priv.0
+A-main	redis		MGET	1	8	1.82	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		MGET	1	9	1.78	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	redis		MGET	1	10	1.64	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	redis		MGET	1	11	1.47	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	redis		MGET	1	12	1.33	redis-server	ull2string
+A-main	redis		MGET	1	13	1.30	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		MGET	1	14	1.26	[kernel.kallsyms]	kernel: skb_release_data
+A-main	redis		MGET	1	15	1.16	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	dragonfly		MGET	1	1	9.78	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly		MGET	1	2	6.58	dragonfly-x86_64	void dfly::(anonymous namespace)::CollectKeys<dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::It
+A-main	dragonfly		MGET	1	3	3.26	dragonfly-x86_64	dfly::CompactObj::StrEncoding::DecodedSize(unsigned long) const
+A-main	dragonfly		MGET	1	4	2.47	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly		MGET	1	5	2.33	dragonfly-x86_64	unsigned char dfly::detail::Segment<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Bucket::FindByFp<dfly::DashTable<dfly::CompactKey, df
+A-main	dragonfly		MGET	1	6	2.22	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly		MGET	1	7	2.08	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	dragonfly		MGET	1	8	1.94	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly		MGET	1	9	1.78	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly		MGET	1	10	1.75	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly		MGET	1	11	1.53	dragonfly-x86_64	dfly::(anonymous namespace)::MGetGeneric(dfly::(anonymous namespace)::MGetGeneric(dfly::CommandContext*, std::optional<dfly::DbSlice::ExpireParams>)::_ZN4dfly12
+A-main	dragonfly		MGET	1	12	1.47	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly		MGET	1	13	1.17	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly		MGET	1	14	1.17	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly		MGET	1	15	1.14	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		MGET	1	1	10.07	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly-classic		MGET	1	2	6.71	dragonfly-x86_64	void dfly::(anonymous namespace)::CollectKeys<dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::It
+A-main	dragonfly-classic		MGET	1	3	5.11	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly-classic		MGET	1	4	3.36	dragonfly-x86_64	dfly::CompactObj::StrEncoding::DecodedSize(unsigned long) const
+A-main	dragonfly-classic		MGET	1	5	2.48	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly-classic		MGET	1	6	2.35	dragonfly-x86_64	unsigned char dfly::detail::Segment<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Bucket::FindByFp<dfly::DashTable<dfly::CompactKey, df
+A-main	dragonfly-classic		MGET	1	7	2.29	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly-classic		MGET	1	8	2.12	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	dragonfly-classic		MGET	1	9	1.94	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly-classic		MGET	1	10	1.85	dragonfly-x86_64	dfly::(anonymous namespace)::MGetGeneric(dfly::(anonymous namespace)::MGetGeneric(dfly::CommandContext*, std::optional<dfly::DbSlice::ExpireParams>)::_ZN4dfly12
+A-main	dragonfly-classic		MGET	1	11	1.76	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly-classic		MGET	1	12	1.75	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly-classic		MGET	1	13	1.25	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly-classic		MGET	1	14	1.24	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	dragonfly-classic		MGET	1	15	1.21	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		MGET	1	1	2.77	[kernel.kallsyms]	kernel: native_queued_spin_lock_slowpath
+A-main	garnet		MGET	1	2	2.05	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		MGET	1	3	2.02	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	garnet		MGET	1	4	1.69	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	garnet		MGET	1	5	1.66	libcoreclr.so	0x000000000046e102
+A-main	garnet		MGET	1	6	1.63	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		MGET	1	7	1.53	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+A-main	garnet		MGET	1	8	1.45	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		MGET	1	9	1.36	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		MGET	1	10	1.20	[kernel.kallsyms]	kernel: __alloc_skb
+A-main	garnet		MGET	1	11	1.14	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		MGET	1	12	1.10	[bnxt_en]	kernel: __bnxt_poll_work
+A-main	garnet		MGET	1	13	1.08	[kernel.kallsyms]	kernel: tcp_ack
+A-main	garnet		MGET	1	14	1.08	[kernel.kallsyms]	kernel: tcp_clean_rtx_queue
+A-main	garnet		MGET	1	15	1.06	[kernel.kallsyms]	kernel: tcp_recvmsg_locked
+B-main	tomokv-1s	1.1	MGET	1	1	4.49	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-1s	1.1	MGET	1	2	4.20	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-1s	1.1	MGET	1	3	4.11	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	MGET	1	4	3.60	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-1s	1.1	MGET	1	5	2.74	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-1s	1.1	MGET	1	6	2.57	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-1s	1.1	MGET	1	7	2.30	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+B-main	tomokv-1s	1.1	MGET	1	8	2.09	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	MGET	1	9	2.01	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	MGET	1	10	1.75	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<true>::prefetch_weave_batch(tomo_db0::Task const*, unsigned int, bool)
+B-main	tomokv-1s	1.1	MGET	1	11	1.59	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-1s	1.1	MGET	1	12	1.57	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	MGET	1	13	1.46	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::find(unsigned long, tomo_db0::Slice)
+B-main	tomokv-1s	1.1	MGET	1	14	1.40	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-1s	1.1	MGET	1	15	1.33	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+B-main	tomokv-2s	1.1	MGET	1	1	4.80	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-2s	1.1	MGET	1	2	3.87	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-2s	1.1	MGET	1	3	3.87	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-2s	1.1	MGET	1	4	3.41	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<false>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-2s	1.1	MGET	1	5	2.01	tomokv-v1.1-3bf78478	auto tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)::{lambda<bool $N0, bool $N1>()#1}::operator()<false, false>(
+B-main	tomokv-2s	1.1	MGET	1	6	1.94	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+B-main	tomokv-2s	1.1	MGET	1	7	1.94	tomokv-v1.1-3bf78478	tomo_db0::Shard::publish_size()
+B-main	tomokv-2s	1.1	MGET	1	8	1.85	[kernel.kallsyms]	kernel: read_tsc
+B-main	tomokv-2s	1.1	MGET	1	9	1.66	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	MGET	1	10	1.63	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-2s	1.1	MGET	1	11	1.57	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-2s	1.1	MGET	1	12	1.49	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	MGET	1	13	1.33	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+B-main	tomokv-2s	1.1	MGET	1	14	1.32	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	MGET	1	15	1.32	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	redis		MGET	32	1	32.31	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		MGET	32	2	9.59	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	redis		MGET	32	3	5.71	[kernel.kallsyms]	kernel: tcp_poll
+A-main	redis		MGET	32	4	4.66	redis-server	processEncodedBufferForWrite.lto_priv.0
+A-main	redis		MGET	32	5	4.41	[kernel.kallsyms]	kernel: sock_poll
+A-main	redis		MGET	32	6	4.40	redis-server	writeToClient
+A-main	redis		MGET	32	7	4.32	redis-server	connSocketEventHandler
+A-main	redis		MGET	32	8	3.29	[kernel.kallsyms]	kernel: ep_item_poll.isra.0
+A-main	redis		MGET	32	9	2.18	[kernel.kallsyms]	kernel: fput
+A-main	redis		MGET	32	10	2.17	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		MGET	32	11	2.10	redis-server	ull2string
+A-main	redis		MGET	32	12	1.80	redis-server	sendReplyToClient
+A-main	redis		MGET	32	13	1.56	redis-server	aeMain
+A-main	redis		MGET	32	14	1.00	redis-server	siphash
+A-main	redis		MGET	32	15	0.97	redis-server	tryAddPayload.lto_priv.0
+A-main	dragonfly		MGET	32	1	12.72	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly		MGET	32	2	8.94	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly		MGET	32	3	8.51	dragonfly-x86_64	void dfly::(anonymous namespace)::CollectKeys<dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::It
+A-main	dragonfly		MGET	32	4	4.95	dragonfly-x86_64	dfly::CompactObj::StrEncoding::DecodedSize(unsigned long) const
+A-main	dragonfly		MGET	32	5	3.49	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly		MGET	32	6	3.16	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly		MGET	32	7	3.09	dragonfly-x86_64	unsigned char dfly::detail::Segment<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Bucket::FindByFp<dfly::DashTable<dfly::CompactKey, df
+A-main	dragonfly		MGET	32	8	2.62	libc.so.6	__memmove_avx512_unaligned_erms
+A-main	dragonfly		MGET	32	9	2.19	dragonfly-x86_64	facade::CapturingReplyBuilder::Capture(std::variant<std::monostate, decltype(nullptr), std::unique_ptr<std::pair<std::__cxx11::basic_string<char, std::char_trai
+A-main	dragonfly		MGET	32	10	2.19	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly		MGET	32	11	2.12	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly		MGET	32	12	2.09	dragonfly-x86_64	dfly::(anonymous namespace)::MGetGeneric(dfly::(anonymous namespace)::MGetGeneric(dfly::CommandContext*, std::optional<dfly::DbSlice::ExpireParams>)::_ZN4dfly12
+A-main	dragonfly		MGET	32	13	1.98	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	dragonfly		MGET	32	14	1.85	dragonfly-x86_64	dfly::SmallString::Get() const
+A-main	dragonfly		MGET	32	15	1.50	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	dragonfly-classic		MGET	32	1	13.92	dragonfly-x86_64	dfly::detail::impl::ascii_unpack_fast_scalar(unsigned char const*, unsigned long, char*)
+A-main	dragonfly-classic		MGET	32	2	8.69	dragonfly-x86_64	void dfly::(anonymous namespace)::CollectKeys<dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::It
+A-main	dragonfly-classic		MGET	32	3	8.04	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	dragonfly-classic		MGET	32	4	4.83	dragonfly-x86_64	dfly::CompactObj::StrEncoding::DecodedSize(unsigned long) const
+A-main	dragonfly-classic		MGET	32	5	3.15	dragonfly-x86_64	unsigned char dfly::detail::Segment<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Bucket::FindByFp<dfly::DashTable<dfly::CompactKey, df
+A-main	dragonfly-classic		MGET	32	6	3.05	dragonfly-x86_64	dfly::CompactObj::Size() const
+A-main	dragonfly-classic		MGET	32	7	2.37	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly-classic		MGET	32	8	2.35	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly-classic		MGET	32	9	2.34	libc.so.6	__memmove_avx512_unaligned_erms
+A-main	dragonfly-classic		MGET	32	10	2.29	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	dragonfly-classic		MGET	32	11	2.11	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly-classic		MGET	32	12	2.02	dragonfly-x86_64	dfly::(anonymous namespace)::MGetGeneric(dfly::(anonymous namespace)::MGetGeneric(dfly::CommandContext*, std::optional<dfly::DbSlice::ExpireParams>)::_ZN4dfly12
+A-main	dragonfly-classic		MGET	32	13	1.82	dragonfly-x86_64	facade::CapturingReplyBuilder::Capture(std::variant<std::monostate, decltype(nullptr), std::unique_ptr<std::pair<std::__cxx11::basic_string<char, std::char_trai
+A-main	dragonfly-classic		MGET	32	14	1.54	dragonfly-x86_64	dfly::SmallString::Get() const
+A-main	dragonfly-classic		MGET	32	15	1.47	dragonfly-x86_64	dfly::MultiCommandSquasher::TrySquash(dfly::CmdRef)
+A-main	garnet		MGET	32	1	12.97	libcoreclr.so	0x000000000046e102
+A-main	garnet		MGET	32	2	3.27	[kernel.kallsyms]	kernel: _copy_from_iter
+A-main	garnet		MGET	32	3	2.12	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		MGET	32	4	1.83	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		MGET	32	5	1.26		memfd:doublemapper (deleted) [.] 0x0000000000fcbcca
+A-main	garnet		MGET	32	6	1.24		memfd:doublemapper (deleted) [.] 0x0000000000fcbd3a
+A-main	garnet		MGET	32	7	1.22		memfd:doublemapper (deleted) [.] 0x0000000000fcbcc4
+A-main	garnet		MGET	32	8	1.16	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		MGET	32	9	1.15	[kernel.kallsyms]	kernel: skb_defer_free_flush
+A-main	garnet		MGET	32	10	1.14	[kernel.kallsyms]	kernel: __napi_busy_loop
+A-main	garnet		MGET	32	11	1.11	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		MGET	32	12	0.87		memfd:doublemapper (deleted) [.] 0x0000000000fcbd15
+A-main	garnet		MGET	32	13	0.74	[kernel.kallsyms]	kernel: mwait_idle
+A-main	garnet		MGET	32	14	0.74	[kernel.kallsyms]	kernel: _find_first_bit
+A-main	garnet		MGET	32	15	0.70	[kernel.kallsyms]	kernel: __netif_receive_skb_core.constprop.0
+B-main	tomokv-1s	1.1	MGET	32	1	10.46	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-1s	1.1	MGET	32	2	10.05	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	MGET	32	3	9.23	tomokv-v1.1-3bf78478	tomo_db0::Shard::publish_size()
+B-main	tomokv-1s	1.1	MGET	32	4	6.73	tomokv-v1.1-3bf78478	auto tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)::{lambda<bool $N0, bool $N1>()#1}::operator()<false, false>(
+B-main	tomokv-1s	1.1	MGET	32	5	4.91	[kernel.kallsyms]	kernel: _copy_from_iter
+B-main	tomokv-1s	1.1	MGET	32	6	4.73	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-1s	1.1	MGET	32	7	3.86	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-1s	1.1	MGET	32	8	3.07	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+B-main	tomokv-1s	1.1	MGET	32	9	2.31	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+B-main	tomokv-1s	1.1	MGET	32	10	2.05	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::find(unsigned long, tomo_db0::Slice)
+B-main	tomokv-1s	1.1	MGET	32	11	2.00	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::assemble_final(tomo_db0::Client&, tomo_db0::Op&, tomo_db0::ScatterState&, void*, void (*)(void*, int, char const*), void (*)(vo
+B-main	tomokv-1s	1.1	MGET	32	12	1.84	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-1s	1.1	MGET	32	13	1.83	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_unit(tomo_db0::Task const&, tomo_db0::Op const&)
+B-main	tomokv-1s	1.1	MGET	32	14	1.77	tomokv-v1.1-3bf78478	tomo_db0::ScatterState::ScatterState()
+B-main	tomokv-1s	1.1	MGET	32	15	1.56	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 32u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	MGET	32	1	7.34	tomokv-v1.1-3bf78478	unsigned int tomo_db0::IoLoop::flush_ready<false, false, false, false, false>()
+B-main	tomokv-2s	1.1	MGET	32	2	6.51	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-2s	1.1	MGET	32	3	5.92	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-2s	1.1	MGET	32	4	5.75	tomokv-v1.1-3bf78478	bool tomo_db0::wb_rule::defer<tomo_db0::Client>(tomo_db0::Client&, tomo_db0::wb_rule::Settings const&, tomo_db0::wb_rule::Reason*)
+B-main	tomokv-2s	1.1	MGET	32	5	4.84	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	MGET	32	6	3.92	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-2s	1.1	MGET	32	7	3.87	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<false>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-2s	1.1	MGET	32	8	3.13	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-2s	1.1	MGET	32	9	3.05	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::parse_and_dispatch<false, 0u>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	MGET	32	10	3.04	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+B-main	tomokv-2s	1.1	MGET	32	11	2.65	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::prefetch_weave_batch(tomo_db0::Task const*, unsigned int, bool)
+B-main	tomokv-2s	1.1	MGET	32	12	2.53	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::build_initial_groups(tomo_db0::ScatterState&)
+B-main	tomokv-2s	1.1	MGET	32	13	2.35	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<false>::run()
+B-main	tomokv-2s	1.1	MGET	32	14	2.18	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-2s	1.1	MGET	32	15	2.12	tomokv-v1.1-3bf78478	void tomo_db0::reply_bulk<tomo_db0::Op::Sink>(tomo_db0::Op::Sink&&, tomo_db0::Slice) [clone .isra.0]
+A-main	redis		MSET	1	1	7.49	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		MSET	1	2	4.51	redis-server	processInputBuffer
+A-main	redis		MSET	1	3	3.16	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		MSET	1	4	2.30	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	redis		MSET	1	5	2.15	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	redis		MSET	1	6	2.12	[kernel.kallsyms]	kernel: read_tsc
+A-main	redis		MSET	1	7	2.05	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	redis		MSET	1	8	1.96	[kernel.kallsyms]	kernel: mwait_idle
+A-main	redis		MSET	1	9	1.73	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	redis		MSET	1	10	1.70	redis-server	dbSetValue.lto_priv.0
+A-main	redis		MSET	1	11	1.65	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	redis		MSET	1	12	1.34	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		MSET	1	13	1.32	[kernel.kallsyms]	kernel: try_charge_memcg
+A-main	redis		MSET	1	14	1.24	redis-server	zfree.part.0
+A-main	redis		MSET	1	15	1.07	redis-server	zmalloc_usable
+A-main	dragonfly		MSET	1	1	5.96	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly		MSET	1	2	4.91	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly		MSET	1	3	2.74	dragonfly-x86_64	dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Iterator<false, false> dfly::DashTable<dfly::CompactKey, dfly::CompactVal
+A-main	dragonfly		MSET	1	4	2.39	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly		MSET	1	5	2.10	dragonfly-x86_64	dfly::Transaction::DispatchHop()
+A-main	dragonfly		MSET	1	6	1.85	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly		MSET	1	7	1.80	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly		MSET	1	8	1.73	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly		MSET	1	9	1.53	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly		MSET	1	10	1.51	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly		MSET	1	11	1.46	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly		MSET	1	12	1.39	dragonfly-x86_64	void absl::lts_20250512::inlined_vector_internal::Storage<char, 128ul, std::allocator<char> >::Resize<absl::lts_20250512::inlined_vector_internal::DefaultValueA
+A-main	dragonfly		MSET	1	13	1.27	dragonfly-x86_64	dfly::DbSlice::CallChangeCallbacks(unsigned short, dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::BucketSet const&) cons
+A-main	dragonfly		MSET	1	14	1.27	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly		MSET	1	15	1.22	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	dragonfly-classic		MSET	1	1	5.24	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly-classic		MSET	1	2	4.71	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly-classic		MSET	1	3	3.17	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly-classic		MSET	1	4	2.91	dragonfly-x86_64	dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Iterator<false, false> dfly::DashTable<dfly::CompactKey, dfly::CompactVal
+A-main	dragonfly-classic		MSET	1	5	2.52	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly-classic		MSET	1	6	2.38	dragonfly-x86_64	dfly::Transaction::DispatchHop()
+A-main	dragonfly-classic		MSET	1	7	2.29	dragonfly-x86_64	void absl::lts_20250512::inlined_vector_internal::Storage<char, 128ul, std::allocator<char> >::Resize<absl::lts_20250512::inlined_vector_internal::DefaultValueA
+A-main	dragonfly-classic		MSET	1	8	2.01	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly-classic		MSET	1	9	1.79	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		MSET	1	10	1.64	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly-classic		MSET	1	11	1.61	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	dragonfly-classic		MSET	1	12	1.60	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly-classic		MSET	1	13	1.38	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	dragonfly-classic		MSET	1	14	1.30	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	dragonfly-classic		MSET	1	15	1.27	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		MSET	1	1	4.06	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		MSET	1	2	2.26	[kernel.kallsyms]	kernel: __irqentry_text_start
+A-main	garnet		MSET	1	3	1.97	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	garnet		MSET	1	4	1.87	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		MSET	1	5	1.84	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	garnet		MSET	1	6	1.68	libcoreclr.so	0x000000000046e102
+A-main	garnet		MSET	1	7	1.56	[kernel.kallsyms]	kernel: native_queued_spin_lock_slowpath
+A-main	garnet		MSET	1	8	1.52	[bnxt_en]	kernel: __bnxt_tx_int
+A-main	garnet		MSET	1	9	1.26	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		MSET	1	10	1.22	[kernel.kallsyms]	kernel: __alloc_skb
+A-main	garnet		MSET	1	11	0.93	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		MSET	1	12	0.91	[kernel.kallsyms]	kernel: ep_send_events
+A-main	garnet		MSET	1	13	0.83	[kernel.kallsyms]	kernel: tcp_recvmsg_locked
+A-main	garnet		MSET	1	14	0.81	[kernel.kallsyms]	kernel: skb_release_data
+A-main	garnet		MSET	1	15	0.80	[kernel.kallsyms]	kernel: tcp_recvmsg
+B-main	tomokv-1s	1.1	MSET	1	1	4.77	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-1s	1.1	MSET	1	2	4.69	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-1s	1.1	MSET	1	3	4.57	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+B-main	tomokv-1s	1.1	MSET	1	4	3.79	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	MSET	1	5	2.12	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::dispatch_atomic_scatter(tomo_db0::Client*, tomo_db0::Op&, tomo_db0::ScatterDispatch const&)
+B-main	tomokv-1s	1.1	MSET	1	6	2.00	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	MSET	1	7	1.98	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-1s	1.1	MSET	1	8	1.87	tomokv-v1.1-3bf78478	tomo_db0::kvobj_size(tomo_db0::KvObj const*)
+B-main	tomokv-1s	1.1	MSET	1	9	1.86	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+B-main	tomokv-1s	1.1	MSET	1	10	1.79	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse_preserves_tickets(tomo_db0::AtomicEntry const*) const
+B-main	tomokv-1s	1.1	MSET	1	11	1.74	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	MSET	1	12	1.65	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<true>::prefetch_weave_batch(tomo_db0::Task const*, unsigned int, bool)
+B-main	tomokv-1s	1.1	MSET	1	13	1.49	[kernel.kallsyms]	kernel: native_irq_return_iret
+B-main	tomokv-1s	1.1	MSET	1	14	1.47	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+B-main	tomokv-1s	1.1	MSET	1	15	1.44	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+B-main	tomokv-2s	1.1	MSET	1	1	5.47	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse_preserves_tickets(tomo_db0::AtomicEntry const*) const
+B-main	tomokv-2s	1.1	MSET	1	2	3.21	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-2s	1.1	MSET	1	3	2.78	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-2s	1.1	MSET	1	4	2.72	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-2s	1.1	MSET	1	5	2.60	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+B-main	tomokv-2s	1.1	MSET	1	6	2.39	tomokv-v1.1-3bf78478	unsigned int tomo_db0::IoLoop::flush_ready<false, false, false, false, false>()
+B-main	tomokv-2s	1.1	MSET	1	7	2.20	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-2s	1.1	MSET	1	8	1.96	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+B-main	tomokv-2s	1.1	MSET	1	9	1.77	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	MSET	1	10	1.52	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	MSET	1	11	1.48	tomokv-v1.1-3bf78478	void tomo_db0::IoLoop::arm_recv<false>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	MSET	1	12	1.36	tomokv-v1.1-3bf78478	tomo_db0::Server::atomic_try_admit(unsigned int, unsigned long&, bool)
+B-main	tomokv-2s	1.1	MSET	1	13	1.30	tomokv-v1.1-3bf78478	tomo_db0::script_window_resume(tomo_db0::Server&, tomo_db0::ScatterArenaPool&, unsigned int, tomo_db0::Client&)
+B-main	tomokv-2s	1.1	MSET	1	14	1.29	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::retire_detached_obj(tomo_db0::KvObj*)
+B-main	tomokv-2s	1.1	MSET	1	15	1.28	[kernel.kallsyms]	kernel: __netif_receive_skb_list_core
+A-main	redis		MSET	32	1	32.72	[kernel.kallsyms]	kernel: ep_send_events
+A-main	redis		MSET	32	2	10.41	redis-server	aeMain
+A-main	redis		MSET	32	3	5.05	[kernel.kallsyms]	kernel: tcp_poll
+A-main	redis		MSET	32	4	4.09	[kernel.kallsyms]	kernel: sock_poll
+A-main	redis		MSET	32	5	3.96	redis-server	readQueryFromClient
+A-main	redis		MSET	32	6	3.66	redis-server	connSocketEventHandler
+A-main	redis		MSET	32	7	3.22	[kernel.kallsyms]	kernel: ep_item_poll.isra.0
+A-main	redis		MSET	32	8	2.59	[kernel.kallsyms]	kernel: fput
+A-main	redis		MSET	32	9	2.39	redis-server	je_edata_heap_remove_first
+A-main	redis		MSET	32	10	1.82	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	redis		MSET	32	11	1.61	redis-server	dictPrefetcherRun.lto_priv.0
+A-main	redis		MSET	32	12	1.57	redis-server	processInputBuffer
+A-main	redis		MSET	32	13	1.36	libc.so.6	__memmove_avx512_unaligned_erms
+A-main	redis		MSET	32	14	0.99	redis-server	dictFindLinkInternal.lto_priv.0
+A-main	redis		MSET	32	15	0.90	[kernel.kallsyms]	kernel: read_tsc
+A-main	dragonfly		MSET	32	1	7.75	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly		MSET	32	2	7.00	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly		MSET	32	3	4.01	dragonfly-x86_64	dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Iterator<false, false> dfly::DashTable<dfly::CompactKey, dfly::CompactVal
+A-main	dragonfly		MSET	32	4	3.69	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly		MSET	32	5	2.98	dragonfly-x86_64	dfly::Transaction::DispatchHop()
+A-main	dragonfly		MSET	32	6	2.82	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly		MSET	32	7	2.70	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly		MSET	32	8	2.61	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly		MSET	32	9	2.29	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly		MSET	32	10	1.99	dragonfly-x86_64	dfly::DbSlice::Acquire(dfly::IntentLock::Mode, dfly::KeyLockArgs const&)
+A-main	dragonfly		MSET	32	11	1.80	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly		MSET	32	12	1.78	dragonfly-x86_64	dfly::DbSlice::CallChangeCallbacks(unsigned short, dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::BucketSet const&) cons
+A-main	dragonfly		MSET	32	13	1.68	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly		MSET	32	14	1.64	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	dragonfly		MSET	32	15	1.59	dragonfly-x86_64	void absl::lts_20250512::inlined_vector_internal::Storage<char, 128ul, std::allocator<char> >::Resize<absl::lts_20250512::inlined_vector_internal::DefaultValueA
+A-main	dragonfly-classic		MSET	32	1	7.86	dragonfly-x86_64	dfly::DbSlice::AutoUpdater::Cancel()
+A-main	dragonfly-classic		MSET	32	2	7.31	dragonfly-x86_64	dfly::DbSlice::PreUpdateBlocking(unsigned short, dfly::DbSlice::IteratorT<dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>:
+A-main	dragonfly-classic		MSET	32	3	4.04	dragonfly-x86_64	dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::Iterator<false, false> dfly::DashTable<dfly::CompactKey, dfly::CompactVal
+A-main	dragonfly-classic		MSET	32	4	3.70	dragonfly-x86_64	dfly::DbSlice::FindInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>, dfly::DbSlice::LookupMod
+A-main	dragonfly-classic		MSET	32	5	2.97	dragonfly-x86_64	dfly::Transaction::DispatchHop()
+A-main	dragonfly-classic		MSET	32	6	2.89	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	dragonfly-classic		MSET	32	7	2.60	dragonfly-x86_64	dfly::detail::ascii_pack_simd2(char const*, unsigned long, unsigned char*)
+A-main	dragonfly-classic		MSET	32	8	2.55	dragonfly-x86_64	dfly::Transaction::ScheduleInternal()
+A-main	dragonfly-classic		MSET	32	9	2.30	dragonfly-x86_64	dfly::DbSlice::FindMutableInternal(dfly::DbContext const&, std::basic_string_view<char, std::char_traits<char> >, std::optional<unsigned int>)
+A-main	dragonfly-classic		MSET	32	10	1.95	dragonfly-x86_64	dfly::DbSlice::Acquire(dfly::IntentLock::Mode, dfly::KeyLockArgs const&)
+A-main	dragonfly-classic		MSET	32	11	1.86	dragonfly-x86_64	facade::RespSrvParser::ConsumeBulk(absl::lts_20250512::Span<unsigned char const>, cmn::BackedArguments*)
+A-main	dragonfly-classic		MSET	32	12	1.72	dragonfly-x86_64	void absl::lts_20250512::inlined_vector_internal::Storage<char, 128ul, std::allocator<char> >::Resize<absl::lts_20250512::inlined_vector_internal::DefaultValueA
+A-main	dragonfly-classic		MSET	32	13	1.69	dragonfly-x86_64	dfly::DbSlice::CallChangeCallbacks(unsigned short, dfly::DashTable<dfly::CompactKey, dfly::CompactValue, dfly::detail::PrimeTablePolicy>::BucketSet const&) cons
+A-main	dragonfly-classic		MSET	32	14	1.66	dragonfly-x86_64	dfly::Transaction::ScheduleInShard(dfly::EngineShard*, bool)
+A-main	dragonfly-classic		MSET	32	15	1.62	dragonfly-x86_64	dfly::Transaction::RunCallback(dfly::EngineShard*)
+A-main	garnet		MSET	32	1	12.41	libcoreclr.so	0x000000000046e102
+A-main	garnet		MSET	32	2	6.33	[kernel.kallsyms]	kernel: _copy_to_iter
+A-main	garnet		MSET	32	3	1.97	[kernel.kallsyms]	kernel: entry_SYSCALL_64
+A-main	garnet		MSET	32	4	1.34		memfd:doublemapper (deleted) [.] 0x0000000000fee187
+A-main	garnet		MSET	32	5	1.33	[kernel.kallsyms]	kernel: read_tsc
+A-main	garnet		MSET	32	6	1.22		memfd:doublemapper (deleted) [.] 0x0000000000be3eda
+A-main	garnet		MSET	32	7	1.17	[kernel.kallsyms]	kernel: native_irq_return_iret
+A-main	garnet		MSET	32	8	1.14		memfd:doublemapper (deleted) [.] 0x0000000000fedfb5
+A-main	garnet		MSET	32	9	1.09	[kernel.kallsyms]	kernel: skb_defer_free_flush
+A-main	garnet		MSET	32	10	1.02	[kernel.kallsyms]	kernel: __napi_busy_loop
+A-main	garnet		MSET	32	11	1.02		memfd:doublemapper (deleted) [.] 0x0000000000be3ee3
+A-main	garnet		MSET	32	12	0.98		memfd:doublemapper (deleted) [.] 0x0000000000be3edf
+A-main	garnet		MSET	32	13	0.97		memfd:doublemapper (deleted) [.] 0x0000000000be3ed6
+A-main	garnet		MSET	32	14	0.91	[kernel.kallsyms]	kernel: __tcp_transmit_skb
+A-main	garnet		MSET	32	15	0.89	[kernel.kallsyms]	kernel: __irqentry_text_start
+B-main	tomokv-1s	1.1	MSET	32	1	12.52	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-1s	1.1	MSET	32	2	8.01	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+B-main	tomokv-1s	1.1	MSET	32	3	5.95	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-1s	1.1	MSET	32	4	5.86	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-1s	1.1	MSET	32	5	4.56	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-1s	1.1	MSET	32	6	3.90	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-1s	1.1	MSET	32	7	2.51	tomokv-v1.1-3bf78478	bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+B-main	tomokv-1s	1.1	MSET	32	8	2.44	tomokv-v1.1-3bf78478	tomo_db0::ExLoopT<true>::prefetch_weave_batch(tomo_db0::Task const*, unsigned int, bool)
+B-main	tomokv-1s	1.1	MSET	32	9	2.42	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-1s	1.1	MSET	32	10	2.34	tomokv-v1.1-3bf78478	tomo_db0::kvobj_size(tomo_db0::KvObj const*)
+B-main	tomokv-1s	1.1	MSET	32	11	2.12	tomokv-v1.1-3bf78478	tomo_db0::IoLoop::dispatch_atomic_scatter(tomo_db0::Client*, tomo_db0::Op&, tomo_db0::ScatterDispatch const&)
+B-main	tomokv-1s	1.1	MSET	32	12	1.91	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+B-main	tomokv-1s	1.1	MSET	32	13	1.79	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::retire_detached_obj(tomo_db0::KvObj*)
+B-main	tomokv-1s	1.1	MSET	32	14	1.69	tomokv-v1.1-3bf78478	tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+B-main	tomokv-1s	1.1	MSET	32	15	1.62	[vdso]	0x0000000000000997
+B-main	tomokv-2s	1.1	MSET	32	1	9.55	libc.so.6	__memmove_avx512_unaligned_erms
+B-main	tomokv-2s	1.1	MSET	32	2	5.74	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+B-main	tomokv-2s	1.1	MSET	32	3	5.60	tomokv-v1.1-3bf78478	tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, t
+B-main	tomokv-2s	1.1	MSET	32	4	4.42	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse_preserves_tickets(tomo_db0::AtomicEntry const*) const
+B-main	tomokv-2s	1.1	MSET	32	5	3.84	tomokv-v1.1-3bf78478	tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+B-main	tomokv-2s	1.1	MSET	32	6	3.83	tomokv-v1.1-3bf78478	unsigned int tomo_db0::IoLoop::flush_ready<false, false, false, false, false>()
+B-main	tomokv-2s	1.1	MSET	32	7	2.78	tomokv-v1.1-3bf78478	tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+B-main	tomokv-2s	1.1	MSET	32	8	2.73	tomokv-v1.1-3bf78478	tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0:
+B-main	tomokv-2s	1.1	MSET	32	9	2.72	[kernel.kallsyms]	kernel: _copy_to_iter
+B-main	tomokv-2s	1.1	MSET	32	10	2.48	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::retire_detached_obj(tomo_db0::KvObj*)
+B-main	tomokv-2s	1.1	MSET	32	11	2.23	tomokv-v1.1-3bf78478	tomo_db0::script_window_resume(tomo_db0::Server&, tomo_db0::ScatterArenaPool&, unsigned int, tomo_db0::Client&)
+B-main	tomokv-2s	1.1	MSET	32	12	2.18	tomokv-v1.1-3bf78478	tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+B-main	tomokv-2s	1.1	MSET	32	13	1.90	tomokv-v1.1-3bf78478	tomo_db0::ScatterArenaPool::reap_deferred(unsigned int)
+B-main	tomokv-2s	1.1	MSET	32	14	1.61	tomokv-v1.1-3bf78478	void tomo_db0::IoLoop::arm_recv<false>(tomo_db0::Client*)
+B-main	tomokv-2s	1.1	MSET	32	15	1.54	[vdso]	0x0000000000000997

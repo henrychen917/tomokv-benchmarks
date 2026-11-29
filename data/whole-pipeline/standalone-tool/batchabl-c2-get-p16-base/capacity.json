@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "base": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 1939169.6,
+        "median": 1932901.6,
+        "min": 1931840,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep3/record.json"
+        ],
+        "spread": 7329.600000000093,
+        "values": [
+          1932901.6,
+          1931840,
+          1939169.6
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 1939169.6,
+    "median": 1932901.6,
+    "min": 1931840,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c2-get-p16-base/capacity-pplain-u100-abase-rep3/record.json"
+    ],
+    "spread": 7329.600000000093,
+    "values": [
+      1932901.6,
+      1931840,
+      1939169.6
+    ]
+  }
+}

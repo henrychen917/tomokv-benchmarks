@@ -1,0 +1,10 @@
+{
+ "what": "receive width: every socket receive takes at most 64 bytes (a GET request is about 35 bytes, so about 1.8 requests per receive; released: the free buffer, 16 KiB)",
+ "edits": [
+  {
+   "file": "src/core/io_loop.h",
+   "old": "        io_uring_prep_recv(s, c->fd(), dst, avail, 0);\n        s->user_data = ur_tag(UrKind::Recv, c);",
+   "new": "        io_uring_prep_recv(s, c->fd(), dst, std::min<size_t>(avail, 64), 0);  // batching-ablation build\n        s->user_data = ur_tag(UrKind::Recv, c);"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "garnet": {
+      "plain": {
+        "engine": "garnet",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 14421578.8,
+        "median": 14345673.2,
+        "min": 14244761.6,
+        "records": [
+          "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep1/record.json",
+          "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep2/record.json",
+          "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep3/record.json"
+        ],
+        "spread": 176817.20000000112,
+        "values": [
+          14345673.2,
+          14244761.6,
+          14421578.8
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "garnet",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 14421578.8,
+    "median": 14345673.2,
+    "min": 14244761.6,
+    "records": [
+      "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep1/record.json",
+      "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep2/record.json",
+      "cx-bench17/build/bench17/deepread-11-p8-garnet/capacity-pplain-u100-agarnet-rep3/record.json"
+    ],
+    "spread": 176817.20000000112,
+    "values": [
+      14345673.2,
+      14244761.6,
+      14421578.8
+    ]
+  }
+}

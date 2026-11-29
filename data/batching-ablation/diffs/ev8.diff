@@ -1,0 +1,11 @@
+--- a/src/net/epoll.h
++++ b/src/net/epoll.h
+@@ -51,7 +51,7 @@
+ // syscall results, including EINTR, to an empty batch. shutdown closes the descriptor after use.
+ class EpollSet {
+ public:
+-    static constexpr int kMaxEvents = 256;
++    static constexpr int kMaxEvents = 8;  // batching-ablation build
+ 
+     EpollSet() = default;
+     ~EpollSet() { shutdown(); }

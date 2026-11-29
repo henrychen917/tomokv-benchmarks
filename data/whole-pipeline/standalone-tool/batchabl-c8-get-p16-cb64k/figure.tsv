@@ -1,0 +1,3 @@
+arm_label	engine	position	offered_rate_ops_s	repetitions	measured_repetitions	sustained_repetitions	class_name	population	latency_origin	metric_repetitions	p50_us	p99_us	p999_us	within_100us	within_250us	within_500us	within_1000us	not_sustained_reasons
+cb64k	tomokv-1s	plain	2896993.2	1	1	1	get	all_measured	intended	1	64.9854756185375	182.91072671122558	367.05854605066673	0.9327121839865898	0.9977334911188953	0.9992252391662023	0.999460341865032	[]
+cb64k	tomokv-1s	plain	2896993.2	1	1	1	get	sustained_only	intended	1	64.9854756185375	182.91072671122558	367.05854605066673	0.9327121839865898	0.9977334911188953	0.9992252391662023	0.999460341865032	[]

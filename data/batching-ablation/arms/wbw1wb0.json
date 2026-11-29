@@ -1,0 +1,1 @@
+[{"label": "wbw1wb0", "binary": "v11-wave/paper3/batchabl/bin/tomokv-abl-wbw1-efa36ef7", "sha256": "efa36ef738367296ff9d8f15cbbce3271337b11f8615cd342d0ab881562a5c30", "read_local": 0, "reorder": 0, "extra_args": [], "capacity": true, "wb": {"policy": 0, "small_pipe": 16, "complete_visits": 3}}]

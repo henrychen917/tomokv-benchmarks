@@ -1,0 +1,1 @@
+[{"label": "zc1", "binary": "v11-wave/paper3/bin/tomokv-v1.1.2-d4f59f32", "sha256": "d4f59f3262e57f9811fa0815193f5ae8e182a87747e9858d1bb82133d300c2f7", "read_local": 0, "reorder": 0, "extra_args": ["--zc-min", "1"], "capacity": true}]

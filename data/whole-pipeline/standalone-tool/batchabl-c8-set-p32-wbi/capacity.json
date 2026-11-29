@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "wbi": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 3063262.4,
+        "median": 3047764.8,
+        "min": 3035120,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep3/record.json"
+        ],
+        "spread": 28142.399999999907,
+        "values": [
+          3035120,
+          3063262.4,
+          3047764.8
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 3063262.4,
+    "median": 3047764.8,
+    "min": 3035120,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c8-set-p32-wbi/capacity-pplain-u100-awbi-rep3/record.json"
+    ],
+    "spread": 28142.399999999907,
+    "values": [
+      3035120,
+      3063262.4,
+      3047764.8
+    ]
+  }
+}

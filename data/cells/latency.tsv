@@ -1,0 +1,689 @@
+source	network	row	engine	tomokv_version	read_local	atomic	reorder	facet	runs	declared	mops_median	mops_min	mops_max	limit	class	class_mops	p50_us	p99_us	p999_us	p50_intended_us	p99_intended_us	p999_intended_us
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	ALL	3.563						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	get	1.782	283.4	789.7	1053.9	283.4	805.6	1733.3
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	set	1.782	283.4	789.7	1053.9	283.4	805.6	1750.6
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	47.7	148.4	244.1	48.7	152.9	872.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	47.3	146.9	241.7	48.2	152.9	881.1
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	40.3	65.0	79.3	41.1	66.3	389.6
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	40.3	64.3	79.3	40.7	65.6	356.3
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	39.5	62.4	78.5	40.3	65.0	349.2
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	39.1	62.4	78.5	39.9	65.0	356.3
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	39.5	88.5	146.9	40.3	93.0	535.7
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	39.1	88.5	146.9	39.9	93.0	530.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	38.7	65.6	104.8	39.5	74.7	421.9
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	38.4	65.0	104.8	39.1	75.4	430.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=6	5	5	8.003	7.916	8.040	CLIENT	ALL	8.003						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=6	5	5	8.003	7.916	8.040	CLIENT	get	4.002	1858.3	3655.7	4782.4	3919.4	8931609.5	9768369.8
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=6	5	5	8.003	7.916	8.040	CLIENT	set	4.001	1876.9	3729.2	4878.6	3958.6	8931609.5	9768369.8
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	38.7	63.7	97.7	39.5	66.3	466.1
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	38.4	63.1	97.7	39.1	66.3	470.7
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	ALL	2.036						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	get	1.018	56.5	156.0	236.9	60.0	200.0	1141.2
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	set	1.018	56.0	154.4	236.9	59.4	200.0	1152.6
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	38.7	61.2	88.5	39.5	67.6	382.0
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	38.7	61.2	87.6	39.1	67.6	401.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	39.1	61.8	81.7	39.9	63.7	378.2
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	39.1	61.8	81.7	39.5	63.1	345.8
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	39.1	81.7	141.2	39.9	92.1	530.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	38.7	81.7	141.2	39.5	92.1	530.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	40.3	65.0	79.3	41.1	66.3	374.4
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	40.3	64.3	79.3	40.7	66.3	389.6
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	41.9	115.7	198.1	43.2	131.7	758.9
+V111-latency	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	41.5	114.6	198.1	42.8	131.7	766.5
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	41.9	105.8	165.6	42.4	110.1	766.5
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	367.1	514.8	660.2	367.1	535.7	1324.9
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	41.1	120.4	167.2	41.5	124.1	470.7
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	367.1	563.1	680.2	367.1	580.1	1107.7
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	55.4	94.8	146.9	57.1	96.8	574.4
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	413.6	494.7	622.0	413.6	499.7	1235.8
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	48.2	86.7	148.4	49.2	89.4	456.9
+V111-latency	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	389.6	475.4	615.8	393.5	480.2	1107.7
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	45.0	70.4	96.8	46.3	73.2	509.7
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	39.5	63.1	90.2	39.9	65.0	434.7
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	45.0	71.8	101.7	46.3	75.4	397.5
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	39.1	63.7	93.9	39.5	66.3	401.4
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	45.0	70.4	95.8	46.3	75.4	393.5
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	39.5	63.1	89.4	39.9	67.6	374.4
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	45.0	74.7	109.0	46.3	83.3	509.7
+V111-latency	nic	C15	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	38.7	65.6	101.7	39.5	74.7	456.9
+V111-latency	nic	C18	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C18	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	38.7	61.8	90.2	39.5	64.3	385.8
+V111-latency	nic	C19	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C19	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	45.9	71.8	99.7	47.7	77.0	660.2
+V111-latency	nic	C19	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	38.7	61.8	90.2	39.5	63.7	417.7
+V111-latency	nic	C20	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C20	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	45.4	71.8	97.7	46.8	75.4	359.8
+V111-latency	nic	C20	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	61.8	91.1	39.5	64.3	409.5
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	107.9	162.3	198.1	109.0	165.6	393.5
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	39.1	70.4	101.7	39.5	73.2	413.6
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	39.5	62.4	91.1	40.7	66.3	286.2
+V111-latency	nic	C21	tomokv-1s	1.1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	61.2	90.2	39.5	64.3	356.3
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	ALL	0.897						
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	get	0.449	1553.6	3619.5	5127.4	348467.2	1362040.7	1489643.9
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	set	0.449	1569.1	3692.3	5178.7	348467.2	1362040.7	1489643.9
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	38.7	1914.6	3276.7	39.5	9693.2	16754.9
+V111-latency	nic	C22	tomokv-1s	1.1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	38.7	1933.8	3309.5	39.1	9693.2	16754.9
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	ALL	2.943						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	bitcount	0.294	157.6	452.4	640.8	159.1	461.5	1273.2
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	get	2.648	144.1	485.0	640.8	145.5	499.7	1538.2
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	ALL	2.943						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	bitcount	0.294	221.0	640.8	926.0	223.2	660.2	1733.3
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	get	2.648	168.9	535.7	751.4	168.9	552.0	1632.8
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	4	5	5.168	5.067	5.197	CLIENT	ALL	5.168						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	4	5	5.168	5.067	5.197	CLIENT	bitcount	0.517	628.2	4351.1	6675.2	28112.6	9156690.6	9866053.5
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	4	5	5.168	5.067	5.197	CLIENT	get	4.651	475.5	3842.4	5983.1	27738.9	9156690.6	9866053.5
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	2	5	5.253	5.240	5.265	CLIENT	ALL	5.253						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	2	5	5.253	5.240	5.265	CLIENT	bitcount	0.525	644.0	1338.2	1707.6	890.1	8337272.9	9720011.6
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	2	5	5.253	5.240	5.265	CLIENT	get	4.727	631.3	1324.9	1699.2	877.0	8337272.9	9720011.6
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U90,pipeline=16	1	5	4.957	4.957	4.957	CLIENT	ALL	4.957						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U90,pipeline=16	1	5	4.957	4.957	4.957	CLIENT	bitcount	0.530	916.9	5663.9	11253.5	983.0	12555.2	31991.3
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U90,pipeline=16	1	5	4.957	4.957	4.957	CLIENT	get	4.428	393.5	722.1	907.8	1064.4	9481083.5	9866053.5
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U90,pipeline=16	1	5	4.776	4.776	4.776	CLIENT	ALL	4.776						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U90,pipeline=16	1	5	4.776	4.776	4.776	CLIENT	bitcount	0.530	294.9	797.6	1053.9	297.8	813.7	1649.2
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U90,pipeline=16	1	5	4.776	4.776	4.776	CLIENT	get	4.247	401.4	872.4	1118.7	2285080.6	9671653.3	9964714.1
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	CLIENT/SERVER	ALL	2.943						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	CLIENT/SERVER	bitcount	0.294	188.5	499.7	660.2	190.3	514.8	1478.2
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	CLIENT/SERVER	get	2.648	168.9	485.0	640.8	168.9	494.7	1449.1
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	ALL	2.943						
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	bitcount	0.294	142.6	389.6	520.0	144.1	397.5	1096.7
+V111-latency	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	get	2.648	148.4	421.9	557.5	149.9	434.7	1649.2
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	42.4	105.8	160.7	42.8	110.1	417.7
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	367.1	509.7	647.2	367.1	530.4	1033.1
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	41.5	120.4	167.2	41.9	124.1	434.7
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	367.1	563.1	680.2	367.1	580.1	1053.9
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	55.4	93.9	142.6	56.5	96.8	609.7
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	413.6	494.7	609.7	413.6	499.7	1298.8
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	48.2	86.7	146.9	49.2	89.4	443.4
+V111-latency-r2	nic	C11	tomokv-1s	1.1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	389.6	475.4	609.7	393.5	480.2	963.6
+V111-wb/D	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	ALL	3.563						
+V111-wb/D	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	get	1.782	280.6	781.9	1043.5	283.4	805.6	2052.7
+V111-wb/D	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	set	1.781	280.6	781.9	1043.5	280.6	805.6	2052.7
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	ALL	2.943						
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	bitcount	0.294	190.3	504.7	660.2	192.2	520.0	1569.1
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	get	2.648	170.6	485.0	640.8	170.6	499.7	1538.2
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	ALL	2.943						
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	bitcount	0.294	216.6	615.8	830.0	218.8	634.5	1632.8
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	SERVER	get	2.648	165.6	525.2	714.9	167.2	541.1	1553.6
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	3	3	2.943	2.942	2.943	SERVER	ALL	2.943						
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	3	3	2.943	2.942	2.943	SERVER	bitcount	0.294	156.0	439.1	622.0	157.6	447.9	1187.6
+V111-wb/D	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	3	3	2.943	2.942	2.943	SERVER	get	2.649	146.9	470.7	622.0	148.4	485.0	1733.3
+V111-wb/F	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	ALL	3.563						
+V111-wb/F	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	get	1.782	409.5	898.8	1187.6	413.6	916.9	2094.0
+V111-wb/F	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	set	1.781	409.5	898.8	1187.6	409.5	916.9	2094.0
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	ALL	2.943						
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	bitcount	0.294	210.3	509.7	666.8	212.4	525.2	1716.1
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	get	2.648	190.3	494.7	653.7	192.2	504.7	1699.1
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	ALL	2.943						
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	bitcount	0.294	261.7	805.6	1324.9	264.3	838.3	1914.6
+V111-wb/F	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	get	2.648	206.1	568.7	1022.9	206.1	603.7	1750.6
+V111-wb/H	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	ALL	3.563						
+V111-wb/H	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	get	1.782	382.0	813.7	1053.9	385.8	821.8	1785.8
+V111-wb/H	nic	C07	tomokv-1s	1.1.1	0	1	0	pipeline=16,grid_index=5	3	3	3.563	3.563	3.563	CLIENT	set	1.781	382.0	813.7	1053.9	385.8	821.8	1785.8
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	ALL	2.943						
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	bitcount	0.294	198.1	530.4	700.8	200.0	546.5	1665.7
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT	get	2.648	177.5	509.7	687.0	179.3	525.2	1632.8
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT/SERVER	ALL	2.943						
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT/SERVER	bitcount	0.294	244.1	660.2	954.1	244.1	680.2	1768.1
+V111-wb/H	nic	I07	tomokv-1s	1.1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	3	3	2.943	2.943	2.943	CLIENT/SERVER	get	2.648	190.3	520.0	729.3	192.2	535.7	1682.3
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	39.1	62.4	90.2	40.7	65.6	499.7
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	61.8	90.2	39.1	64.3	417.7
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	ALL	2.943						
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	bitcount	0.294	148.4	480.2	653.7	149.9	489.8	1107.7
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	CLIENT/SERVER	get	2.648	167.2	580.1	751.4	168.9	597.7	1716.1
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=32	6	6	13.097	12.941	13.176	CLIENT	ALL	13.097						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=32	6	6	13.097	12.941	13.176	CLIENT	get	6.548	2313.1	5526.4	7299.8	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=32	6	6	13.097	12.941	13.176	CLIENT	set	6.548	2313.1	5526.4	7372.8	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=4	6	6	8.161	7.957	8.213	SERVER	ALL	8.161						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=4	6	6	8.161	7.957	8.213	SERVER	get	4.080	475.4	916.9	1141.5	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0,pipeline=4	6	6	8.161	7.957	8.213	SERVER	set	4.080	475.4	916.9	1141.5	0.0	0.0	0.0
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	39.5	62.4	78.5	40.3	65.0	461.5
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	39.1	61.8	78.5	39.9	64.3	447.9
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=dedicated,load=U90,pipeline=16	0	5					ALL							
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	1	5	5.061	5.061	5.061	CLIENT	ALL	5.061						
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	1	5	5.061	5.061	5.061	CLIENT	bitcount	0.506	603.7	1378.7	1858.3	766.5	9111134.9	9866053.5
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U90,pipeline=16	1	5	5.061	5.061	5.061	CLIENT	get	4.555	591.8	1365.1	1839.9	751.4	9111134.9	9866053.5
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	3	5	5.005	4.991	5.092	CLIENT	ALL	5.005						
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	3	5	5.005	4.991	5.092	CLIENT	bitcount	0.500	597.7	4505.3	6641.3	425196.2	9575894.3	9866053.5
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U90,pipeline=16	3	5	5.005	4.991	5.092	CLIENT	get	4.504	470.7	3919.4	6072.4	425196.2	9575894.3	9866053.5
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	40.3	65.0	80.1	41.1	66.3	421.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	39.9	64.3	80.1	40.7	65.6	447.9
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=32	6	6	13.678	13.567	13.771	CLIENT	ALL	13.678						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=32	6	6	13.678	13.567	13.771	CLIENT	get	6.839	2189.9	5552.5	7409.5	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=32	6	6	13.678	13.567	13.771	CLIENT	set	6.839	2189.9	5608.1	7409.5	0.0	0.0	0.0
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	ALL	2.036						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	get	1.018	57.7	162.3	244.1	61.2	210.3	1107.7
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	set	1.018	57.1	162.3	244.1	61.2	210.3	1107.7
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	ALL	2.943						
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	bitcount	0.294	227.7	751.4	973.3	229.9	774.2	1665.7
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	get	2.648	208.2	729.3	954.1	210.3	751.4	1649.2
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	SERVER	ALL	2.943						
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	SERVER	bitcount	0.294	170.6	603.7	983.0	172.3	622.0	1449.1
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=dedicated,load=U50,pipeline=16	5	5	2.943	2.942	2.943	SERVER	get	2.648	175.8	634.5	830.0	177.5	660.2	1914.6
+B-main	nic	I07	tomokv-1s	1.1	0	1	0	reorder=0,placement=dedicated,load=U90,pipeline=16	0	5					ALL							
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	38.7	1933.8	3342.6	39.5	9502.2	17091.7
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	38.4	1953.1	3409.8	39.1	9597.2	17091.7
+B-main	nic	C20	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C20	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	43.2	67.6	96.8	44.5	71.1	470.7
+B-main	nic	C20	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	61.8	90.2	39.1	64.3	461.5
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	39.5	87.6	148.4	39.9	92.1	609.7
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	39.1	87.6	148.4	39.5	92.1	603.7
+B-main	nic	C19	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C19	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	44.1	69.7	96.8	45.9	73.2	494.7
+B-main	nic	C19	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	38.7	61.8	91.1	39.1	64.3	480.2
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=4	6	6	8.592	8.479	8.652	SERVER	ALL	8.592						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=4	6	6	8.592	8.479	8.652	SERVER	get	4.296	443.4	940.1	1205.6	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=4	6	6	8.592	8.479	8.652	SERVER	set	4.296	443.4	940.1	1205.6	0.0	0.0	0.0
+B-main	nic	C18	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C18	tomokv-1s	1.1	0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	39.9	64.3	95.8	40.7	67.6	456.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=32	6	6	14.482	14.422	14.587	CLIENT	ALL	14.482						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=32	6	6	14.482	14.422	14.587	CLIENT	get	7.241	2073.3	5102.0	6912.4	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=1,pipeline=32	6	6	14.482	14.422	14.587	CLIENT	set	7.241	2073.3	5102.0	6912.4	0.0	0.0	0.0
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	39.5	62.4	82.5	39.9	63.7	421.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	39.1	61.8	81.7	39.9	63.1	382.0
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	40.3	65.0	80.9	41.1	67.0	447.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	39.9	64.3	80.1	40.7	66.3	443.4
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	42.8	67.6	93.9	44.5	71.1	461.5
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	39.1	63.1	88.5	39.9	65.0	452.4
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	55.4	94.8	145.5	57.1	96.8	417.7
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	413.6	494.7	622.0	417.7	499.7	1175.8
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	41.1	119.2	167.2	41.5	122.9	421.9
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	363.4	557.5	680.2	363.4	580.1	1043.5
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	97.7	146.9	181.1	98.7	151.4	805.6
+B-main	nic	C21	tomokv-1s	1.1	0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	67.6	97.7	39.5	70.4	525.2
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	41.9	116.9	204.1	43.2	134.4	805.6
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	41.5	116.9	204.1	42.8	133.0	789.7
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	42.8	69.7	98.7	44.1	72.5	525.2
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	39.1	63.7	93.9	39.5	66.3	485.0
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	39.5	83.3	145.5	40.3	93.9	585.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	39.1	82.5	145.5	39.9	93.9	591.8
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	ALL	2.943						
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	bitcount	0.294	254.0	830.0	1324.9	254.0	855.2	1914.6
+B-main	nic	I07	tomokv-1s	1.1	0	1	1	reorder=1,placement=shared,load=U50,pipeline=16	5	5	2.943	2.943	2.943	SERVER	get	2.648	198.1	680.2	1012.8	200.0	700.8	1750.6
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=6	2	5	7.776	7.722	7.829	CLIENT	ALL	7.776						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=6	2	5	7.776	7.722	7.829	CLIENT	get	3.888	1803.8	3785.3	5076.9	4154.7	9528488.9	9915383.8
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=6	2	5	7.776	7.722	7.829	CLIENT	set	3.888	1821.8	3842.2	5179.0	4196.3	9528488.9	9915383.8
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	47.7	86.7	146.9	48.7	88.5	409.5
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	389.6	470.7	615.8	389.6	480.2	1129.9
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	42.8	67.6	93.9	44.1	73.2	470.7
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	39.1	62.4	88.5	39.9	67.6	475.4
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	ALL	3.563						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	get	1.782	313.0	1129.9	1600.7	316.2	1152.6	2114.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	set	1.782	313.0	1118.7	1600.7	316.2	1152.6	2114.9
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	ALL	0.897						
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	get	0.449	1434.7	3919.4	5552.3	345017.0	1550129.4	1661948.5
+B-main	nic	C22	tomokv-1s	1.1	0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	set	0.449	1449.1	3998.2	5663.9	345017.0	1550129.4	1678568.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=4	6	6	8.341	8.284	8.413	SERVER	ALL	8.341						
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=4	6	6	8.341	8.284	8.413	SERVER	get	4.170	463.8	921.4	1147.0	0.0	0.0	0.0
+B-main	nic	C17	tomokv-1s	1.1	0	1	0	pair_density=0.5,pipeline=4	6	6	8.341	8.284	8.413	SERVER	set	4.170	463.8	921.4	1147.0	0.0	0.0	0.0
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	42.8	71.8	107.9	44.1	80.9	530.4
+B-main	nic	C15	tomokv-1s	1.1	0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	38.7	65.6	101.7	39.5	74.0	499.7
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	38.7	63.7	97.7	39.5	67.0	475.4
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	38.4	63.1	97.7	39.1	66.3	499.7
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	38.7	61.2	87.6	39.5	67.0	439.1
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	38.4	61.2	87.6	39.1	67.0	443.4
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	40.3	69.0	110.1	41.1	78.5	514.8
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	39.9	68.3	110.1	40.7	79.3	530.4
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	48.2	148.4	239.3	49.2	152.9	916.9
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	47.7	148.4	239.3	48.7	152.9	907.8
+B-main	nic	C07	tomokv-1s	1.1	0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	41.9	104.8	159.1	42.4	110.1	452.4
+B-main	nic	C11	tomokv-1s	1.1	0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	363.4	504.7	640.8	367.1	530.4	1043.5
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	ALL	2.036						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	get	1.018	87.6	225.4	339.0	94.8	393.5	2114.9
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	set	1.018	87.6	225.4	339.0	94.8	393.5	2114.9
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	32.7	45.9	141.2	33.4	49.2	452.4
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	32.4	45.4	141.2	33.0	49.2	456.9
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=32	6	6	6.255	6.164	6.293	SERVER	ALL	6.255						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=32	6	6	6.255	6.164	6.293	SERVER	get	3.127	4976.6	10922.5	14007.4	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=32	6	6	6.255	6.164	6.293	SERVER	set	3.127	4976.6	10922.5	14007.4	0.0	0.0	0.0
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	40.7	60.0	73.2	42.4	62.4	421.9
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	39.5	58.2	71.1	39.9	59.4	417.7
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	29.3	39.1	45.4	29.9	40.7	349.2
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	29.0	38.7	45.4	29.9	40.7	352.7
+A-main	nic	C11	redis		0	1	0	pipeline=16,load=U90	0	5					ALL							
+A-main	nic	C20	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C20	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	105.8	146.9	184.7	106.9	151.4	714.9
+A-main	nic	C20	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	39.5	67.6	114.6	40.3	71.1	580.1
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=6	5	5	2.035	2.030	2.036	CLIENT/SERVER	ALL	2.035						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=6	5	5	2.035	2.030	2.036	CLIENT/SERVER	get	1.018	520.0	563.1	580.1	887914.2	3237051.5	8166526.3
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=6	5	5	2.035	2.030	2.036	CLIENT/SERVER	set	1.018	520.0	563.1	580.1	887914.2	3237051.5	8166526.3
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	137.1	313.0	434.7	146.9	489.8	1523.0
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	137.1	309.9	439.1	146.9	489.8	1538.2
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	67.6	124.1	520.0	69.0	129.1	1716.1
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	33.4	88.5	563.1	34.0	91.1	1733.3
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=32	6	6	1.376	1.333	1.407	SERVER	ALL	1.376						
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=32	6	6	1.376	1.333	1.407	SERVER	get	0.688	23853.8	24333.2	46232.2	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=32	6	6	1.376	1.333	1.407	SERVER	set	0.688	23853.8	24333.2	46232.2	0.0	0.0	0.0
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	34.4	44.1	100.7	35.1	45.9	541.1
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	34.0	44.1	98.7	34.7	45.9	541.1
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	37.2	55.4	74.0	38.0	62.4	452.4
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	37.6	55.4	74.7	38.4	63.1	452.4
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	39.9	3655.7	6707.7	40.7	22138.2	37887.5
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	39.9	3692.3	6707.7	40.7	22138.2	37887.5
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=4	6	6	4.254	3.867	4.353	SERVER	ALL	4.254						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=4	6	6	4.254	3.867	4.353	SERVER	get	2.127	949.4	1427.6	1750.7	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=4	6	6	4.254	3.867	4.353	SERVER	set	2.127	949.4	1427.6	1742.0	0.0	0.0	0.0
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	101.7	190.3	261.7	102.7	196.1	707.9
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	38.4	113.5	175.8	39.1	116.9	514.8
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	34.4	44.1	105.8	35.1	45.4	666.8
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	34.4	44.1	104.8	35.1	45.4	687.0
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	35.1	52.7	329.0	36.1	55.4	1493.0
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	33.4	51.2	313.0	34.0	52.7	1507.9
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	63.1	91.1	115.7	64.3	93.9	439.1
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	29.0	38.4	46.3	29.6	39.1	413.6
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=32	6	6	6.835	6.784	6.950	SERVER	ALL	6.835						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=32	6	6	6.835	6.784	6.950	SERVER	get	3.417	4595.8	9222.8	11366.0	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0.5,pipeline=32	6	6	6.835	6.784	6.950	SERVER	set	3.417	4595.8	9222.8	11366.0	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=4	6	6	4.444	4.183	4.506	SERVER	ALL	4.444						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=4	6	6	4.444	4.183	4.506	SERVER	get	2.222	898.8	1344.9	1632.8	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=4	6	6	4.444	4.183	4.506	SERVER	set	2.222	898.8	1344.9	1632.8	0.0	0.0	0.0
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	954.1	2200.8	3212.1	963.6	2245.0	3342.6
+A-main	nic	C21	dragonfly		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	41.1	1141.2	2032.4	41.9	1175.8	2245.0
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	39.9	72.5	107.9	40.3	74.7	574.4
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	39.9	72.5	109.0	40.7	74.7	574.4
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	41.1	89.4	208.2	41.9	91.1	789.7
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	41.1	88.5	208.2	41.9	91.1	797.6
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	38.0	47.7	55.4	38.7	48.7	421.9
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	38.4	47.7	56.0	38.7	48.7	405.5
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	29.3	38.7	45.4	29.9	39.5	356.3
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	29.3	38.4	45.4	29.9	39.5	363.4
+A-main	nic	C18	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C18	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	32.4	46.8	352.7	33.0	48.2	1632.8
+A-main	nic	C19	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C19	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	111.2	138.4	175.8	113.5	141.2	707.9
+A-main	nic	C19	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	37.2	52.7	79.3	37.6	54.3	552.0
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	32.1	46.8	289.1	33.7	49.2	1584.8
+A-main	nic	C21	redis		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	32.4	46.8	244.1	33.0	48.2	1538.2
+A-main	nic	C22	garnet		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	ALL	0.897						
+A-main	nic	C22	garnet		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	get	0.449	269.6	56973.4	151065.9	1348555.1	5167186.9	5485073.0
+A-main	nic	C22	garnet		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	set	0.449	269.6	56973.4	151065.9	1348555.1	5167186.9	5485073.0
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	39.1	80.1	188.5	39.9	92.1	480.2
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	294.9	509.7	673.5	294.9	520.0	926.0
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	99.7	172.3	234.6	101.7	179.3	707.9
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	38.0	103.7	157.6	38.7	107.9	509.7
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	103.7	194.2	264.3	104.8	200.0	774.2
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	41.1	119.2	181.1	41.5	121.6	552.0
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=4	6	6	7.533	7.304	7.589	SERVER	ALL	7.533						
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=4	6	6	7.533	7.304	7.589	SERVER	get	3.766	538.4	571.6	591.9	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=4	6	6	7.533	7.304	7.589	SERVER	set	3.766	538.4	571.6	588.9	0.0	0.0	0.0
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	37.2	50.2	62.4	37.6	54.3	470.7
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	37.2	50.7	62.4	38.0	54.9	443.4
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=6	0	5					ALL							
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	38.4	52.7	19068.7	39.1	56.0	19068.7
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	466.1	628.2	21701.9	470.7	640.8	21701.9
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	38.0	116.9	254.0	38.7	130.4	557.5
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	297.8	622.0	872.4	300.8	640.8	1107.7
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	40.3	119.2	256.5	41.1	133.0	597.7
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	300.8	640.8	916.9	303.8	660.2	1199.4
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=6	0	5					ALL							
+A-main	nic	C11	redis		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+A-main	nic	C11	redis		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	1933.8	67473.8	102478.5	1953.1	67473.8	102478.5
+A-main	nic	C11	redis		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	2157.4	37140.9	56973.4	2179.0	41437.0	86530.6
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	102.7	177.5	239.3	104.8	182.9	700.8
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	40.7	107.9	162.3	41.5	112.3	475.4
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	82.5	241.7	359.8	83.3	246.5	1075.1
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	83.3	244.1	359.8	84.2	249.0	1064.4
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	40.3	51.2	60.0	40.7	53.3	426.1
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	40.3	51.7	60.0	40.7	53.8	421.9
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	40.3	51.7	62.4	40.7	52.7	401.4
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	40.3	52.2	61.8	41.1	53.3	421.9
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	38.4	3729.2	6575.6	38.7	22359.5	39035.5
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	38.4	3729.2	6575.6	38.7	22583.1	39035.5
+A-main	nic	C19	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C19	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	31.4	40.7	48.2	33.0	42.8	63.7
+A-main	nic	C19	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	28.2	36.5	43.6	28.7	37.6	413.6
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	38.0	47.3	54.3	38.7	49.2	405.5
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	38.0	47.3	54.9	38.7	49.2	434.7
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	49.2	66.3	91.1	50.7	69.0	385.8
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	261.7	374.4	426.1	264.3	378.2	736.6
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=32	6	6	1.356	1.350	1.364	SERVER	ALL	1.356						
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=32	6	6	1.356	1.350	1.364	SERVER	get	0.678	24212.2	24698.8	47630.7	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=32	6	6	1.356	1.350	1.364	SERVER	set	0.678	24212.2	24698.8	47630.7	0.0	0.0	0.0
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	ALL	3.563						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	get	1.782	3880.6	8602.2	10707.3	5552.3	17435.3	33623.2
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	set	1.782	3880.6	8602.2	10707.3	5552.3	17435.3	33290.3
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	41.5	509.7	1164.2	42.8	541.1	1420.5
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	489.8	926.0	1600.7	489.8	954.1	1876.9
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=4	6	6	1.575	1.556	1.600	SERVER	ALL	1.575						
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=4	6	6	1.575	1.556	1.600	SERVER	get	0.788	2580.6	2822.4	3900.0	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=0.5,pipeline=4	6	6	1.575	1.556	1.600	SERVER	set	0.788	2580.6	2822.4	3900.0	0.0	0.0	0.0
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	29.3	38.4	44.5	29.9	40.7	434.7
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	29.0	38.0	44.5	29.9	40.3	421.9
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	31.4	45.0	53.8	32.1	53.3	466.1
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	31.1	45.0	53.3	32.1	53.8	466.1
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	ALL	0.058						
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	get	0.029	29.9	41.9	48.2	30.8	43.2	332.3
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=0	5	5	0.058	0.058	0.058	SERVER	set	0.029	29.9	41.9	48.2	30.5	43.2	370.7
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=4	6	6	4.747	4.583	4.802	SERVER	ALL	4.747						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=4	6	6	4.747	4.583	4.802	SERVER	get	2.374	859.4	1292.4	1515.4	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=4	6	6	4.747	4.583	4.802	SERVER	set	2.374	859.4	1286.0	1515.4	0.0	0.0	0.0
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	983.0	2383.2	3409.8	992.8	2407.0	3513.1
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=1048576,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	38.7	1260.6	2245.0	39.5	1298.8	2383.2
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=4	6	6	3.973	3.710	4.076	SERVER	ALL	3.973						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=4	6	6	3.973	3.710	4.076	SERVER	get	1.987	1002.8	1649.2	2083.6	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=0,pipeline=4	6	6	3.973	3.710	4.076	SERVER	set	1.987	1002.8	1649.2	2083.6	0.0	0.0	0.0
+A-main	nic	C18	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C18	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	39.5	58.2	71.1	39.9	59.4	434.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	39.9	62.4	80.9	40.7	69.0	470.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	40.3	62.4	80.9	40.7	69.7	475.4
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	34.7	48.7	141.2	36.1	52.7	434.7
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	33.0	46.8	137.1	33.7	50.2	452.4
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	34.7	49.2	190.3	36.1	51.7	1235.8
+A-main	nic	C15	redis		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	33.0	47.7	190.3	33.7	49.2	1235.8
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=32	6	6	17.086	17.084	17.087	CLIENT	ALL	17.086						
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=32	6	6	17.086	17.084	17.087	CLIENT	get	8.543	1699.1	5666.4	9947.3	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=32	6	6	17.086	17.084	17.087	CLIENT	set	8.543	1699.1	5666.4	9947.3	0.0	0.0	0.0
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	38.4	74.7	162.3	39.5	83.3	552.0
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	38.4	74.7	162.3	39.1	84.2	557.5
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	41.5	84.2	190.3	42.4	93.9	499.7
+A-main	nic	C11	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	297.8	520.0	673.5	300.8	530.4	1022.9
+A-main	nic	C19	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C19	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	35.4	50.7	525.2	37.2	53.3	1699.1
+A-main	nic	C19	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	32.4	47.3	461.5	33.0	48.7	1649.2
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	39.1	66.3	99.7	39.9	77.0	557.5
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	39.1	66.3	99.7	40.3	78.5	574.4
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	ALL	0.194						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	get	0.097	39.5	56.5	68.3	40.3	60.0	461.5
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=2	5	5	0.194	0.194	0.194	SERVER	set	0.097	39.5	56.5	68.3	40.3	60.6	447.9
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	38.4	54.9	72.5	39.9	57.1	393.5
+A-main	nic	C21	dragonfly-classic		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	37.2	52.2	70.4	37.6	53.8	430.4
+A-main	nic	C20	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C20	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	34.7	49.7	254.0	36.1	52.2	1600.7
+A-main	nic	C20	redis		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	32.7	47.3	309.9	33.4	48.7	1584.8
+A-main	nic	C18	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C18	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	29.0	38.4	46.3	29.6	39.5	393.5
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=32	6	6	7.138	6.981	7.240	SERVER	ALL	7.138						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=32	6	6	7.138	6.981	7.240	SERVER	get	3.569	4394.6	8775.1	10814.4	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0.5,pipeline=32	6	6	7.138	6.981	7.240	SERVER	set	3.569	4394.6	8775.1	10814.4	0.0	0.0	0.0
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	29.3	38.7	46.8	30.8	40.7	409.5
+A-main	nic	C21	garnet		0	1	0	bitmap_bytes=4096,pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	29.0	38.4	45.4	29.9	39.1	401.4
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	ALL	0.060						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	get	0.030	30.5	42.4	49.2	31.4	44.1	382.0
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=0	5	5	0.060	0.060	0.060	SERVER	set	0.030	30.5	42.4	49.2	31.1	44.1	356.3
+A-main	nic	C22	garnet		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+A-main	nic	C22	garnet		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	28.7	3804.2	11594.5	29.3	27555.7	50060.4
+A-main	nic	C22	garnet		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	28.5	3766.5	11594.5	29.0	27555.7	50060.4
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	39.5	653.7	1338.2	40.3	673.5	1553.6
+A-main	nic	C11	redis		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	475.4	1075.1	1785.8	475.4	1096.7	2073.3
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=32	6	6	7.882	7.750	8.017	SERVER	ALL	7.882						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=32	6	6	7.882	7.750	8.017	SERVER	get	3.941	3958.6	7710.4	9502.2	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=32	6	6	7.882	7.750	8.017	SERVER	set	3.941	3958.6	7710.4	9502.2	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=4	6	6	4.197	4.123	4.227	SERVER	ALL	4.197						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=4	6	6	4.197	4.123	4.227	SERVER	get	2.098	944.6	1508.0	1886.3	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=4	6	6	4.197	4.123	4.227	SERVER	set	2.098	944.6	1508.0	1886.3	0.0	0.0	0.0
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	28.7	37.6	46.8	29.3	38.7	409.5
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	28.5	37.6	46.8	29.0	38.7	434.7
+A-main	nic	C20	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C20	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	102.7	142.6	179.3	104.8	148.4	693.9
+A-main	nic	C20	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	37.2	61.8	110.1	37.6	65.6	417.7
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	ALL	0.168						
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	bitcount	0.017	32.1	42.4	49.7	33.7	45.4	352.7
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U50	5	5	0.168	0.168	0.168	SERVER	get	0.151	29.6	38.7	45.4	30.2	41.1	397.5
+A-main	nic	C18	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C18	dragonfly-classic		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	36.9	51.7	65.6	37.6	53.3	389.6
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	38.0	49.7	58.8	38.7	52.2	434.7
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	38.0	50.2	59.4	38.7	52.2	421.9
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	39.5	65.6	80.9	40.7	80.1	805.6
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	39.5	65.0	80.9	40.7	80.9	797.6
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	33.0	50.2	202.0	33.7	51.2	1286.0
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	32.7	49.7	202.0	33.4	51.2	1273.2
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	44.1	57.1	106.9	45.0	61.2	509.7
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	264.3	385.8	461.5	267.0	393.5	944.6
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	44.1	84.2	122.9	44.5	85.9	622.0
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	44.1	84.2	122.9	45.0	86.7	597.7
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=32	6	6	17.068	17.064	17.087	CLIENT	ALL	17.068						
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=32	6	6	17.068	17.064	17.087	CLIENT	get	8.534	1699.1	5663.9	9648.1	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=1,pipeline=32	6	6	17.068	17.064	17.087	CLIENT	set	8.534	1699.1	5663.9	9648.1	0.0	0.0	0.0
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	41.1	57.1	19842.9	42.4	60.0	19842.9
+A-main	nic	C11	garnet		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	470.7	640.8	22138.2	475.4	653.7	22138.2
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	104.8	212.4	289.1	106.9	221.0	813.7
+A-main	nic	C15	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	41.5	131.7	204.1	42.4	142.6	603.7
+A-main	nic	C22	redis		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.231	0.229	0.674	CLIENT	ALL	0.231						
+A-main	nic	C22	redis		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.231	0.229	0.674	CLIENT	get	0.115	9790.1	10601.3	19842.9	2401642.7	9866053.5	9964714.1
+A-main	nic	C22	redis		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.231	0.229	0.674	CLIENT	set	0.115	9790.1	10601.3	19842.9	2401642.7	9866053.5	9964714.1
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=32	6	6	1.415	1.400	1.440	SERVER	ALL	1.415						
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=32	6	6	1.415	1.400	1.440	SERVER	get	0.707	23037.0	24092.3	45094.6	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=32	6	6	1.415	1.400	1.440	SERVER	set	0.707	23037.0	24092.3	45094.6	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=4	6	6	7.319	6.928	7.352	SERVER	ALL	7.319						
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=4	6	6	7.319	6.928	7.352	SERVER	get	3.660	554.7	580.1	600.7	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=0.5,pipeline=4	6	6	7.319	6.928	7.352	SERVER	set	3.660	554.7	580.1	600.7	0.0	0.0	0.0
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	53.3	114.6	162.3	55.4	135.7	789.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	53.8	114.6	162.3	56.0	135.7	781.9
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	37.6	49.2	60.0	38.0	50.2	430.4
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	37.6	49.2	60.0	38.0	50.7	439.1
+A-main	nic	C20	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C20	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.002	31.7	41.1	48.7	33.4	43.2	647.2
+A-main	nic	C20	garnet		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.229	29.3	38.0	45.4	29.9	39.1	452.4
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	60.0	154.4	236.9	61.2	159.1	954.1
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	60.6	156.0	236.9	61.2	159.1	954.1
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=4	6	6	1.635	1.565	1.674	SERVER	ALL	1.635						
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=4	6	6	1.635	1.565	1.674	SERVER	get	0.817	2492.3	2725.8	3621.1	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=1,pipeline=4	6	6	1.635	1.565	1.674	SERVER	set	0.817	2492.3	2725.8	3621.1	0.0	0.0	0.0
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	103.7	212.4	289.1	105.8	221.0	797.6
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	40.3	129.1	200.0	41.1	139.8	634.5
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	31.4	41.1	48.2	32.7	43.2	430.4
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	29.0	37.6	44.5	29.6	38.7	417.7
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=4	6	6	7.171	7.124	7.230	SERVER	ALL	7.171						
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=4	6	6	7.171	7.124	7.230	SERVER	get	3.586	568.7	594.7	612.8	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=4	6	6	7.171	7.124	7.230	SERVER	set	3.586	568.7	594.7	612.8	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=32	6	6	7.622	7.517	7.691	SERVER	ALL	7.622						
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=32	6	6	7.622	7.517	7.691	SERVER	get	3.811	4078.6	8225.6	10036.9	0.0	0.0	0.0
+A-main	nic	C17	dragonfly		0	1	0	pair_density=1,pipeline=32	6	6	7.622	7.517	7.691	SERVER	set	3.811	4078.6	8225.6	10036.9	0.0	0.0	0.0
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=6	0	5					ALL							
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	ALL	0.686						
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	get	0.343	32.4	47.7	67.0	33.0	49.2	591.8
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=3	5	5	0.686	0.686	0.686	SERVER	set	0.343	32.1	47.7	66.3	32.7	48.7	591.8
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	33.4	51.7	148.4	34.0	57.1	666.8
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	33.0	51.7	148.4	34.0	57.7	647.2
+A-main	nic	C19	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C19	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	bitcount	0.000	118.1	149.9	181.1	119.2	152.9	813.7
+A-main	nic	C19	dragonfly		0	1	0	pipeline=16,load=LONGFAMILY	3	3	0.231	0.231	0.231	SERVER	get	0.231	41.5	63.7	86.7	41.9	65.0	489.8
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=4	6	6	4.943	4.856	5.011	SERVER	ALL	4.943						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=4	6	6	4.943	4.856	5.011	SERVER	get	2.472	817.7	1199.4	1392.6	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=1,pipeline=4	6	6	4.943	4.856	5.011	SERVER	set	2.472	813.7	1199.4	1392.6	0.0	0.0	0.0
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	100.7	175.8	236.9	101.7	179.3	766.5
+A-main	nic	C15	dragonfly-classic		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	38.4	105.8	160.7	38.7	107.9	509.7
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=32	6	6	17.140	17.126	17.159	CLIENT	ALL	17.140						
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=32	6	6	17.140	17.126	17.159	CLIENT	get	8.570	1821.7	3478.3	4760.2	0.0	0.0	0.0
+A-main	nic	C17	garnet		0	1	0	pair_density=0,pipeline=32	6	6	17.140	17.126	17.159	CLIENT	set	8.570	1821.7	3478.3	4760.2	0.0	0.0	0.0
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	35.4	55.4	154.4	36.9	60.6	609.7
+A-main	nic	C15	redis		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	33.7	53.8	152.9	34.4	58.2	585.9
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=5	0	5					ALL							
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	ALL	0.897						
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	get	0.449	2937.0	8266.6	10496.4	1105200.9	3795697.4	4069501.4
+A-main	nic	C22	dragonfly		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	set	0.449	2937.0	8266.6	10496.4	1105200.9	3795697.4	4069501.4
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	ALL	0.231						
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	bitcount	0.023	31.4	41.5	49.2	32.7	43.6	389.6
+A-main	nic	C15	garnet		0	1	0	pipeline=16,load=U90	5	5	0.231	0.231	0.231	SERVER	get	0.208	29.0	38.0	44.5	29.6	38.7	382.0
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=6	0	5					ALL							
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	ALL	0.055						
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	get	0.050	30.5	1584.8	5893.8	31.1	1750.6	5893.8
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U90	5	5	0.055	0.055	0.055	SERVER	scan	0.006	475.4	2580.6	6641.3	475.4	2794.4	6707.7
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	ALL	0.350						
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	get	0.175	28.7	38.4	45.0	29.3	42.4	452.4
+A-main	nic	C07	garnet		0	1	0	pipeline=1,grid_index=3	5	5	0.350	0.350	0.350	SERVER	set	0.175	28.5	38.0	45.0	29.3	42.4	434.7
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	ALL	0.004						
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	get	0.004	46.8	61.8	85.9	48.2	65.0	356.3
+A-main	nic	C11	dragonfly-classic		0	1	0	pipeline=1,load=U50	5	5	0.004	0.004	0.004	SERVER	scan	0.000	259.1	370.7	426.1	261.7	374.4	821.8
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	39.5	52.7	62.4	40.3	56.0	439.1
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	39.9	53.8	62.4	40.3	56.0	405.5
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	ALL	3.563						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	get	1.782	3478.3	7336.2	9131.4	4244.2	2195917.5	3989316.1
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=5	5	5	3.563	3.563	3.563	CLIENT	set	1.782	3478.3	7336.2	9131.4	4244.2	2195917.5	3989316.1
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	ALL	0.897						
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	get	0.449	2996.0	7558.5	9597.2	1062076.4	3795697.4	4029209.3
+A-main	nic	C22	dragonfly-classic		0	1	0	pulse_s=1,pipeline=16,load=PULSES	3	3	0.897	0.897	0.897	SERVER	set	0.449	2996.0	7558.5	9597.2	1062076.4	3795697.4	4029209.3
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	ALL	0.108						
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	get	0.054	33.0	44.1	101.7	34.0	46.3	385.8
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=1	5	5	0.108	0.108	0.108	SERVER	set	0.054	33.0	43.6	102.7	33.7	45.9	356.3
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	7865.4	14721.9	15472.9	10707.3	16424.8	20444.2
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	7865.4	14721.9	15472.9	10707.3	16424.8	20444.2
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	ALL	1.132						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	get	0.566	45.9	92.1	138.4	47.3	110.1	797.6
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=1,grid_index=5	5	5	1.132	1.132	1.132	SERVER	set	0.566	46.3	93.0	139.8	47.7	111.2	789.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	39.9	61.8	78.5	40.3	63.1	452.4
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	39.9	61.8	78.5	40.3	63.7	452.4
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=32	6	6	6.434	6.279	6.562	SERVER	ALL	6.434						
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=32	6	6	6.434	6.279	6.562	SERVER	get	3.217	4854.4	10444.4	13528.2	0.0	0.0	0.0
+A-main	nic	C17	dragonfly-classic		0	1	0	pair_density=0,pipeline=32	6	6	6.434	6.279	6.562	SERVER	set	3.217	4854.4	10444.4	13528.2	0.0	0.0	0.0
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	39.9	55.4	66.3	40.3	56.5	434.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	39.9	55.4	66.3	40.3	57.1	434.7
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=6	0	5					ALL							
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=5	0	5					ALL							
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	ALL	1.564						
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	get	0.782	68.3	653.7	1803.7	69.7	693.9	2245.0
+A-main	nic	C07	garnet		0	1	0	pipeline=16,grid_index=4	5	5	1.564	1.564	1.564	SERVER	set	0.782	68.3	653.7	1803.7	69.0	693.9	2245.0
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	ALL	0.174						
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	bitcount	0.017	102.7	177.5	239.3	104.8	182.9	774.2
+A-main	nic	C15	dragonfly		0	1	0	pipeline=16,load=U50	5	5	0.174	0.174	0.174	SERVER	get	0.157	40.7	110.1	165.6	41.5	112.3	541.1
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=4	6	6	1.477	1.428	1.518	SERVER	ALL	1.477						
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=4	6	6	1.477	1.428	1.518	SERVER	get	0.738	2766.8	2996.0	4202.4	0.0	0.0	0.0
+A-main	nic	C17	redis		0	1	0	pair_density=0,pipeline=4	6	6	1.477	1.428	1.518	SERVER	set	0.738	2766.8	2996.0	4202.4	0.0	0.0	0.0
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=7	0	5					ALL							
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	ALL	0.303						
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	bitcount	0.030	31.7	41.9	49.7	33.0	46.3	430.4
+A-main	nic	C15	garnet		0	1	0	pipeline=1,load=U90	5	5	0.303	0.303	0.303	SERVER	get	0.272	29.0	38.4	45.0	29.9	41.9	466.1
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	ALL	0.007						
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	get	0.006	46.3	61.8	116.9	47.3	65.6	687.0
+A-main	nic	C11	dragonfly		0	1	0	pipeline=1,load=U90	5	5	0.007	0.007	0.007	SERVER	scan	0.001	269.6	393.5	466.1	272.3	397.5	863.7
+A-main	nic	C22	redis		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	ALL	0.296						
+A-main	nic	C22	redis		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	get	0.148	32.1	9597.2	10289.5	32.7	61694.0	101463.9
+A-main	nic	C22	redis		0	1	0	pulse_s=0.01,pipeline=16,load=PULSES	3	3	0.296	0.296	0.296	SERVER	set	0.148	31.7	9597.2	10289.5	32.4	61694.0	101463.9
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	ALL	0.031						
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	get	0.028	31.7	3998.2	14721.9	32.4	3998.2	14721.9
+A-main	nic	C11	garnet		0	1	0	pipeline=16,load=U50	5	5	0.031	0.031	0.031	SERVER	scan	0.003	470.7	4830.3	15941.8	470.7	5178.7	15941.8
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	ALL	0.301						
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	get	0.151	37.2	55.4	73.2	38.0	56.5	499.7
+A-main	nic	C07	dragonfly-classic		0	1	0	pipeline=16,grid_index=2	5	5	0.301	0.301	0.301	SERVER	set	0.151	37.6	55.4	73.2	38.0	57.1	504.7
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	ALL	0.132						
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	get	0.066	33.0	44.5	119.2	33.7	45.4	568.7
+A-main	nic	C07	redis		0	1	0	pipeline=16,grid_index=1	5	5	0.132	0.132	0.132	SERVER	set	0.066	32.7	44.1	119.2	33.4	45.4	653.7
+A-main	nic	C07	redis		0	1	0	pipeline=1,grid_index=7	0	5					ALL							
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	ALL	0.629						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	get	0.315	43.2	77.0	110.1	44.1	88.5	615.8
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=4	5	5	0.629	0.629	0.629	SERVER	set	0.314	43.2	77.0	110.1	44.1	89.4	603.7
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	ALL	2.036						
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	get	1.018	163.9	489.8	634.5	198.1	2094.0	8688.2
+A-main	nic	C07	dragonfly		0	1	0	pipeline=1,grid_index=6	5	5	2.036	2.036	2.036	SERVER	set	1.018	165.6	489.8	640.8	198.1	2094.0	8688.2

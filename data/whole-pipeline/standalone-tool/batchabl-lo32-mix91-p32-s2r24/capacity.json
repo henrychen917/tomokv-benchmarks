@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "s2r24": {
+      "plain": {
+        "engine": "tomokv-2s",
+        "labels": [
+          "SERVER",
+          "SERVER",
+          "SERVER"
+        ],
+        "max": 14218952.85,
+        "median": 14181334.799999999,
+        "min": 14180783.1,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep3/record.json"
+        ],
+        "spread": 38169.75,
+        "values": [
+          14218952.85,
+          14180783.1,
+          14181334.799999999
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-2s",
+    "labels": [
+      "SERVER",
+      "SERVER",
+      "SERVER"
+    ],
+    "max": 14218952.85,
+    "median": 14181334.799999999,
+    "min": 14180783.1,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-lo32-mix91-p32-s2r24/capacity-pplain-u100-as2r24-rep3/record.json"
+    ],
+    "spread": 38169.75,
+    "values": [
+      14218952.85,
+      14180783.1,
+      14181334.799999999
+    ]
+  }
+}

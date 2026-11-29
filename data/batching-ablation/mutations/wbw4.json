@@ -1,0 +1,15 @@
+{
+ "what": "write-back width 4: one write-back service of a connection retires and sends at most 4 finished replies (released: every finished reply at the head); the connection is served again on the next pass",
+ "edits": [
+  {
+   "file": "src/net/rob.h",
+   "old": "        while (f != d) {\n            Op& op = *slot(static_cast<uint32_t>(f) & kMask, false);\n            if (op.state.load(std::memory_order_acquire) != OpState::Done) break;\n            sink(op);  // the acquire above orders the reply bytes",
+   "new": "        while (f != d && n < 4u) {  // batching-ablation build: write-back width 4\n            Op& op = *slot(static_cast<uint32_t>(f) & kMask, false);\n            if (op.state.load(std::memory_order_acquire) != OpState::Done) break;\n            sink(op);  // the acquire above orders the reply bytes"
+  },
+  {
+   "file": "src/core/wb_rule.h",
+   "old": "            if constexpr (kEp)\n                if (loop.wb_.take_send_failure()) loop.epoll_close_now(c);\n        }\n        work += served;\n        return work;",
+   "new": "            if constexpr (kEp)\n                if (loop.wb_.take_send_failure()) loop.epoll_close_now(c);\n            // batching-ablation build (write-back width): the capped drain can leave finished replies at\n            // the head, and a served connection has left the FIFO; queue it again for the next pass.\n            if (!c->dead() && !c->serve_pending()) {\n                auto& ablation_rob = c->rob();\n                if (ablation_rob.in_flight() != 0 &&\n                    ablation_rob.at(ablation_rob.flush_id()).state.load(std::memory_order_acquire) ==\n                        OpState::Done) {\n                    c->set_serve_pending(true);\n                    loop.pending_serve_.push_back(c);\n                }\n            }\n        }\n        work += served;\n        return work;"
+  }
+ ]
+}

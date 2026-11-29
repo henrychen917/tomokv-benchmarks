@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "epoll": {
+      "plain": {
+        "engine": "tomokv-1s",
+        "labels": [
+          "LINE",
+          "LINE",
+          "LINE"
+        ],
+        "max": 10891319.2,
+        "median": 10890636,
+        "min": 10889514,
+        "records": [
+          "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep1/record.json",
+          "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep2/record.json",
+          "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep3/record.json"
+        ],
+        "spread": 1805.199999999255,
+        "values": [
+          10890636,
+          10891319.2,
+          10889514
+        ]
+      }
+    }
+  },
+  "plain": {
+    "engine": "tomokv-1s",
+    "labels": [
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "max": 10891319.2,
+    "median": 10890636,
+    "min": 10889514,
+    "records": [
+      "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep1/record.json",
+      "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep2/record.json",
+      "cx-bench17/build/bench17/batchabl-c32-get-p8-epoll/capacity-pplain-u100-aepoll-rep3/record.json"
+    ],
+    "spread": 1805.199999999255,
+    "values": [
+      10890636,
+      10891319.2,
+      10889514
+    ]
+  }
+}
