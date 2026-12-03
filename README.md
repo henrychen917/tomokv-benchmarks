@@ -1,0 +1,20 @@
+# TomoKV 1.1.6 throughput grid
+
+Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and classic connection loop) and Redis 8.10.3 on one AMD EPYC 9754 (128 cores, 16 eight-core L3 domains). This branch holds only this grid.
+
+## Method
+
+- Server on cores 0 to N-1 (8, 16, 32, 48, 64); load generator on the other 64 cores and their SMT siblings: one memtier_benchmark 2.5.1 process with up to 128 threads.
+- Closed loop, 1,024 connections, 4,194,304 keys, 256-byte values, uniform keys, 100% GET hits; 5 s warm-up, 15 s measured; three repeats per cell, run as three full passes.
+- Network runs cross a 25 Gbit/s link between network namespaces on the same host. A run is LINE when the busier direction of the server NIC reaches 22.5 Gbit/s over the measured interval; LINE cells were run again on loopback.
+- TomoKV runs fused mode (thread-mode 1s) with write-back policy 2, NIC-core placement, atomics on, reordering off; ReadLocal off or on; network engine io_uring or epoll. Competitors boot exactly as in the November 2026 paper campaign. November campaign cells are reused for the competitors at 32 cores (not in this branch).
+- Latency columns are memtier closed-loop latency from send, in microseconds, per class (total, GET, SET). histograms/ holds the HDR histograms of the measured phase.
+- Profiled runs (profiles/) are explanation, never throughput results.
+
+## Completion
+
+| Plan | Runs | Status ok | LINE |
+| --- | --- | --- | --- |
+| grid-r1 | 676 | 663 | 127 |
+
+Exported 2026-12-04 04:14 CST.
