@@ -1,0 +1,136 @@
+# LINE reruns from /home/user/Projects/v11-wave/paper3/quickab/runs/grid-r3
+# Reuse original runner CLI settings (durations, keyspace, clients, generators, etc.).
+name	binary	mode	server_cpus	pattern	mix	pipeline	connections	rate	flags	nic
+gr-n16p8c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n16p16c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n16p16c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n16p16c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n16p16c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n16p32c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n16p32c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n16p32c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p4c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p4c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p4c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p4c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p4c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p4c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p4c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p8c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p8c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p8c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p8c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p8c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p8c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p8c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p8c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p16c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p16c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p16c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p16c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p16c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p16c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p32c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p32c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p32c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p32c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p32c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p4c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p4c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p4c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p4c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p4c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p4c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p4c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p4c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p4c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p8c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p8c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p8c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p8c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p8c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p8c1024xs-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	set	8	1024	-	-	-
+gr-n64p8c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p8c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p8c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p8c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	9:1	8	1024	-	-	-
+gr-n64p8c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p8c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p16c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p16c1024xg-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	get	16	1024	-	-	-
+gr-n64p16c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p16c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p16c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p16c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p16c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p16c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p16c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	9:1	16	1024	-	-	-
+gr-n64p16c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p16c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p32c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p32c1024xg-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	get	32	1024	-	-	-
+gr-n64p32c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p32c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n64p32c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p32c1024xs-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	set	32	1024	-	-	-
+gr-n64p32c1024xs-dragonfly-3-loop	engine:dragonfly:/home/user/Projects/competitors-dl/dragonfly-v2.1/x/dragonfly-x86_64	loop	0-63	closed	set	32	1024	-	-	-
+gr-n64p32c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p32c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n64p32c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n64p32c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-63	closed	9:1	32	1024	-	-	-
+gr-n64p32c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n64p32c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-63	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p4c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p4c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p4c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p4c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p4c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p4c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p4c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p4c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p8c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p8c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p8c1024xg-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	get	8	1024	-	-	-
+gr-n48p8c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p8c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p8c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p8c1024xs-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	set	8	1024	-	-	-
+gr-n48p8c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p8c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p8c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p8c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	9:1	8	1024	-	-	-
+gr-n48p8c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p16c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p16c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p16c1024xg-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	get	16	1024	-	-	-
+gr-n48p16c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p16c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p16c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p16c1024xs-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	set	16	1024	-	-	-
+gr-n48p16c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p16c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p16c1024x11-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	1:1	16	1024	-	-	-
+gr-n48p16c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p16c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p16c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	9:1	16	1024	-	-	-
+gr-n48p16c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p16c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p32c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p32c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p32c1024xg-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	get	32	1024	-	-	-
+gr-n48p32c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p32c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	get	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n48p32c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p32c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	set	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p32c1024x11-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	1:1	32	1024	-	-	-
+gr-n48p32c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n48p32c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n48p32c1024x91-garnet-3-loop	engine:garnet:/home/user/Projects/competitors-dl/garnet-v2.2.8/x/net10.0/GarnetServer	loop	0-47	closed	9:1	32	1024	-	-	-
+gr-n48p32c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n48p32c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-47	closed	9:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
