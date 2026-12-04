@@ -1,0 +1,33 @@
+# fixed 1,024-outstanding budget repeat 1: 16 cores, 1:1, network
+bu-n16p1c1024x11-tkur0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+bu-n16p1c1024x11-tkur1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+bu-n16p1c1024x11-tkep0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+bu-n16p1c1024x11-tkep1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+bu-n16p1c1024x11-garnet-1	engine:garnet	net	0-15	closed	1:1	1	1024	-	-	-
+bu-n16p1c1024x11-dragonfly-1	engine:dragonfly	net	0-15	closed	1:1	1	1024	-	-	-
+bu-n16p1c1024x11-dragonfly-classic-1	engine:dragonfly-classic	net	0-15	closed	1:1	1	1024	-	-	-
+bu-n16p1c1024x11-redis-1	engine:redis	net	0-15	closed	1:1	1	1024	-	-	-
+bu-n16p4c256x11-tkur0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	4	256	-	--wb-policy 2 --wb-small-pipe 64	-
+bu-n16p4c256x11-tkur1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	4	256	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+bu-n16p4c256x11-tkep0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	4	256	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+bu-n16p4c256x11-tkep1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	4	256	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+bu-n16p4c256x11-garnet-1	engine:garnet	net	0-15	closed	1:1	4	256	-	-	-
+bu-n16p4c256x11-dragonfly-1	engine:dragonfly	net	0-15	closed	1:1	4	256	-	-	-
+bu-n16p4c256x11-dragonfly-classic-1	engine:dragonfly-classic	net	0-15	closed	1:1	4	256	-	-	-
+bu-n16p4c256x11-redis-1	engine:redis	net	0-15	closed	1:1	4	256	-	-	-
+bu-n16p16c64x11-tkur0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	16	64	-	--wb-policy 2 --wb-small-pipe 64	-
+bu-n16p16c64x11-tkur1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	16	64	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+bu-n16p16c64x11-tkep0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	16	64	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+bu-n16p16c64x11-tkep1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	16	64	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+bu-n16p16c64x11-garnet-1	engine:garnet	net	0-15	closed	1:1	16	64	-	-	-
+bu-n16p16c64x11-dragonfly-1	engine:dragonfly	net	0-15	closed	1:1	16	64	-	-	-
+bu-n16p16c64x11-dragonfly-classic-1	engine:dragonfly-classic	net	0-15	closed	1:1	16	64	-	-	-
+bu-n16p16c64x11-redis-1	engine:redis	net	0-15	closed	1:1	16	64	-	-	-
+bu-n16p32c32x11-tkur0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	32	32	-	--wb-policy 2 --wb-small-pipe 64	-
+bu-n16p32c32x11-tkur1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	32	32	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+bu-n16p32c32x11-tkep0-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	32	32	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+bu-n16p32c32x11-tkep1-1	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	net	0-15	closed	1:1	32	32	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+bu-n16p32c32x11-garnet-1	engine:garnet	net	0-15	closed	1:1	32	32	-	-	-
+bu-n16p32c32x11-dragonfly-1	engine:dragonfly	net	0-15	closed	1:1	32	32	-	-	-
+bu-n16p32c32x11-dragonfly-classic-1	engine:dragonfly-classic	net	0-15	closed	1:1	32	32	-	-	-
+bu-n16p32c32x11-redis-1	engine:redis	net	0-15	closed	1:1	32	32	-	-	-
