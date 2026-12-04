@@ -16,5 +16,6 @@ Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and cl
 | Plan | Runs | Status ok | LINE |
 | --- | --- | --- | --- |
 | grid-r1 | 676 | 663 | 127 |
+| grid-r2 | 674 | 659 | 124 |
 
-Exported 2026-12-04 04:14 CST.
+Exported 2026-12-04 09:03 CST.
