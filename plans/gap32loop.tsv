@@ -1,0 +1,142 @@
+# 32-core loopback gap fill (mainline 4 Dec): every server lacking a 32-core loopback cell, 3 repeats
+gr-n32p1c1024xg-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xg-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024xg-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xg-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024xg-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	get	1	1024	-	-	-
+gr-n32p1c1024xg-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xg-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024xg-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xg-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024xg-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	get	1	1024	-	-	-
+gr-n32p1c1024xg-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xg-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024xg-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xg-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	get	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024xg-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	get	1	1024	-	-	-
+gr-n32p4c1024xg-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	get	4	1024	-	-	-
+gr-n32p4c1024xg-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	get	4	1024	-	-	-
+gr-n32p4c1024xg-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	get	4	1024	-	-	-
+gr-n32p16c1024xg-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	get	16	1024	-	-	-
+gr-n32p16c1024xg-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	get	16	1024	-	-	-
+gr-n32p16c1024xg-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	get	16	1024	-	-	-
+gr-n32p32c1024xg-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	get	32	1024	-	-	-
+gr-n32p32c1024xg-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	get	32	1024	-	-	-
+gr-n32p32c1024xg-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	get	32	1024	-	-	-
+gr-n32p1c1024xs-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xs-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xs-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	set	1	1024	-	-	-
+gr-n32p1c1024xs-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xs-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xs-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	set	1	1024	-	-	-
+gr-n32p1c1024xs-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024xs-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	set	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024xs-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	set	1	1024	-	-	-
+gr-n32p4c1024xs-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	set	4	1024	-	-	-
+gr-n32p4c1024xs-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	set	4	1024	-	-	-
+gr-n32p4c1024xs-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	set	4	1024	-	-	-
+gr-n32p16c1024xs-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	set	16	1024	-	-	-
+gr-n32p16c1024xs-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	set	16	1024	-	-	-
+gr-n32p16c1024xs-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	set	16	1024	-	-	-
+gr-n32p32c1024xs-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	set	32	1024	-	-	-
+gr-n32p32c1024xs-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	set	32	1024	-	-	-
+gr-n32p32c1024xs-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	set	32	1024	-	-	-
+gr-n32p1c1024x11-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x11-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x11-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x11-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x11-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	1	1024	-	-	-
+gr-n32p1c1024x11-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x11-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x11-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x11-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x11-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	1	1024	-	-	-
+gr-n32p1c1024x11-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x11-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x11-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x11-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	1	1024	-	-	-
+gr-n32p4c1024x11-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p4c1024x11-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p4c1024x11-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p4c1024x11-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p4c1024x11-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	4	1024	-	-	-
+gr-n32p4c1024x11-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p4c1024x11-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p4c1024x11-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p4c1024x11-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p4c1024x11-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	4	1024	-	-	-
+gr-n32p4c1024x11-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p4c1024x11-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p4c1024x11-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p4c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	4	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p4c1024x11-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	4	1024	-	-	-
+gr-n32p8c1024x11-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p8c1024x11-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p8c1024x11-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p8c1024x11-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p8c1024x11-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	8	1024	-	-	-
+gr-n32p8c1024x11-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p8c1024x11-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p8c1024x11-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p8c1024x11-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p8c1024x11-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	8	1024	-	-	-
+gr-n32p8c1024x11-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p8c1024x11-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p8c1024x11-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p8c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	8	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p8c1024x11-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	8	1024	-	-	-
+gr-n32p16c1024x11-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024x11-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p16c1024x11-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p16c1024x11-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p16c1024x11-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	16	1024	-	-	-
+gr-n32p16c1024x11-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024x11-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p16c1024x11-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p16c1024x11-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p16c1024x11-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	16	1024	-	-	-
+gr-n32p16c1024x11-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p16c1024x11-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p16c1024x11-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p16c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p16c1024x11-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	16	1024	-	-	-
+gr-n32p32c1024x11-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p32c1024x11-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p32c1024x11-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024x11-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p32c1024x11-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	32	1024	-	-	-
+gr-n32p32c1024x11-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p32c1024x11-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p32c1024x11-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024x11-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p32c1024x11-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	32	1024	-	-	-
+gr-n32p32c1024x11-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p32c1024x11-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p32c1024x11-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p32c1024x11-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	1:1	32	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p32c1024x11-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	1:1	32	1024	-	-	-
+gr-n32p1c1024x91-tkur0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x91-tkur1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x91-tkep0-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x91-tkep1-1-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x91-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	1	1024	-	-	-
+gr-n32p1c1024x91-tkur0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x91-tkur1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x91-tkep0-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x91-tkep1-2-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x91-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	1	1024	-	-	-
+gr-n32p1c1024x91-tkur0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+gr-n32p1c1024x91-tkur1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+gr-n32p1c1024x91-tkep0-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+gr-n32p1c1024x91-tkep1-3-loop	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-31	closed	9:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+gr-n32p1c1024x91-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	1	1024	-	-	-
+gr-n32p4c1024x91-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	4	1024	-	-	-
+gr-n32p4c1024x91-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	4	1024	-	-	-
+gr-n32p4c1024x91-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	4	1024	-	-	-
+gr-n32p16c1024x91-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	16	1024	-	-	-
+gr-n32p16c1024x91-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	16	1024	-	-	-
+gr-n32p16c1024x91-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	16	1024	-	-	-
+gr-n32p32c1024x91-dragonfly-classic-1-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	32	1024	-	-	-
+gr-n32p32c1024x91-dragonfly-classic-2-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	32	1024	-	-	-
+gr-n32p32c1024x91-dragonfly-classic-3-loop	engine:dragonfly-classic	loop	0-31	closed	9:1	32	1024	-	-	-

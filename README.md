@@ -21,6 +21,7 @@ Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and cl
 | conn-r1 | 64 | 64 | 0 |
 | conn-r2 | 64 | 64 | 0 |
 | conn-r3 | 64 | 64 | 0 |
+| gap32loop | 141 | 141 | 0 |
 | gridloop-fill | 495 | 494 | 0 |
 | gridloop-r1 | 127 | 126 | 0 |
 | gridloop-r2 | 124 | 124 | 0 |
@@ -41,4 +42,4 @@ Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and cl
 | value-4096-r2 | 16 | 16 | 0 |
 | value-4096-r3 | 16 | 16 | 0 |
 
-Exported 2026-12-04 23:04 CST.
+Exported 2026-12-04 23:57 CST.
