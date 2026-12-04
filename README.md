@@ -28,5 +28,17 @@ Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and cl
 | grid-r1 | 676 | 663 | 127 |
 | grid-r2 | 674 | 659 | 124 |
 | grid-r3 | 674 | 660 | 133 |
+| value-1024-r1 | 16 | 16 | 0 |
+| value-1024-r2 | 16 | 16 | 0 |
+| value-1024-r3 | 16 | 16 | 0 |
+| value-256-r1 | 16 | 16 | 0 |
+| value-256-r2 | 16 | 16 | 0 |
+| value-256-r3 | 16 | 16 | 0 |
+| value-32-r1 | 16 | 16 | 0 |
+| value-32-r2 | 16 | 16 | 0 |
+| value-32-r3 | 16 | 16 | 0 |
+| value-4096-r1 | 16 | 16 | 0 |
+| value-4096-r2 | 16 | 16 | 0 |
+| value-4096-r3 | 16 | 16 | 0 |
 
-Exported 2026-12-04 21:44 CST.
+Exported 2026-12-04 23:04 CST.

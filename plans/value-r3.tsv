@@ -1,0 +1,17 @@
+# value-size plan repeat 3: 16 cores, 1:1, loopback (run once per size)
+va-l16p1c1024x11-tkep0-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+va-l16p1c1024x11-tkep1-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+va-l16p1c1024x11-garnet-3	engine:garnet	loop	0-15	closed	1:1	1	1024	-	-	-
+va-l16p1c1024x11-dragonfly-3	engine:dragonfly	loop	0-15	closed	1:1	1	1024	-	-	-
+va-l16p1c1024x11-dragonfly-classic-3	engine:dragonfly-classic	loop	0-15	closed	1:1	1	1024	-	-	-
+va-l16p1c1024x11-redis-3	engine:redis	loop	0-15	closed	1:1	1	1024	-	-	-
+va-l16p1c1024x11-tkur0-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+va-l16p1c1024x11-tkur1-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	1	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
+va-l16p16c1024x11-tkep0-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll	-
+va-l16p16c1024x11-tkep1-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1	-
+va-l16p16c1024x11-garnet-3	engine:garnet	loop	0-15	closed	1:1	16	1024	-	-	-
+va-l16p16c1024x11-dragonfly-3	engine:dragonfly	loop	0-15	closed	1:1	16	1024	-	-	-
+va-l16p16c1024x11-dragonfly-classic-3	engine:dragonfly-classic	loop	0-15	closed	1:1	16	1024	-	-	-
+va-l16p16c1024x11-redis-3	engine:redis	loop	0-15	closed	1:1	16	1024	-	-	-
+va-l16p16c1024x11-tkur0-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64	-
+va-l16p16c1024x11-tkur1-3	/home/user/Projects/bins/tomokv-v1.1.6-public-d3acd740	loop	0-15	closed	1:1	16	1024	-	--wb-policy 2 --wb-small-pipe 64 --read-local 1	-
