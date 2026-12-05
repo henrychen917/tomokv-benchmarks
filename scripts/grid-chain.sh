@@ -36,6 +36,6 @@ for r in 1 2 3; do for v in 32 256 1024 4096; do run value-r$r $Q/runs/value-${v
 bash $S/upload-grid.sh "value-size sweep"
 # 5. profiled pass over every grid cell (explanation only), raw data on the HDD
 mkdir -p $HDD
-run prof $HDD/prof --profile flat,c2c
+run prof $Q/runs/prof --profile flat,c2c --profile-delete-raw
 bash $S/upload-grid.sh "profiled pass"
 log "DONE chain"
