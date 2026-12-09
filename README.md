@@ -2,6 +2,12 @@
 
 Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and classic connection loop) and Redis 8.10.3 on one AMD EPYC 9754 (128 cores, 16 eight-core L3 domains). This branch holds only this grid.
 
+## Explorer
+
+[rank-grid.html](rank-grid.html) ranks every server configuration in every cell of this grid; pick a metric and a slice, then click a
+column to sort the servers by their rank there. Download it and open it in a browser (GitHub shows HTML files as source). A few TomoKV
+cells use 1.1.7 values, marked in the page: 1.1.6 starved some connections under capped passes there, and 1.1.7 fixed it.
+
 ## Method
 
 - Server on cores 0 to N-1 (8, 16, 32, 48, 64); load generator on the other 64 cores and their SMT siblings: one memtier_benchmark 2.5.1 process with up to 128 threads.
