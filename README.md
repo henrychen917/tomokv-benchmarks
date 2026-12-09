@@ -4,9 +4,12 @@ Measurements of TomoKV 1.1.6 against Garnet 2.2.8, Dragonfly 2.1 (default and cl
 
 ## Explorer
 
-[rank-grid.html](rank-grid.html) ranks every server configuration in every cell of this grid; pick a metric and a slice, then click a
-column to sort the servers by their rank there. Download it and open it in a browser (GitHub shows HTML files as source). A few TomoKV
-cells use 1.1.7 values, marked in the page: 1.1.6 starved some connections under capped passes there, and 1.1.7 fixed it.
+[rank-grid.html](rank-grid.html) has two tabs. **Ranks** ranks every server configuration in every cell of this grid, of the
+client sweep (64 to 4,096 connections) and of the value-size sweep (32 B to 4 KiB), by throughput, p50 or p99 latency, cycles or
+instructions per request, or IPC; pick a slice, then click a column to sort the servers by their rank there. **Perf** shows, for any
+grid cell, each server's counters and where its cycles go (server code, runtime and libraries, kernel network stack, other kernel),
+with its top functions from the profiled pass. Download the file and open it in a browser (GitHub shows HTML files as source). A few
+TomoKV cells use 1.1.7 values, marked in the page: 1.1.6 starved some connections under capped passes there, and 1.1.7 fixed it.
 
 ## Method
 
