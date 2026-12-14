@@ -49,7 +49,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Multi-key | smk12 | 576 | 576 | 0 | 0 | 0 |
 | Atomic visibility | sa12 | 66 | 66 | 0 | 0 | 0 |
 | Data structures | sds12 | 48 | 48 | 0 | 0 | 0 |
-| Ablation | ab12 | 5 | 5 | 0 | 0 | 0 |
+| Ablation | ab12 | 486 | 486 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
 | Reference (4-7 Dec) | sec-multikey (reference) | 576 | 562 | 11 | 3 | 0 |
@@ -59,8 +59,8 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Reference (4-7 Dec) | sec-reorder2 (reference) | 0 | 0 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | latency (reference) | 288 | 97 | 0 | 191 | 0 |
 | Reference (4-7 Dec) | latency2 (reference) | 144 | 44 | 0 | 100 | 0 |
-| Reference (4-7 Dec) | ablation (reference) | 481 | 481 | 0 | 0 | 0 |
+| Reference (4-7 Dec) | ablation (reference) | 0 | 0 | 0 | 0 | 0 |
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-14 16:01 CST.
+Exported 2026-12-14 19:17 CST.
