@@ -8,7 +8,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 ## What is measured
 
-- TomoKV values are from the published 1.2 binary. "Strict" rows are the same configuration with `--strict-order 1` (store order and multi-copy atomicity; requires atomics). Competitor cells were not re-run: the grid, client and value cells are those of branch grid-1.1.6, the section cells those of the 4-7 December campaign (in results/reference/, next to the 1.1.7 TomoKV runs).
+- TomoKV values are from the published 1.2 binary. "Strict" rows are the same configuration with `--strict-order 1` (store order and multi-copy atomicity; requires atomics). Competitor cells were not re-run: the grid, client and value cells are those of branch grid-1.1.6, the section cells those of the 4-7 December campaign (in results/reference/; TomoKV 1.1.7 rows remain there only where 1.2 has not yet run the same configuration).
 - Closed-loop rows (grid, sweeps, multi-key, skew, YCSB, data structures, ablation) report throughput and memtier latency from send. Open-loop rows (latency curves, reorder) report latency from the intended send time; their generator accounting columns say whether the offered rate was completed.
 - Network runs cross a 25 Gbit/s link between network namespaces on the same host (LINE = the busier NIC direction reached 22.5 Gbit/s). Loopback runs use the same host without the NIC.
 
@@ -46,18 +46,18 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Latency curves | lc12 | 144 | 76 | 0 | 68 | 0 |
 | Latency curves | lc212 | 72 | 33 | 0 | 39 | 0 |
 | Key skew | ssk12 | 288 | 288 | 0 | 0 | 0 |
-| Multi-key | smk12 | 325 | 325 | 0 | 0 | 0 |
-| Reference (4-7 Dec) | sec-ycsb (reference) | 480 | 455 | 25 | 0 | 0 |
-| Reference (4-7 Dec) | sec-skew (reference) | 576 | 549 | 27 | 0 | 0 |
-| Reference (4-7 Dec) | sec-multikey (reference) | 1080 | 1066 | 11 | 3 | 0 |
-| Reference (4-7 Dec) | sec-atomic (reference) | 126 | 103 | 11 | 12 | 0 |
+| Multi-key | smk12 | 349 | 349 | 0 | 0 | 0 |
+| Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
+| Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
+| Reference (4-7 Dec) | sec-multikey (reference) | 703 | 689 | 11 | 3 | 0 |
+| Reference (4-7 Dec) | sec-atomic (reference) | 98 | 78 | 8 | 12 | 0 |
 | Reference (4-7 Dec) | sec-structures (reference) | 120 | 120 | 0 | 0 | 0 |
-| Reference (4-7 Dec) | sec-reorder (reference) | 72 | 23 | 49 | 0 | 0 |
-| Reference (4-7 Dec) | sec-reorder2 (reference) | 72 | 60 | 0 | 12 | 0 |
-| Reference (4-7 Dec) | latency (reference) | 360 | 130 | 0 | 230 | 0 |
-| Reference (4-7 Dec) | latency2 (reference) | 180 | 60 | 0 | 120 | 0 |
+| Reference (4-7 Dec) | sec-reorder (reference) | 0 | 0 | 0 | 0 | 0 |
+| Reference (4-7 Dec) | sec-reorder2 (reference) | 0 | 0 | 0 | 0 | 0 |
+| Reference (4-7 Dec) | latency (reference) | 288 | 97 | 0 | 191 | 0 |
+| Reference (4-7 Dec) | latency2 (reference) | 144 | 44 | 0 | 100 | 0 |
 | Reference (4-7 Dec) | ablation (reference) | 486 | 486 | 0 | 0 | 0 |
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-14 13:42 CST.
+Exported 2026-12-14 13:51 CST.
