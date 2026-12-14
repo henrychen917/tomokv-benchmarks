@@ -46,11 +46,12 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Latency curves | lc12 | 144 | 76 | 0 | 68 | 0 |
 | Latency curves | lc212 | 72 | 33 | 0 | 39 | 0 |
 | Key skew | ssk12 | 288 | 288 | 0 | 0 | 0 |
-| Multi-key | smk12 | 349 | 349 | 0 | 0 | 0 |
+| Multi-key | smk12 | 576 | 576 | 0 | 0 | 0 |
+| Atomic visibility | sa12 | 35 | 35 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
-| Reference (4-7 Dec) | sec-multikey (reference) | 703 | 689 | 11 | 3 | 0 |
-| Reference (4-7 Dec) | sec-atomic (reference) | 98 | 78 | 8 | 12 | 0 |
+| Reference (4-7 Dec) | sec-multikey (reference) | 576 | 562 | 11 | 3 | 0 |
+| Reference (4-7 Dec) | sec-atomic (reference) | 71 | 55 | 4 | 12 | 0 |
 | Reference (4-7 Dec) | sec-structures (reference) | 120 | 120 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-reorder (reference) | 0 | 0 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-reorder2 (reference) | 0 | 0 | 0 | 0 | 0 |
@@ -60,4 +61,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-14 13:51 CST.
+Exported 2026-12-14 15:35 CST.
