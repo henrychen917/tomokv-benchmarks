@@ -14,7 +14,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 ## Validity
 
-- `status` is the harness verdict. Runs whose only warning is the CPU-accounting cross-check (the server's own CPU time against its CPU set's) are counted as valid in the explorer. Open-loop runs whose load generator fell behind its schedule are invalid; where the server still completed the offered rate (completed_within_window_ops_s, generator_unsent 0) the explorer marks the latency as generator-limited, otherwise as saturated.
+- `status` is the harness verdict. Runs whose only warning is the CPU-accounting cross-check (the server's own CPU time against its CPU set's) count as valid in the explorer when at most 8% of the server's CPU time fell outside its pinned cores (accounting noise stays below about 5%; Garnet's YCSB runs at 32 cores, depth 1 ran 11-12% off their cores and are excluded). Open-loop runs whose load generator fell behind its schedule are invalid; where the server still completed the offered rate (completed_within_window_ops_s, generator_unsent 0) the explorer marks the latency as generator-limited, otherwise as saturated.
 - Atomic-visibility rows carry the oracle counts (checked reads, torn reads); a correctness campaign reports wrong replies separately.
 
 ## Completion
@@ -46,7 +46,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Latency curves | lc12 | 144 | 76 | 0 | 68 | 0 |
 | Latency curves | lc212 | 72 | 33 | 0 | 39 | 0 |
 | Key skew | ssk12 | 288 | 288 | 0 | 0 | 0 |
-| Multi-key | smk12 | 282 | 282 | 0 | 0 | 0 |
+| Multi-key | smk12 | 325 | 325 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 480 | 455 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 576 | 549 | 27 | 0 | 0 |
 | Reference (4-7 Dec) | sec-multikey (reference) | 1080 | 1066 | 11 | 3 | 0 |
@@ -60,4 +60,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-14 13:25 CST.
+Exported 2026-12-14 13:42 CST.
