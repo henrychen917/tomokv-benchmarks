@@ -15,7 +15,8 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 ## Validity
 
 - `status` is the harness verdict. Runs whose only warning is the CPU-accounting cross-check (the server's own CPU time against its CPU set's) count as valid in the explorer when at most 8% of the server's CPU time fell outside its pinned cores (accounting noise stays below about 5%; Garnet's YCSB runs at 32 cores, depth 1 ran 11-12% off their cores and are excluded). Open-loop runs whose load generator fell behind its schedule are invalid; where the server still completed the offered rate (completed_within_window_ops_s, generator_unsent 0) the explorer marks the latency as generator-limited, otherwise as saturated.
-- Atomic-visibility rows carry the oracle counts (checked reads, torn reads); a correctness campaign reports wrong replies separately.
+- Atomic-visibility rows carry the oracle counts (checked reads, torn reads).
+- results/correctness/ holds the correctness campaign of 14 December, counts only (no performance): the client-side checker (requirements R1 session order, R2 reads never go backwards, R3 value integrity, R4 atomic visibility, R5 reply integrity, R6 no lost acknowledged write; GET:SET, MGET:SET and MGET:MSET at 9:1, 1:1 and 1:9) for the 24 TomoKV 1.2 configurations and the four competitors, TomoKV's paper battery, and the adversarial torn-read probes. Each cell: checked / violations / verdict; CONTROL-OK marks the expected atomics-off tears.
 
 ## Completion
 
@@ -50,6 +51,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Atomic visibility | sa12 | 66 | 66 | 0 | 0 | 0 |
 | Data structures | sds12 | 48 | 48 | 0 | 0 | 0 |
 | Ablation | ab12 | 486 | 486 | 0 | 0 | 0 |
+| Batch-size ablation | bs12 | 4 | 4 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
 | Reference (4-7 Dec) | sec-multikey (reference) | 576 | 562 | 11 | 3 | 0 |
@@ -63,4 +65,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-14 19:17 CST.
+Exported 2026-12-14 23:55 CST.

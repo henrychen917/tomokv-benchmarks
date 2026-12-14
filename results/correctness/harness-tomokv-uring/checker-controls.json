@@ -1,0 +1,7 @@
+{
+  "checked_controls": 24,
+  "live_control": "MGET:MSET cross-shard R4 must fail with TomoKV atomic=0",
+  "missing": [],
+  "returncode": 0,
+  "verdict": "CONTROL-OK"
+}
