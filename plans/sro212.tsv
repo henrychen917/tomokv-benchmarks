@@ -1,0 +1,147 @@
+# sro212: sec-reorder2 on the published 1.2, TomoKV only (rerun all; strict twins all) (mainline 13 Dec)
+# from: I07 reorder around a genuinely slow class (mainline 7 Dec): BITCOUNT over 1 MiB bitmaps (~8x a GET at light load, sectfix2 smoke),
+# binary bins/tomokv-v1.2-public-c51c0f75/tomokv
+sro212-same-r100k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r100k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r100k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r100k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r200k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r200k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r200k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r200k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r300k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r300k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r300k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r300k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r450k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r450k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r450k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r450k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r600k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r600k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r600k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r600k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r750k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r750k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r750k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r750k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r100k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r100k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r100k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r100k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r200k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r200k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r200k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r200k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r300k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r300k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r300k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r300k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r450k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r450k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r450k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r450k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r600k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r600k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r600k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r600k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r750k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r750k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r750k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r750k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r100k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r100k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r100k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r100k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r200k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r200k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r200k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r200k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r300k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r300k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r300k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r300k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r450k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r450k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r450k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r450k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r600k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r600k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r600k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r600k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r750k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r750k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r750k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r750k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r100k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r100k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r100k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r100k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r200k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r200k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r200k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r200k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r300k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r300k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r300k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r300k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r450k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r450k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r450k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r450k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r600k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r600k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r600k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r600k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r750k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r750k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r750k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r750k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r100k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r100k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r100k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r100k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r200k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r200k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r200k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r200k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r300k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r300k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r300k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r300k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r450k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r450k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r450k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r450k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r600k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r600k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r600k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r600k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-same-r750k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-same-r750k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-same-r750k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-same-r750k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r100k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r100k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r100k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r100k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 100000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r200k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r200k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r200k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r200k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 200000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r300k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r300k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r300k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r300k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 300000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r450k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r450k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r450k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r450k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 450000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r600k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r600k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r600k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r600k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 600000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro212-separate-r750k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro212-separate-r750k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro212-separate-r750k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro212-separate-r750k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;bitmap=1048576;bitmaps=256 16 256 750000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -

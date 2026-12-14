@@ -1,0 +1,30 @@
+# sec-atomic read-local rows on the integrated build (mainline 7 Dec)
+# candidate bins/tomokv-v1.2-public-c51c0f75/tomokv
+sa2-tkA1rl1-positive bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1rl1-negative bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-positive bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1ro1rl1-negative bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-capacity-p16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-capacity-p16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa2-tkA1rl1-check-p16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa2-tkA1ro1rl1-check-p16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -

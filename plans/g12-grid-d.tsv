@@ -1,0 +1,1052 @@
+# g12-grid: TomoKV grid (tk117-grid cells) with strict-order twins, io_uring and epoll, read-local 0/1 (mainline 8 Dec)
+# binary bins/tomokv-v1.2-public-c51c0f75/tomokv
+g12-n16p1c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024xg-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024xg-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024xg-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024xg-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024xs-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024xs-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x11-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x11-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024x11-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x11-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024x91-tkur0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x91-tkur1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024x91-tkep0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x91-tkep1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024xg-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024xg-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024xg-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024xg-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024xs-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024xs-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x11-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024x11-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x11-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024x11-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x91-tkur1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024x91-tkep0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x91-tkep1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024x91-tkur0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p1c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p1c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p1c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p1c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p4c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p4c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p4c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p4c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p8c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p8c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p8c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p8c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p16c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p16c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p16c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p16c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n16p32c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n16p32c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n16p32c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n16p32c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-15 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p1c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p1c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p1c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p1c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p4c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p4c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p4c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p4c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p8c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p8c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p8c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p8c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p16c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p16c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p16c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p16c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n32p32c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n32p32c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n32p32c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n32p32c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-31 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p1c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p1c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p1c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p1c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p4c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p4c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p4c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p4c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p8c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p8c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p8c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p8c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p16c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p16c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p16c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p16c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n64p32c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n64p32c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n64p32c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n64p32c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-63 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p1c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p1c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p1c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p1c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p4c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p4c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p4c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p4c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p8c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p8c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p8c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p8c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p16c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p16c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p16c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p16c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n8p32c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n8p32c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n8p32c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n8p32c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-7 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p1c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p1c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p1c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p1c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p4c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p4c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p4c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p4c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 4 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p8c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p8c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p8c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p8c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 8 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p16c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p16c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p16c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p16c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024xg-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024xg-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024xg-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024xg-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024xs-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024xs-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed set 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x11-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x11-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024x11-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x11-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -
+g12-n48p32c1024x91-tkep0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+g12-n48p32c1024x91-tkep1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll --read-local 1 -
+g12-n48p32c1024x91-tkur0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+g12-n48p32c1024x91-tkur1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv net 0-47 closed 9:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --read-local 1 -

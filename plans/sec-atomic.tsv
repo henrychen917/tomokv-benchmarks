@@ -1,0 +1,128 @@
+# C12 atomic visibility, 16 cores, loopback (mainline 6 Dec)
+sa-tkA1-positive bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA1-negative bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-positive bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-tkA0-negative bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-positive engine:garnet loop 0-15 atomic positive 1 2 - - -
+sa-garnet-negative engine:garnet loop 0-15 atomic negative 1 1 - - -
+sa-dragonfly-positive engine:dragonfly loop 0-15 atomic positive 1 2 - - -
+sa-dragonfly-negative engine:dragonfly loop 0-15 atomic negative 1 1 - - -
+sa-dfclassic-positive engine:dragonfly-classic loop 0-15 atomic positive 1 2 - - -
+sa-dfclassic-negative engine:dragonfly-classic loop 0-15 atomic negative 1 1 - - -
+sa-redis-positive engine:redis loop 0-15 atomic positive 1 2 - - -
+sa-redis-negative engine:redis loop 0-15 atomic negative 1 1 - - -
+sa-tkA1-capacity-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p1-1 engine:garnet loop 0-15 atomic capacity 1 256 - - -
+sa-dragonfly-capacity-p1-1 engine:dragonfly loop 0-15 atomic capacity 1 256 - - -
+sa-dfclassic-capacity-p1-1 engine:dragonfly-classic loop 0-15 atomic capacity 1 256 - - -
+sa-redis-capacity-p1-1 engine:redis loop 0-15 atomic capacity 1 256 - - -
+sa-tkA1-check-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p1-1 engine:garnet loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dragonfly-check-p1-1 engine:dragonfly loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dfclassic-check-p1-1 engine:dragonfly-classic loop 0-15 atomic check;witness=100 1 256 - - -
+sa-redis-check-p1-1 engine:redis loop 0-15 atomic check;witness=100 1 256 - - -
+sa-tkA1-capacity-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p16-1 engine:garnet loop 0-15 atomic capacity 16 256 - - -
+sa-dragonfly-capacity-p16-1 engine:dragonfly loop 0-15 atomic capacity 16 256 - - -
+sa-dfclassic-capacity-p16-1 engine:dragonfly-classic loop 0-15 atomic capacity 16 256 - - -
+sa-redis-capacity-p16-1 engine:redis loop 0-15 atomic capacity 16 256 - - -
+sa-tkA1-check-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p16-1 engine:garnet loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dragonfly-check-p16-1 engine:dragonfly loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dfclassic-check-p16-1 engine:dragonfly-classic loop 0-15 atomic check;witness=100 16 256 - - -
+sa-redis-check-p16-1 engine:redis loop 0-15 atomic check;witness=100 16 256 - - -
+sa-tkA1-capacity-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p1-2 engine:garnet loop 0-15 atomic capacity 1 256 - - -
+sa-dragonfly-capacity-p1-2 engine:dragonfly loop 0-15 atomic capacity 1 256 - - -
+sa-dfclassic-capacity-p1-2 engine:dragonfly-classic loop 0-15 atomic capacity 1 256 - - -
+sa-redis-capacity-p1-2 engine:redis loop 0-15 atomic capacity 1 256 - - -
+sa-tkA1-check-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p1-2 engine:garnet loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dragonfly-check-p1-2 engine:dragonfly loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dfclassic-check-p1-2 engine:dragonfly-classic loop 0-15 atomic check;witness=100 1 256 - - -
+sa-redis-check-p1-2 engine:redis loop 0-15 atomic check;witness=100 1 256 - - -
+sa-tkA1-capacity-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p16-2 engine:garnet loop 0-15 atomic capacity 16 256 - - -
+sa-dragonfly-capacity-p16-2 engine:dragonfly loop 0-15 atomic capacity 16 256 - - -
+sa-dfclassic-capacity-p16-2 engine:dragonfly-classic loop 0-15 atomic capacity 16 256 - - -
+sa-redis-capacity-p16-2 engine:redis loop 0-15 atomic capacity 16 256 - - -
+sa-tkA1-check-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p16-2 engine:garnet loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dragonfly-check-p16-2 engine:dragonfly loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dfclassic-check-p16-2 engine:dragonfly-classic loop 0-15 atomic check;witness=100 16 256 - - -
+sa-redis-check-p16-2 engine:redis loop 0-15 atomic check;witness=100 16 256 - - -
+sa-tkA1-capacity-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p1-3 engine:garnet loop 0-15 atomic capacity 1 256 - - -
+sa-dragonfly-capacity-p1-3 engine:dragonfly loop 0-15 atomic capacity 1 256 - - -
+sa-dfclassic-capacity-p1-3 engine:dragonfly-classic loop 0-15 atomic capacity 1 256 - - -
+sa-redis-capacity-p1-3 engine:redis loop 0-15 atomic capacity 1 256 - - -
+sa-tkA1-check-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p1-3 engine:garnet loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dragonfly-check-p1-3 engine:dragonfly loop 0-15 atomic check;witness=100 1 256 - - -
+sa-dfclassic-check-p1-3 engine:dragonfly-classic loop 0-15 atomic check;witness=100 1 256 - - -
+sa-redis-check-p1-3 engine:redis loop 0-15 atomic check;witness=100 1 256 - - -
+sa-tkA1-capacity-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-capacity-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-capacity-p16-3 engine:garnet loop 0-15 atomic capacity 16 256 - - -
+sa-dragonfly-capacity-p16-3 engine:dragonfly loop 0-15 atomic capacity 16 256 - - -
+sa-dfclassic-capacity-p16-3 engine:dragonfly-classic loop 0-15 atomic capacity 16 256 - - -
+sa-redis-capacity-p16-3 engine:redis loop 0-15 atomic capacity 16 256 - - -
+sa-tkA1-check-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 -
+sa-tkA0-check-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 0 -
+sa-garnet-check-p16-3 engine:garnet loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dragonfly-check-p16-3 engine:dragonfly loop 0-15 atomic check;witness=100 16 256 - - -
+sa-dfclassic-check-p16-3 engine:dragonfly-classic loop 0-15 atomic check;witness=100 16 256 - - -
+sa-redis-check-p16-3 engine:redis loop 0-15 atomic check;witness=100 16 256 - - -
+# owner 6 Dec: TomoKV atomics with reorder on, read-local on, and both
+sa-tkA1ro1-positive bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1ro1-negative bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-positive bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1rl1-negative bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-positive bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic positive 1 2 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1rl1-negative bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic negative 1 1 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p1-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p16-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p1-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p16-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p1-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 1 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-capacity-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-capacity-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-capacity-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic capacity 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -
+sa-tkA1ro1-check-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 -
+sa-tkA1rl1-check-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --read-local 1 -
+sa-tkA1ro1rl1-check-p16-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 atomic check;witness=100 16 256 - --wb-policy 2 --wb-small-pipe 64 --atomic 1 --reorder 1 --read-local 1 -

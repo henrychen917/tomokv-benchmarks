@@ -1,0 +1,147 @@
+# sro12: sec-reorder on the published 1.2, TomoKV only (rerun all; strict twins all) (mainline 13 Dec)
+# from: I07 reorder around long work, open loop, 16 cores, loopback (mainline 6 Dec)
+# binary bins/tomokv-v1.2-public-c51c0f75/tomokv
+sro12-same-r250k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r250k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r250k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r250k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r500k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r500k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r500k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r500k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1500k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1500k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1500k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1500k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r2000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r2000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r2000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r2000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r3000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r3000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r3000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r3000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r250k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r250k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r250k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r250k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r500k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r500k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r500k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r500k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1500k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1500k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1500k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1500k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r2000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r2000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r2000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r2000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r3000k-ro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r3000k-ro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r3000k-ro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r3000k-ro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r250k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r250k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r250k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r250k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r500k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r500k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r500k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r500k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1500k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1500k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1500k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1500k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r2000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r2000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r2000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r2000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r3000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r3000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r3000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r3000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r250k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r250k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r250k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r250k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r500k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r500k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r500k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r500k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1500k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1500k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1500k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1500k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r2000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r2000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r2000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r2000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r3000k-ro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r3000k-ro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r3000k-ro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r3000k-ro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r250k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r250k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r250k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r250k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r500k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r500k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r500k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r500k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r1500k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r1500k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r1500k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r1500k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r2000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r2000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r2000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r2000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-same-r3000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-same-r3000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-same-r3000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-same-r3000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r250k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r250k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r250k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r250k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 250000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r500k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r500k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r500k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r500k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r1500k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r1500k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r1500k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r1500k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 1500000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r2000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r2000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r2000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r2000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 2000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+sro12-separate-r3000k-ro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 -
+sro12-separate-r3000k-ro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 0 --strict-order 1 -
+sro12-separate-r3000k-ro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+sro12-separate-r3000k-ro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate 16 256 3000000 --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -

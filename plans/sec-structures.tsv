@@ -1,0 +1,121 @@
+# data-structure use cases, 16 cores, loopback (mainline 6 Dec)
+sds-counters-p1-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p1-garnet-1 engine:garnet loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dragonfly-1 engine:dragonfly loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dfclassic-1 engine:dragonfly-classic loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-redis-1 engine:redis loop 0-15 structures counters 1 1024 - - -
+sds-counters-p16-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p16-garnet-1 engine:garnet loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dragonfly-1 engine:dragonfly loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dfclassic-1 engine:dragonfly-classic loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-redis-1 engine:redis loop 0-15 structures counters 16 1024 - - -
+sds-leaderboard-p1-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p1-garnet-1 engine:garnet loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dragonfly-1 engine:dragonfly loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dfclassic-1 engine:dragonfly-classic loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-redis-1 engine:redis loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p16-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p16-garnet-1 engine:garnet loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dragonfly-1 engine:dragonfly loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dfclassic-1 engine:dragonfly-classic loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-redis-1 engine:redis loop 0-15 structures leaderboard 16 1024 - - -
+sds-queue-p1-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p1-garnet-1 engine:garnet loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dragonfly-1 engine:dragonfly loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dfclassic-1 engine:dragonfly-classic loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-redis-1 engine:redis loop 0-15 structures queue 1 1024 - - -
+sds-queue-p16-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p16-garnet-1 engine:garnet loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dragonfly-1 engine:dragonfly loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dfclassic-1 engine:dragonfly-classic loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-redis-1 engine:redis loop 0-15 structures queue 16 1024 - - -
+sds-session-p1-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p1-garnet-1 engine:garnet loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dragonfly-1 engine:dragonfly loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dfclassic-1 engine:dragonfly-classic loop 0-15 structures session 1 1024 - - -
+sds-session-p1-redis-1 engine:redis loop 0-15 structures session 1 1024 - - -
+sds-session-p16-tomokv-1 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p16-garnet-1 engine:garnet loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dragonfly-1 engine:dragonfly loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dfclassic-1 engine:dragonfly-classic loop 0-15 structures session 16 1024 - - -
+sds-session-p16-redis-1 engine:redis loop 0-15 structures session 16 1024 - - -
+sds-counters-p1-redis-2 engine:redis loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dfclassic-2 engine:dragonfly-classic loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dragonfly-2 engine:dragonfly loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-garnet-2 engine:garnet loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p16-redis-2 engine:redis loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dfclassic-2 engine:dragonfly-classic loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dragonfly-2 engine:dragonfly loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-garnet-2 engine:garnet loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p1-redis-2 engine:redis loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dfclassic-2 engine:dragonfly-classic loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dragonfly-2 engine:dragonfly loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-garnet-2 engine:garnet loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p16-redis-2 engine:redis loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dfclassic-2 engine:dragonfly-classic loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dragonfly-2 engine:dragonfly loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-garnet-2 engine:garnet loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p1-redis-2 engine:redis loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dfclassic-2 engine:dragonfly-classic loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dragonfly-2 engine:dragonfly loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-garnet-2 engine:garnet loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p16-redis-2 engine:redis loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dfclassic-2 engine:dragonfly-classic loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dragonfly-2 engine:dragonfly loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-garnet-2 engine:garnet loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p1-redis-2 engine:redis loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dfclassic-2 engine:dragonfly-classic loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dragonfly-2 engine:dragonfly loop 0-15 structures session 1 1024 - - -
+sds-session-p1-garnet-2 engine:garnet loop 0-15 structures session 1 1024 - - -
+sds-session-p1-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p16-redis-2 engine:redis loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dfclassic-2 engine:dragonfly-classic loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dragonfly-2 engine:dragonfly loop 0-15 structures session 16 1024 - - -
+sds-session-p16-garnet-2 engine:garnet loop 0-15 structures session 16 1024 - - -
+sds-session-p16-tomokv-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p1-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p1-garnet-3 engine:garnet loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dragonfly-3 engine:dragonfly loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-dfclassic-3 engine:dragonfly-classic loop 0-15 structures counters 1 1024 - - -
+sds-counters-p1-redis-3 engine:redis loop 0-15 structures counters 1 1024 - - -
+sds-counters-p16-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-counters-p16-garnet-3 engine:garnet loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dragonfly-3 engine:dragonfly loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-dfclassic-3 engine:dragonfly-classic loop 0-15 structures counters 16 1024 - - -
+sds-counters-p16-redis-3 engine:redis loop 0-15 structures counters 16 1024 - - -
+sds-leaderboard-p1-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p1-garnet-3 engine:garnet loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dragonfly-3 engine:dragonfly loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-dfclassic-3 engine:dragonfly-classic loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p1-redis-3 engine:redis loop 0-15 structures leaderboard 1 1024 - - -
+sds-leaderboard-p16-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-leaderboard-p16-garnet-3 engine:garnet loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dragonfly-3 engine:dragonfly loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-dfclassic-3 engine:dragonfly-classic loop 0-15 structures leaderboard 16 1024 - - -
+sds-leaderboard-p16-redis-3 engine:redis loop 0-15 structures leaderboard 16 1024 - - -
+sds-queue-p1-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p1-garnet-3 engine:garnet loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dragonfly-3 engine:dragonfly loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-dfclassic-3 engine:dragonfly-classic loop 0-15 structures queue 1 1024 - - -
+sds-queue-p1-redis-3 engine:redis loop 0-15 structures queue 1 1024 - - -
+sds-queue-p16-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-queue-p16-garnet-3 engine:garnet loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dragonfly-3 engine:dragonfly loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-dfclassic-3 engine:dragonfly-classic loop 0-15 structures queue 16 1024 - - -
+sds-queue-p16-redis-3 engine:redis loop 0-15 structures queue 16 1024 - - -
+sds-session-p1-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p1-garnet-3 engine:garnet loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dragonfly-3 engine:dragonfly loop 0-15 structures session 1 1024 - - -
+sds-session-p1-dfclassic-3 engine:dragonfly-classic loop 0-15 structures session 1 1024 - - -
+sds-session-p1-redis-3 engine:redis loop 0-15 structures session 1 1024 - - -
+sds-session-p16-tomokv-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds-session-p16-garnet-3 engine:garnet loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dragonfly-3 engine:dragonfly loop 0-15 structures session 16 1024 - - -
+sds-session-p16-dfclassic-3 engine:dragonfly-classic loop 0-15 structures session 16 1024 - - -
+sds-session-p16-redis-3 engine:redis loop 0-15 structures session 16 1024 - - -
