@@ -1,0 +1,51 @@
+# sds12: sec-structures on the published 1.2, TomoKV only (rerun all; strict twins all) (mainline 13 Dec)
+# from: data-structure use cases, 16 cores, loopback (mainline 6 Dec)
+# binary bins/tomokv-v1.2-public-c51c0f75/tomokv
+sds12-counters-p1-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p1-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-counters-p16-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p16-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p1-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p1-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p16-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p16-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p1-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p1-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p16-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p16-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p1-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p1-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p16-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p16-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-counters-p1-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p1-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-counters-p16-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p16-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p1-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p1-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p16-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p16-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p1-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p1-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p16-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p16-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p1-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p1-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p16-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p16-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-counters-p1-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p1-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-counters-p16-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-counters-p16-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p1-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p1-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-leaderboard-p16-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-leaderboard-p16-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures leaderboard 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p1-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p1-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-queue-p16-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-queue-p16-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures queue 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p1-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p1-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds12-session-p16-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds12-session-p16-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures session 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
