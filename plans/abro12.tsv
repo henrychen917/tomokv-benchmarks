@@ -1,0 +1,217 @@
+# abro12: reorder (and strict) as ablation variants on ordinary workloads, 8/16/32 cores, loopback (mainline 14 Dec)
+abro12-l8p16c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p16c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024x11-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024x11-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024x11-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024xg-ro-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024xg-defs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024xg-ros-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p16c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p16c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p16c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024x11-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024x11-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024x11-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024xg-ros-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024xg-defs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024xg-ro-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p16c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p16c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p16c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p16c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p1c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p1c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p1c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p1c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l8p32c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l8p32c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l8p32c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l8p32c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p16c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p16c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p16c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p16c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p1c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p1c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p1c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p1c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l16p32c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l16p32c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l16p32c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l16p32c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p16c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p16c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p16c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p16c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p1c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p1c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p1c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p1c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024x11-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024x11-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024x11-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+abro12-l32p32c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+abro12-l32p32c1024xg-ro-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+abro12-l32p32c1024xg-defs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+abro12-l32p32c1024xg-ros-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -

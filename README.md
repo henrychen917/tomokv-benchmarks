@@ -52,6 +52,8 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Data structures | sds12 | 48 | 48 | 0 | 0 | 0 |
 | Ablation | ab12 | 486 | 486 | 0 | 0 | 0 |
 | Batch-size ablation | bs12 | 288 | 288 | 0 | 0 | 0 |
+| Reorder on ordinary workloads | abro12 | 216 | 216 | 0 | 0 | 0 |
+| Key skew, 32 cores | ssk32 | 104 | 104 | 0 | 0 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
 | Reference (4-7 Dec) | sec-multikey (reference) | 576 | 562 | 11 | 3 | 0 |
@@ -65,4 +67,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-15 03:20 CST.
+Exported 2026-12-15 04:08 CST.
