@@ -1,0 +1,577 @@
+# srt12: closed-loop throughput, reorder off/on x strict off/on + competitors, slow BITCOUNT/LPOS, 8/16/32c (mainline 14 Dec)
+srt12-c8-bcl-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-same-garnet-1 engine:garnet loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dragonfly-1 engine:dragonfly loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-redis-1 engine:redis loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-separate-garnet-1 engine:garnet loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dragonfly-1 engine:dragonfly loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-redis-1 engine:redis loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bch-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-same-garnet-1 engine:garnet loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dragonfly-1 engine:dragonfly loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-redis-1 engine:redis loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-separate-garnet-1 engine:garnet loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dragonfly-1 engine:dragonfly loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-redis-1 engine:redis loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-l10k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-same-garnet-1 engine:garnet loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dragonfly-1 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-redis-1 engine:redis loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-separate-garnet-1 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dragonfly-1 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-redis-1 engine:redis loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l100k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-same-garnet-1 engine:garnet loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dragonfly-1 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-redis-1 engine:redis loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-separate-garnet-1 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dragonfly-1 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dfclassic-1 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-redis-1 engine:redis loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-bcl-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-same-garnet-1 engine:garnet loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dragonfly-1 engine:dragonfly loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-redis-1 engine:redis loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-separate-garnet-1 engine:garnet loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dragonfly-1 engine:dragonfly loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-redis-1 engine:redis loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bch-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-same-garnet-1 engine:garnet loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dragonfly-1 engine:dragonfly loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-redis-1 engine:redis loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-separate-garnet-1 engine:garnet loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dragonfly-1 engine:dragonfly loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-redis-1 engine:redis loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-l10k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-same-garnet-1 engine:garnet loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dragonfly-1 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-redis-1 engine:redis loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-separate-garnet-1 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dragonfly-1 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-redis-1 engine:redis loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l100k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-same-garnet-1 engine:garnet loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dragonfly-1 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-redis-1 engine:redis loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-separate-garnet-1 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dragonfly-1 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dfclassic-1 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-redis-1 engine:redis loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-bcl-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-same-garnet-1 engine:garnet loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dragonfly-1 engine:dragonfly loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-redis-1 engine:redis loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-separate-garnet-1 engine:garnet loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dragonfly-1 engine:dragonfly loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-redis-1 engine:redis loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bch-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-same-garnet-1 engine:garnet loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dragonfly-1 engine:dragonfly loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-redis-1 engine:redis loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-separate-garnet-1 engine:garnet loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dragonfly-1 engine:dragonfly loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-redis-1 engine:redis loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-l10k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-same-garnet-1 engine:garnet loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dragonfly-1 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-redis-1 engine:redis loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-separate-garnet-1 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dragonfly-1 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-redis-1 engine:redis loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l100k-same-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-same-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-same-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-same-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-same-garnet-1 engine:garnet loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dragonfly-1 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-redis-1 engine:redis loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-tkro0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-separate-tkro1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-separate-tkro0s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-separate-tkro1s-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-separate-garnet-1 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dragonfly-1 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dfclassic-1 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-redis-1 engine:redis loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-bcl-same-redis-2 engine:redis loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dragonfly-2 engine:dragonfly loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-garnet-2 engine:garnet loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-separate-redis-2 engine:redis loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dragonfly-2 engine:dragonfly loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-garnet-2 engine:garnet loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-same-redis-2 engine:redis loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dragonfly-2 engine:dragonfly loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-garnet-2 engine:garnet loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-separate-redis-2 engine:redis loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dragonfly-2 engine:dragonfly loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-garnet-2 engine:garnet loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-same-redis-2 engine:redis loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dragonfly-2 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-garnet-2 engine:garnet loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-separate-redis-2 engine:redis loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dragonfly-2 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-garnet-2 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-same-redis-2 engine:redis loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dragonfly-2 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-garnet-2 engine:garnet loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-separate-redis-2 engine:redis loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dfclassic-2 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dragonfly-2 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-garnet-2 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-same-redis-2 engine:redis loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dragonfly-2 engine:dragonfly loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-garnet-2 engine:garnet loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-separate-redis-2 engine:redis loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dragonfly-2 engine:dragonfly loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-garnet-2 engine:garnet loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-same-redis-2 engine:redis loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dragonfly-2 engine:dragonfly loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-garnet-2 engine:garnet loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-separate-redis-2 engine:redis loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dragonfly-2 engine:dragonfly loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-garnet-2 engine:garnet loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-same-redis-2 engine:redis loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dragonfly-2 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-garnet-2 engine:garnet loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-separate-redis-2 engine:redis loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dragonfly-2 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-garnet-2 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-same-redis-2 engine:redis loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dragonfly-2 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-garnet-2 engine:garnet loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-separate-redis-2 engine:redis loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dfclassic-2 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dragonfly-2 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-garnet-2 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-same-redis-2 engine:redis loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dragonfly-2 engine:dragonfly loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-garnet-2 engine:garnet loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-separate-redis-2 engine:redis loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dragonfly-2 engine:dragonfly loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-garnet-2 engine:garnet loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-same-redis-2 engine:redis loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dragonfly-2 engine:dragonfly loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-garnet-2 engine:garnet loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-separate-redis-2 engine:redis loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dragonfly-2 engine:dragonfly loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-garnet-2 engine:garnet loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-same-redis-2 engine:redis loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dragonfly-2 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-garnet-2 engine:garnet loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-separate-redis-2 engine:redis loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dragonfly-2 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-garnet-2 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-same-redis-2 engine:redis loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dragonfly-2 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-garnet-2 engine:garnet loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-same-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-same-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-same-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-separate-redis-2 engine:redis loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dfclassic-2 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dragonfly-2 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-garnet-2 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-tkro1s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-separate-tkro0s-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-separate-tkro1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-separate-tkro0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-same-garnet-3 engine:garnet loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dragonfly-3 engine:dragonfly loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-same-redis-3 engine:redis loop 0-7 reorder same;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bcl-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bcl-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bcl-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bcl-separate-garnet-3 engine:garnet loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dragonfly-3 engine:dragonfly loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bcl-separate-redis-3 engine:redis loop 0-7 reorder separate;slow=bitcount 16 256 - - -
+srt12-c8-bch-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-same-garnet-3 engine:garnet loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dragonfly-3 engine:dragonfly loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-same-redis-3 engine:redis loop 0-7 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-bch-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-bch-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-bch-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-bch-separate-garnet-3 engine:garnet loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dragonfly-3 engine:dragonfly loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-bch-separate-redis-3 engine:redis loop 0-7 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c8-l10k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-same-garnet-3 engine:garnet loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dragonfly-3 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-same-redis-3 engine:redis loop 0-7 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l10k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l10k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l10k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l10k-separate-garnet-3 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dragonfly-3 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l10k-separate-redis-3 engine:redis loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c8-l100k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-same-garnet-3 engine:garnet loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dragonfly-3 engine:dragonfly loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-same-redis-3 engine:redis loop 0-7 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c8-l100k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c8-l100k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c8-l100k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c8-l100k-separate-garnet-3 engine:garnet loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dragonfly-3 engine:dragonfly loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-dfclassic-3 engine:dragonfly-classic loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c8-l100k-separate-redis-3 engine:redis loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-bcl-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-same-garnet-3 engine:garnet loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dragonfly-3 engine:dragonfly loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-same-redis-3 engine:redis loop 0-15 reorder same;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bcl-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bcl-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bcl-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bcl-separate-garnet-3 engine:garnet loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dragonfly-3 engine:dragonfly loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bcl-separate-redis-3 engine:redis loop 0-15 reorder separate;slow=bitcount 16 256 - - -
+srt12-c16-bch-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-same-garnet-3 engine:garnet loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dragonfly-3 engine:dragonfly loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-same-redis-3 engine:redis loop 0-15 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-bch-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-bch-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-bch-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-bch-separate-garnet-3 engine:garnet loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dragonfly-3 engine:dragonfly loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-bch-separate-redis-3 engine:redis loop 0-15 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c16-l10k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-same-garnet-3 engine:garnet loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dragonfly-3 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-same-redis-3 engine:redis loop 0-15 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l10k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l10k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l10k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l10k-separate-garnet-3 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dragonfly-3 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l10k-separate-redis-3 engine:redis loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c16-l100k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-same-garnet-3 engine:garnet loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dragonfly-3 engine:dragonfly loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-same-redis-3 engine:redis loop 0-15 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c16-l100k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c16-l100k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c16-l100k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c16-l100k-separate-garnet-3 engine:garnet loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dragonfly-3 engine:dragonfly loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-dfclassic-3 engine:dragonfly-classic loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c16-l100k-separate-redis-3 engine:redis loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-bcl-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-same-garnet-3 engine:garnet loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dragonfly-3 engine:dragonfly loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-same-redis-3 engine:redis loop 0-31 reorder same;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bcl-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bcl-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bcl-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bcl-separate-garnet-3 engine:garnet loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dragonfly-3 engine:dragonfly loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bcl-separate-redis-3 engine:redis loop 0-31 reorder separate;slow=bitcount 16 256 - - -
+srt12-c32-bch-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-same-garnet-3 engine:garnet loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dragonfly-3 engine:dragonfly loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-same-redis-3 engine:redis loop 0-31 reorder same;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-bch-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-bch-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-bch-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-bch-separate-garnet-3 engine:garnet loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dragonfly-3 engine:dragonfly loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-bch-separate-redis-3 engine:redis loop 0-31 reorder separate;slow=bitcount;bitmap=1048576;bitmaps=256 16 256 - - -
+srt12-c32-l10k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-same-garnet-3 engine:garnet loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dragonfly-3 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-same-redis-3 engine:redis loop 0-31 reorder same;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l10k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l10k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l10k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l10k-separate-garnet-3 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dragonfly-3 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l10k-separate-redis-3 engine:redis loop 0-31 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - - -
+srt12-c32-l100k-same-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-same-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-same-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-same-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-same-garnet-3 engine:garnet loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dragonfly-3 engine:dragonfly loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-same-redis-3 engine:redis loop 0-31 reorder same;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-tkro0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+srt12-c32-l100k-separate-tkro1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 -
+srt12-c32-l100k-separate-tkro0s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+srt12-c32-l100k-separate-tkro1s-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --reorder 1 --strict-order 1 -
+srt12-c32-l100k-separate-garnet-3 engine:garnet loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dragonfly-3 engine:dragonfly loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-dfclassic-3 engine:dragonfly-classic loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
+srt12-c32-l100k-separate-redis-3 engine:redis loop 0-31 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - - -
