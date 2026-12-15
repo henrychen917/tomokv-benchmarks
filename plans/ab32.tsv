@@ -1,0 +1,163 @@
+# ab32: the batching ablation at 32 cores (ab12 at 16 cores, server on 0-31) (mainline 14 Dec)
+ab32-l32p1c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024xg-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024xg-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024xg-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024xg-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024xg-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024xg-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024xg-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024xg-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024xg-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024xg-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024xg-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024xg-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024xg-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024xg-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024xg-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024xg-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p1c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024x11-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024x11-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024x11-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024x11-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024x11-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024x11-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024x11-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024x11-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024x11-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024x11-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024x11-def-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-pr1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024x11-pr4-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024x11-pr16-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024x11-pr64-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024x11-pr0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024x11-wb0-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-wb1-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-ep-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p1c1024xg-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p1c1024xg-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024xg-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024xg-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024xg-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024xg-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024xg-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024xg-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024xg-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024xg-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024xg-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024xg-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024xg-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024xg-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024xg-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024xg-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024xg-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p1c1024x11-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024x11-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024x11-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024x11-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024x11-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024x11-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024x11-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024x11-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024x11-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024x11-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-ep-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024x11-wb1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-wb0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-pr0-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024x11-pr64-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024x11-pr16-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024x11-pr4-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024x11-pr1-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024x11-def-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024xg-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024xg-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024xg-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024xg-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024xg-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024xg-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024xg-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024xg-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024xg-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024xg-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024xg-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024xg-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024xg-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024xg-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024xg-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024xg-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024xg-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024xg-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024xg-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed get 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p1c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p1c1024x11-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p1c1024x11-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p1c1024x11-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p1c1024x11-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p1c1024x11-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p1c1024x11-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 1 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p16c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p16c1024x11-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p16c1024x11-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p16c1024x11-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p16c1024x11-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p16c1024x11-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p16c1024x11-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
+ab32-l32p32c1024x11-def-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-pr1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 1 -
+ab32-l32p32c1024x11-pr4-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 4 -
+ab32-l32p32c1024x11-pr16-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 16 -
+ab32-l32p32c1024x11-pr64-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 64 -
+ab32-l32p32c1024x11-pr0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --pass-requests 0 -
+ab32-l32p32c1024x11-wb0-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 0 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-wb1-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 1 --wb-small-pipe 64 -
+ab32-l32p32c1024x11-ep-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-31 closed 1:1 32 1024 - --wb-policy 2 --wb-small-pipe 64 --net-io epoll -
