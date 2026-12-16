@@ -1,0 +1,2248 @@
+{
+ "driver_sha256": "ca9dc28b62ea52420177fb9c51dacd157531d985e7c06954a68e8083b2195f85",
+ "generated": "2026-12-16 11:52:40",
+ "log_root": "v11-wave/paper3/corr12/paper",
+ "records": [
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "3d11c24ee2fb9e4586bae01c89c98f1a00844cd2451c3c6fb943700f59c228b4"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "b29277fae388794f8fd4f1f8d0a26e90c508784d104f9ff2cadf3d2d982b222a"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "1fc0d62d0d99c9afabeb0ef5ebf748342e8f54359d290c9dbd731986e3998af3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-epoll__edge__-.json",
+   "source_sha256": "e1ac4a06415e54611bb05187ce1e449a5f7c11fdd49407d804141058d6cd9c4c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-epoll__ryow__-.json",
+   "source_sha256": "41d42d28095d693dae0d223da748eadfa9b689b0c52f399d1779aff3eb0bc929"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "5c013305527729a5861e4adb9f1548e953ad1e234d196997aa5b7dcfc3611ef5"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 2404 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__getmget_mset-control.json",
+   "source_sha256": "101efa6b6fea2dda1807d6da59bdadfc36e32b758218a902abf6f60b97e053df"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "cbd95b94f3edd4ffa3ed19c0c0d680014adce10846dc75df581159622352a36b"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 20 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__pipe_mset-control.json",
+   "source_sha256": "6127a155d6f5cce2b00a0202b91567a59134991791200024bb61ef8e0b38b50a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__seq_exec.json",
+   "source_sha256": "f353ce8807840d8ade0a5254c33e15d3b15cd7bd3cee65cfc0440486c3ca3e64"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=5 cross-key backwards=1 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__seq_mset-control.json",
+   "source_sha256": "e61b27fd6423e1c57e83e46e266742ad7ec9fc78c0d5ea256d8c352575486741"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__split_exec.json",
+   "source_sha256": "9a56fd666f72fdd118627ac4f4752ab8ee038d58f33e7822d3075edaab35e1ce"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 1240 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-epoll__tornread__split_mset-control.json",
+   "source_sha256": "634e4ab94c6928fcfc2a2572e4c9136c8050e26d8e71a330c1d48b2fc9e947fa"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "ed22edaca2e74eac36307fb1ebb58ef3b4302a39e4bcd2a07eb2d79bfc72abd1"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "5ee53d59e9069fc6d6371878e144223490dbea9a272fe542892ff4d57aa08c55"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-uring__atomic_torn__-.json",
+   "source_sha256": "9f94628b1dd979b4042326b90ba9819295a1c61f48f8942def5d898b9e499654"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-uring__edge__-.json",
+   "source_sha256": "390d97a64fc1fae1fb70ccd29903c54d4fd13fa25ee22194418c7bbffd145a1b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a0-s0-uring__ryow__-.json",
+   "source_sha256": "76291c153d91946cae556b51e02f13b776be5740e2373ec488966f11ba029cbd"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "5f9495989c65cab1de470d26f87dbe242751959677a3dd6892f456e17f3e8162"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 400 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__getmget_mset-control.json",
+   "source_sha256": "9e235b8ac1041cea2202efb60de847777f9f6576d1d0e7cd86865bc374e8d53f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "b148c34bf57c01217f8d2561a83757d8882a54d9d869a2d6d8c521cf78286d52"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 16 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__pipe_mset-control.json",
+   "source_sha256": "56df268a260aeb55bef03ace426afcdd1f9044c24814c62b4f740452d81af93d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__seq_exec.json",
+   "source_sha256": "6ea2d45d2178a3d42d61fcc54b3b74450135f18affc89aa57a9c95f4fd9964bb"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=251 cross-key backwards=1 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__seq_mset-control.json",
+   "source_sha256": "f803ea9b4f2c9859fa8e81150c063620b087ba1cbe4f65c95a8448f261dbe0e3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__split_exec.json",
+   "source_sha256": "cff01706b0f1618e4bdbdfe2039c877a366b45f0170cf4926819f4f6d7f0abb4"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 1224 (stop=max-violations)",
+   "record": "1s-rl0-r0-a0-s0-uring__tornread__split_mset-control.json",
+   "source_sha256": "d9d651695987f8b70154293220980aaa54b38c8c3b4ab9bdd9c2effab73538d1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "7df855d162fd8c624514a47d4188aad5a96e405200432e021db0eeab2f5298bc"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "770ff9a52b5b6844ac93a62bf69731c8c68ee2865fd013ed59b6544d83dfb155"
+  },
+  {
+   "new": "CONTROL-MISSING",
+   "old": "CONTROL-MISSING",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "08ca321bd98d169db04176633552853bf4c9ab4a26a2bc71417f65a9a7af176b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-epoll__edge__-.json",
+   "source_sha256": "ee4f76e0c6411bf10393c5ef9be3f132cb256baefe3beab02e32be0b0e4c051b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-epoll__ryow__-.json",
+   "source_sha256": "697d8355a415b1d20ee9734717bb57500af45bb48c37d6aeb6c649e666f1165b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "594289dd4c8464920a1007e792d10f698d024b83ca4708abbd8232a8387571c8"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__getmget_mset.json",
+   "source_sha256": "a2974f39c240b0950917c6a691d2aaa63d6a9117abc5735edf552be5c6458297"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "31ef9a55d636eba09ea15c3fab81585a18366ce3bef699c45094cb689ea21e4f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__pipe_mset.json",
+   "source_sha256": "cb5765999a6b507c79d86c042607289f3f6a33a82e963cb25c44b32ae4179432"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__seq_mset.json",
+   "source_sha256": "b4086721793eab59febcce7299fe896ed3c1acc5c305ff5b26fb1342eb636377"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-epoll__tornread__split_mset.json",
+   "source_sha256": "14951bccf31d9756033f352634a54c7b62cc78b762dd2953891343cbd1ef134a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "13297b0013f8b5bfec07a1298a6414ee03da94a93f7316d7bc828b9c06027266"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "8d429dad451c2af73f26e0a478d94b52bb41924bfa8ed3e6e95f9a64caf8763a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-uring__atomic_torn__-.json",
+   "source_sha256": "bf788d22e1d86c3092f333dd2af0e0503b4500d72dab55ec31667f86a9c18112"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-uring__edge__-.json",
+   "source_sha256": "2b843e4d9ea000266745ec04ee998582f668541e694eab4b0e963559bc577b17"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s0-uring__ryow__-.json",
+   "source_sha256": "acd4690ab2a52f12c6623906145609fbe78f395b893aa575253b58e8d956bb23"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "50a5f0aceab9cae46e9dd8b51782e67a6b8b94d7db8b2fd7a8fa2be9960ef9c8"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__getmget_mset.json",
+   "source_sha256": "2319f7774a6ff63b60e236448fcd5ce472f62fb843ef431906f5270e899a6d04"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "2412e7028225400247019321d42c5320dae47b106bcade0ec8a3a0f00d5275ef"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__pipe_mset.json",
+   "source_sha256": "e26716260d2a409258ab138af9ca5c7f80a106b6d7cf9689f5d4db1084711368"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__seq_mset.json",
+   "source_sha256": "299dfcff5bee7c851c2399a48f6e2758a52e88bd936da1fbb45de7220d4d4e00"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s0-uring__tornread__split_mset.json",
+   "source_sha256": "11df284f96cc6536a948d13ad047324710a889b59dd588b768ba67e3c997840c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-epoll__atomic_hazards__-.json",
+   "source_sha256": "c16e18ccdb9f8160b951754bf82bb1036f475a16557cfc0401c2df27c28b1f46"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-epoll__atomic_ryow__-.json",
+   "source_sha256": "f4dc16991c2b4a42fe06b82d6dd75da9208ee1f737d629b86e4e223131320f95"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-epoll__atomic_torn__-.json",
+   "source_sha256": "cd525ddc3a790b56639779c1086fa9ba949d0416faca5c8ea6fd3fc8db011c90"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-epoll__edge__-.json",
+   "source_sha256": "b9af332c80e10f9f43041290ebb10e27bfd12e4ab082bee624f2c7e96b12b93b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-epoll__ryow__-.json",
+   "source_sha256": "e83d15e276ca4ed50a09892cebede6df136439086ec534c424ce7500c06fbe2f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__getmget_exec.json",
+   "source_sha256": "c858d34d35ea80e24f89e8f8490c549171ea5ec49ef65f1128ec17c0d0dbde47"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__getmget_mset.json",
+   "source_sha256": "1801d8f6565188880f24179c08b5720d9730059a064d45677a9852dae2a3e1f3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__pipe_exec.json",
+   "source_sha256": "ddfa7b9933f38798fc927b8cc60a25a0727f4ac7f1ee83a07e2dab59360a0cdd"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__pipe_mset.json",
+   "source_sha256": "52bc7d0035724ff2abdeff0b764226705b514adc09b842121320d558acc85482"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__seq_mset.json",
+   "source_sha256": "0cb38a2b090ffd19a8d6c2a3dafeaa5789412a0b39155249d578e988b5358b12"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-epoll__tornread__split_mset.json",
+   "source_sha256": "27be31ef0e8fd616dec1e1c46e475b6bc27dd47eeff0b411e04bfc504c68d3e0"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-uring__atomic_hazards__-.json",
+   "source_sha256": "c1d818693cde09d74815d9ac477e2b2650b4c839f3d06ae4cc9096867c3b9b1b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-uring__atomic_ryow__-.json",
+   "source_sha256": "40c5392f849e2d124d50a63b9c67da4b95486b3c97c33c0b35d48bc69a8421ac"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-uring__atomic_torn__-.json",
+   "source_sha256": "3247093ead26d7112f996f12dadd755664048d58d68bc77323682d79a8b66987"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-uring__edge__-.json",
+   "source_sha256": "5ea8c2d0a6a3cfc3d248c07abdb082f8cd284db78c598452d1d8859c47eb1fa9"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r0-a1-s1-uring__ryow__-.json",
+   "source_sha256": "5e010f9354fba886acdb8438292e36e32201fff7cbd24506c1faa50357c10a90"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__getmget_exec.json",
+   "source_sha256": "fe925220ad3c0defb034894edcc3163965c167d3ecefb0789ddc4d23a070a514"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__getmget_mset.json",
+   "source_sha256": "9649ebbb8914e9b4505cc71c632c80011d6e4d43408bb1935c194854cc99930c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__pipe_exec.json",
+   "source_sha256": "faaf0e55107b04797630cf2257856f2d6d3df3ba0fbe65995a20822ff33ca8c1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__pipe_mset.json",
+   "source_sha256": "2052b224afc8f2f0b5d0d0e07e6f78ad03ff1bf11261ebd0414ff7448020397a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__seq_mset.json",
+   "source_sha256": "eeac16c6c8edbf7488d882c515fc6cc2c397cb16e05dd837d9653d4304169c64"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r0-a1-s1-uring__tornread__split_mset.json",
+   "source_sha256": "0960c48955ec55b8a2e89a43e25daf1b7cdef01b941a244d95f7b288a029092e"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "99ffa9824c0366dcc51ac166cc7709163b4bcc621c8bc3144b00539f749568ab"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "bb92ffbf07bc26b52c8d5e8cae1217d22138dff8c7d1a64488bbf40575890489"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "078a3be5b4f99dd3f4bf4d4cc3ea21c8b2d0933336b36498a0317650fa797a18"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-epoll__edge__-.json",
+   "source_sha256": "296b9908de2041e22bce09cdf63a8f0ef2f83bebc1a1dd62601c4f164d04108c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-epoll__ryow__-.json",
+   "source_sha256": "6da5486111c240bdbd90bc9c7d1f799ba0c342a3063018bab0900b184de660ab"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "574aff148af6f2a96c5dc4b1c125a493e8f423a183fc5f896646136383ea6940"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 12796 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__getmget_mset-control.json",
+   "source_sha256": "c1142ec176f22fa33c92c4a0a45942ceb838f2a1ea067f16875e2636131c90c4"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "9be4561bbd6446d15083d482565bf518aa94da392e37e7457034e2ac860d4986"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 3329 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__pipe_mset-control.json",
+   "source_sha256": "60fd3a8448781cbb6af2cac5ecdcb37f1bb9e20992c59aaaa92191145f77ddd0"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__seq_exec.json",
+   "source_sha256": "c7fa6618fb388a4ab26369ffb36254e9db2f59b56438ce15e6d9c78f331d7889"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=3823 cross-key backwards=266 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__seq_mset-control.json",
+   "source_sha256": "c428af79f380b37d85abbdfc56961ea481623c628e172667574a44bacb1b7da5"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__split_exec.json",
+   "source_sha256": "3947df80a272e34ec8d3ae7c40d1c270e062a148da1ee7f8fc0ae2a5e95498e7"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 1917 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-epoll__tornread__split_mset-control.json",
+   "source_sha256": "eae2e83505b738463988f24a893516607102e350818fc7e2867722516082a9ca"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "e92a9634d8229965e6c7a51007f8a03c9bad31b701d7e310eb6a6750063c3b0d"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "a891475f9e9e8d9f3ae65aaafe0c91c38a6eb960f438e1c9d7e89fce73b3afd5"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-uring__atomic_torn__-.json",
+   "source_sha256": "477c44d834d68ac69748abd0ddfc32a108c42ed7080480a41ed5e527be7d2fb8"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-uring__edge__-.json",
+   "source_sha256": "518ae4e6a81a750b3071360f8bd0ea9a92bd20316cb5767f368f537716f6f03e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a0-s0-uring__ryow__-.json",
+   "source_sha256": "198f9afbdf50590ddefabe3aee360728f0452fb2a8777186c9586d39ee9050e5"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "afa34d7e754c4bb572747474bcece4b43f07770d54e88e3fb2583e6bfa087b1e"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 122 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__getmget_mset-control.json",
+   "source_sha256": "227427ef1f1b0216843328f894d501719649a92d15d3446e02b6a771e50c0868"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "db5a8da40b41090064e71e7ffdc36b7fb79993ff230d916dadc5e4bb252bafc7"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 5404 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__pipe_mset-control.json",
+   "source_sha256": "fc0832cd3f0d16ace7f533123117f52552f10bfa82a8aa67a144a27f741e1751"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__seq_exec.json",
+   "source_sha256": "fff7f49b7a9b60738e6128f2adb14e498bea11fe2141851bb856b3d5ede3d08e"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=1768 cross-key backwards=162 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__seq_mset-control.json",
+   "source_sha256": "2fb78ea447dd75111038d6ea9b21a31c65e5cad8e79ec84761797831211ab8fb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__split_exec.json",
+   "source_sha256": "6976dfad49f39d0e3d9e92ebeb84bd2e4345b1dc9921d5f4d10167cda57bca5b"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 2269 (stop=max-violations)",
+   "record": "1s-rl0-r1-a0-s0-uring__tornread__split_mset-control.json",
+   "source_sha256": "cb3bbf6cbdf9789abb9599391ae14cf8bd89c1496630164f6169724fb3b891bd"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "fbd3a7e274dac673444f1ce6d393885be5110083ef0005ba00df9ee0322387a8"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "2937d46a3bf9c64eb5f995ba4780b6cefba661b19532200f7cc44ba33c0b8cd3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "377a9af683187e8f3a2e900d2eba4f9070a3acb4d8cc4ddd0985195fe5189710"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-epoll__edge__-.json",
+   "source_sha256": "b46cf1bca56164c47e53448463ff7fa2dab029d52c7f53b58d3d79ca6911619a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-epoll__ryow__-.json",
+   "source_sha256": "d6d08f4169c87916042e1919d3316d356ba22467e5fa5821f1ce2e02651da0f0"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "f57315b2b2200c82d5fb7ec7e458f111dc7579da3f2d7ea6fd6a6415bb7346a2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__getmget_mset.json",
+   "source_sha256": "b5aedd102d673eca4c6d05d134a55b04349d22bc39ac0d0ed3e439b5d8dbe8f4"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "900b9ba06326418e5454999c081e37af09c8736c55afcfe41829568f3b91682a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__pipe_mset.json",
+   "source_sha256": "d24a1ffce4ff464a47cc3a614e4066a1fc1569130b535a47f777afaf331cbf3c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__seq_mset.json",
+   "source_sha256": "d3ad7944aecc9767735416308038b49431f973ba7ebd8b1627bd436132ca305b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-epoll__tornread__split_mset.json",
+   "source_sha256": "277b74cf18e49a1603508b8ea6fbaadf51435b82a7dfe803fa9de3f8ffef8380"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "ecf53403d8893b23885c5e1c967ca028628464a03e86b5c926f52d6a799b7190"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "c7295551903aefc75f3cc35e02c4980736a454db81552d597acaa83104b214b1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-uring__atomic_torn__-.json",
+   "source_sha256": "96a98927c87febf1aa0184e12b22f7625a40def6ac73afec8e05e56da93e67b3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-uring__edge__-.json",
+   "source_sha256": "4da6a6a1592a843b777d83aed7ff1ddd5aac269aa4fcaa9f6d6568bcab3e3c5f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s0-uring__ryow__-.json",
+   "source_sha256": "bdec8e3386f1bc46ff7fa3ef45436e2a54e3e8fbca1c814233ad4d91981fa5d3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "c3ad5a2474edca143ba320bdd3e1466da3765bd625987de4c801fe4a2ddb892a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__getmget_mset.json",
+   "source_sha256": "7992104a78d43ba61085c1e317c1f569534f980f1b802c5befea8a4819e70c45"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "d30080560f564589401a7efd03e0b6e38fa55adc3f50edf2896a68651c38e5ec"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__pipe_mset.json",
+   "source_sha256": "d58ec4de8de5e12d4bd791ffe8444c0bfd5ca5bafa886f2cad0637cce111dc7d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__seq_mset.json",
+   "source_sha256": "9430c121431ad1dd02fbf3c0bd49de6bea6c957b5fcb06ab9759f4baf9d6525c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s0-uring__tornread__split_mset.json",
+   "source_sha256": "f497768e9f82d40145470965079c16873794413b776857702c065530c8fd4ab7"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-epoll__atomic_hazards__-.json",
+   "source_sha256": "f0b39a2e2c0f1b75e09560fd1a7cf5916210c342c817f687cc6a54554aad9e3e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-epoll__atomic_ryow__-.json",
+   "source_sha256": "46c41e6c5e2b25ba51383882a8e6881b60f783c23cc5bc372cae4c420348905c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-epoll__atomic_torn__-.json",
+   "source_sha256": "8f1ceabaae69a28bf23571aa48178a4d99630dff44f33d28180a2f069e900aa1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-epoll__edge__-.json",
+   "source_sha256": "6878f32114ccf3c3b5000700791784fda2a0e10169a73d02fd40a159efa7f894"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-epoll__ryow__-.json",
+   "source_sha256": "dc00abbaa3cc0fd2219428ce5bd9cdbe6a6d986b04e6124f800e2e213126c3f3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__getmget_exec.json",
+   "source_sha256": "534256833f0aa81fd818cfcb76ba6ca1eb7ebd509666559d4cdcecae648fcd0f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__getmget_mset.json",
+   "source_sha256": "97f61277d1579dd2ee43568a73edc285e90cd7ad9593812c8f9720b83c79474f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__pipe_exec.json",
+   "source_sha256": "bc58a818cbaa6b87b482647d29168e0b4aaad4ef81f85d67a527532f2193e3bb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__pipe_mset.json",
+   "source_sha256": "7c50df055c6870040be30ae271c248d634fa2b8ec83044da44aca59380034b5c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__seq_mset.json",
+   "source_sha256": "2aeac3f0a4e4b2ac70f82fc931f686c117929cae55bc58ca7a568a49707690f2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-epoll__tornread__split_mset.json",
+   "source_sha256": "28b27cf52ea04ef66fb46606990f3334853c6d8aba93752f7d0f79a1ffaa1795"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-uring__atomic_hazards__-.json",
+   "source_sha256": "f7c3e33221cb8dc55d8fa9dff5054376584f1155274c62a7d00aeee7c6c57d03"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-uring__atomic_ryow__-.json",
+   "source_sha256": "627994ee710665e3766ee8869b90f7acc50be8c942d81277c38f327698c74149"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-uring__atomic_torn__-.json",
+   "source_sha256": "263ce32cbef93f6a56c49b4d09de67e415ede34be846bfdfc9b249e715e2de02"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-uring__edge__-.json",
+   "source_sha256": "6118468b6ab7d407a2c731f58cd671df5e8e624682ffbd2bdc5d9ec687addaca"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl0-r1-a1-s1-uring__ryow__-.json",
+   "source_sha256": "0531dd86709e3e41a4e73d1ba46b65993a9dae5e2cd305bb568a743431bec47d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__getmget_exec.json",
+   "source_sha256": "061407f49acb9d1eb2ef6b7024c8c05194add37519c1fb0e3096ffb1735bf548"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__getmget_mset.json",
+   "source_sha256": "6dde4858ab0987e0c3c3f9661b57f7cb5cf9f3ee5695dad45bde477210db4c3f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__pipe_exec.json",
+   "source_sha256": "155410dd7857801f0f06e323ccf84523743a6042f9dc0aac182d04f7fac6985f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__pipe_mset.json",
+   "source_sha256": "1a92f8c380636daeb5e1b428300f49521e0d105ff8659073450e15b4c01c9c2d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__seq_mset.json",
+   "source_sha256": "05d355660622ef9b22dd21579499f833e90effd9c3994cbd09cf614d36f63042"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl0-r1-a1-s1-uring__tornread__split_mset.json",
+   "source_sha256": "2a36fc1c376f37e2c7fdbb437e642fcf3adb9d3764e1155275cbddfde7a788b2"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "91fa6d0afb0152319cd200132d1f3bc500400596be6f079c4f8c029f940af76e"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "21d0406f344b53a196b68c92e2866f961bf3c23ddc926f02ba3df332ddaa38a4"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "9eb139408369aa39458936e856c41809c97f4710fa78365a5584957c3d53552d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-epoll__edge__-.json",
+   "source_sha256": "d43ca171a2fb7c508a1fbeec2fc99e70f39bf3bde298167b419a0128bd6090cb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-epoll__ryow__-.json",
+   "source_sha256": "31b332a7176b31d53f3b0413cdfcf8422c60920f9184a140fd8dc9f58ea7328e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "bf781d1b82c975933a81849ececea3644930d81cb4073ce29f7e8d3e04c1619b"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 13318 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__getmget_mset-control.json",
+   "source_sha256": "ea58456a1874ac6b1424b6e347ea18ab9a7b418b98487c02af034930fb9d0883"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "cccd655d3412da35d25b6e275b1200276c580cfcf8d7c3f815f430a4b636a841"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 11465 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__pipe_mset-control.json",
+   "source_sha256": "2f3f595934e1eae680842775adb93c6b0a75babe8c034947fc5cc1cfe7908d6b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__seq_exec.json",
+   "source_sha256": "9839297ee354e7be93fcffec20544a03209606b7b1b93d064db342f010f4ba3c"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=7957 cross-key backwards=6057 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__seq_mset-control.json",
+   "source_sha256": "3c4326bbf992be74793bd685310a40edd728e7cf6552eedfbd68c0225e6652b3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__split_exec.json",
+   "source_sha256": "2214469d880f32a0ff41a6786ef4a6f05dec7e3b5c0fe14170bcbeb395ac1dcc"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 18144 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-epoll__tornread__split_mset-control.json",
+   "source_sha256": "5e5564ab4b4151ecfa95d39cf65cc3dd473cbc052ba5dbc0d51416dc159508de"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "0f66dab57f7d46ce782c8f6b5def10737e25faec9cea5293f4b814cf2c2f7a16"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "0062563a37ab7df0e3818409db50e3768e40f0b83ecb04918695414298087090"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-uring__atomic_torn__-.json",
+   "source_sha256": "ddaca71fc50e7b65cfd5f0ecb9c21fbd6c8133d238628b89b315dca2c93b28f3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-uring__edge__-.json",
+   "source_sha256": "d88b299f99aeb00c5e97f856a7e7a34ad055bc40db61196a038643d472562611"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a0-s0-uring__ryow__-.json",
+   "source_sha256": "598ba00a2a8ca2b52f9b96d8c913a268dbe9ad0b9504f6a04608137a1aae769a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "9f0e48b21a39511a790235f2bccfc3803548f6251613b9fe4f0fc1ba59f594a0"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 6637 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__getmget_mset-control.json",
+   "source_sha256": "be5a8f6445beb44712ca5cba7aeb98ff4dcd19332faa6acb127c09d29753094d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "cb3fb6fbbe95d8aecd3447a8a99dc8423002335ffdfb50bd8e6eaf7e2d49cb46"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 9710 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__pipe_mset-control.json",
+   "source_sha256": "491a8efb5330e50913b6ee6bbdfdb7638b60aa95e775c4fab22500255cbc7d24"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__seq_exec.json",
+   "source_sha256": "d55697abd833a1a59cf5976c5be48e6b8f402401f83d20bbdf0d4174884aa44e"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=5480 cross-key backwards=3334 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__seq_mset-control.json",
+   "source_sha256": "9287f349af670b2eee39c8efff71710bd93191e6c14875aa411aef0c10134b8c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__split_exec.json",
+   "source_sha256": "60579bf897022fa68b3292fc275109826c4ad988f68ab30b7fd711a93e0fa4c7"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 10852 (stop=max-violations)",
+   "record": "1s-rl1-r0-a0-s0-uring__tornread__split_mset-control.json",
+   "source_sha256": "9673e281b0233c259b35914c65a13d1e1e43fd18d71abf9afdda774ef927b6d6"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "b1568b8993f9eea63194eea87379f539e40881800ceb732ed0c05491cc350f75"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "2a9bcb18f21b5e72b87cf3a647b9ec5f4c9883bd25c62035acbacaca515c4f6a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "6f892a8dd2bac6e7de06527e3af941b358ca2368c03e366e4d5dd614b714ccd3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-epoll__edge__-.json",
+   "source_sha256": "f63c108257abcb225a2ec9b217e1e585b36d8150d78a45196b215440012e840a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-epoll__ryow__-.json",
+   "source_sha256": "d27b8ce11fccb002a21813ebc3ccf1fd665b24768cfb676b5060f2ab71f99090"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "a1d586bad305cef8750e05c585ead6139fee098df796227c0c3a1d8750c22402"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__getmget_mset.json",
+   "source_sha256": "aafb283b03900d7faa1efc79c2fcc65a2f60648184bd1eaff094e015a24b48dd"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "020b0a59383f9154335d5e052edb7c8d6f3fb17cb1dde01ca5c628d58cf1747f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__pipe_mset.json",
+   "source_sha256": "0aa04d376073eca1d8f39790b7782ad7a623bacf0699c99e5584cbe1349ce533"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__seq_mset.json",
+   "source_sha256": "b1873d76bdb836dcebaa253247f6ad554a61b4b2a6105a45fe28183e19e39043"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-epoll__tornread__split_mset.json",
+   "source_sha256": "9a4aaba70b2430849ac13ffd8968cef5d1330e2e4cf0ad91a45354452462a4e4"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "319213d62acfc99f37029570df4e853ec49ada49538ab28fe48006b9c05fd9df"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "0fb8355a37699f76f17af189b5b8350f58b52399f1551db12ee7cd66e0782aa1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-uring__atomic_torn__-.json",
+   "source_sha256": "8b70dcdb5aeabd5e0de0f8e82d38409ac01310efd44a0fcb879daac0af22118b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-uring__edge__-.json",
+   "source_sha256": "9bbdaf94433877762979877d34cffa4109a49668b868bc982aba5a1478a917fd"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s0-uring__ryow__-.json",
+   "source_sha256": "9cf13e2938bf102d147ed9613229d0dccd99a9bf7e3877c6bec82bda3fc9a8ec"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "4f64d0afc910d67128bf7b71a07537614be3c63ef600504ed3f6f62f95f19a4e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__getmget_mset.json",
+   "source_sha256": "1341f6881d7151481bd50650c7f9ee1ae9f895f0644f4386908acda6f9f715bb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "c0cde9d1321fe2face797c69428cfa55057a9b4c380a30f2124890091d5d465f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__pipe_mset.json",
+   "source_sha256": "3f5490fb690c83fee896027ec4465aaf379483da4f78952203bbfdf6326fda3c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__seq_mset.json",
+   "source_sha256": "ff637dca66daabc5251e7ae5d637de3c049c4bb69b10990d9fa408e35578cead"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s0-uring__tornread__split_mset.json",
+   "source_sha256": "a5e98bd24d4f03ffdb558a48fd6422882ccea0e5698a5502a26689e84af146bf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-epoll__atomic_hazards__-.json",
+   "source_sha256": "745a5aff75e86ce947eb506fdb8d72253e9dff8c97b926de6ae802f15ec6b7d6"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-epoll__atomic_ryow__-.json",
+   "source_sha256": "2676518298cb0eda343f223c06008ed3941a83ef2574bf641ba8c251c72f5973"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-epoll__atomic_torn__-.json",
+   "source_sha256": "b33e2495c45545579345e8c34f5c47d3a2acbe74ef8ff3a6be311bfa516fe082"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-epoll__edge__-.json",
+   "source_sha256": "94c05d73b44d8367092d533700f7aacc177b6be6f5b1ddba0d83ab017ad41e39"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-epoll__ryow__-.json",
+   "source_sha256": "92f97f1e64e6920ba041e208022a5675fb3dd6f43b289de582bf30cfb50446e5"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__getmget_exec.json",
+   "source_sha256": "8ffd9b26e34d99691fccd48ba1b06720f20cca6df4f92a6dc7ee3e661a60c915"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__getmget_mset.json",
+   "source_sha256": "9cfd748142d991a9ab6427cd5fa3595af50f9252d966ee9729bb45557313eb3f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__pipe_exec.json",
+   "source_sha256": "a685ebf97d2d62679f1dea667fcc28271e02e75f5c7e41d85335115e8089c7be"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__pipe_mset.json",
+   "source_sha256": "9c39e72c49633dce1f1b65a6087a2446d585047975b3ec1ac3c075d3110a9d3d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__seq_mset.json",
+   "source_sha256": "5738945ca55ca6925b796b0a1e5ced0b04ec72f6dadd13e53cdfc85f39f95277"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-epoll__tornread__split_mset.json",
+   "source_sha256": "70cdfd0823ec5f4e3493d361244f755be55c688f0822db6272d44bbb83a534ad"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-uring__atomic_hazards__-.json",
+   "source_sha256": "f3fbc407b196e137f20bd25d65cc451e1230314b96b4d1e0f937756873acaa28"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-uring__atomic_ryow__-.json",
+   "source_sha256": "3afaed8f6ec4bca9b306fc6d24933c0ac9d4381b96ae4538b5414180eb1d2e44"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-uring__atomic_torn__-.json",
+   "source_sha256": "57fcea182351e587d5d9b92bac26e30e7e61723742395b3e6ccfa1e52ccaa4a6"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-uring__edge__-.json",
+   "source_sha256": "d02b3bdc6af60b33a26d953d002733edd4081f55254902cb1f0ae92c583da472"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r0-a1-s1-uring__ryow__-.json",
+   "source_sha256": "ce7e85e4e54bb210d8496108c973f4bc994e1c5be672d3e84f535b5ff2aff49c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__getmget_exec.json",
+   "source_sha256": "8a77536dd1601dc61308dff2db56ee70e11b19056cfb0d2c3fd83ae030f3d885"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__getmget_mset.json",
+   "source_sha256": "9cea2003ffd20122bb9e9bc51dfffefd67fa48a410d4abbe18073562d2fa2f93"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__pipe_exec.json",
+   "source_sha256": "0ba4c840fdd01c81ee683c66d84069471bca24323e8b8231c2134b0d1f5685d1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__pipe_mset.json",
+   "source_sha256": "291d04a99c4d11ee877d93941f0ee09b5a1f065f390b4fac15cb51174f60f622"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__seq_mset.json",
+   "source_sha256": "32709adb4a175ca46b57c98db8a399e3d3d5d4a0ca228cd56fc338a33ceb706d"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r0-a1-s1-uring__tornread__split_mset.json",
+   "source_sha256": "a56f0631dcdbe77a941d6e684c8d3e7877beee206a5b5c5527b8956b2600332a"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "220293f5f1ca1516754c822368122c5c5186ddf4946c522fcd0de22b1ed141f3"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "0a5ebb3b0ffdc38de142947d314491bd07c19b7fb921baae5045d3002f22ec43"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "3245672bed3f60c939650f33958449f0fc00724f741f6f039d4a0c54530a8a31"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-epoll__edge__-.json",
+   "source_sha256": "836b561f3d90cb3cd1bc51407c01725fa09806aa86ae55f335725622b94d6e34"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-epoll__ryow__-.json",
+   "source_sha256": "26cd722e4718556faaf02c15060005c80f55d3cc86cdbee3e4a01761b58c692b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "33ee6a06087799f4fa4ac3fbd2b1f6022883ce24aa2045d384163b7948571d16"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 15921 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__getmget_mset-control.json",
+   "source_sha256": "20c314067d3248b5adcb1df3fd6be79c2eeba2c8ce9f26c0b7c1d125f006a176"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "fcd092b87642d3c8a0bceae82a3b67c8d7eb145ae5d8128b9e8478ec7ff3a3c5"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 7543 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__pipe_mset-control.json",
+   "source_sha256": "498c52f4dc3770a42a308842d8766adfc70fbd73c5bbf96f259cfc576f4643fc"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__seq_exec.json",
+   "source_sha256": "6a2e76ecfec3432f2d30c998a94e9c2352025fe2f247ce8cf92c00afc309175e"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=16741 cross-key backwards=3376 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__seq_mset-control.json",
+   "source_sha256": "9c8fcb47bc0b60996efe89ffdf525bf15aeab228cd3e925dfe871b8579e9a63f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__split_exec.json",
+   "source_sha256": "e844915b2cf0f2a495090e3c9800856a4948980aea3f9753da87850cf34e083c"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 10312 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-epoll__tornread__split_mset-control.json",
+   "source_sha256": "8e5542a75de32b02bf1739896ad232cca96afaf92ab96593487e5e9975b36470"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "676b585abf76a3b61cc6d90c446556a11650c57260dcee9f4a4046af14472f49"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "03a911e4af1ffb78777e77b0d710e523e4ec9f49de56dc25c03a9c831df7f2db"
+  },
+  {
+   "new": "NOT-APPLICABLE",
+   "old": "NOT-APPLICABLE",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-uring__atomic_torn__-.json",
+   "source_sha256": "1458a1313df48ad174bc606773ce49adcac4e3c4992d3c7cf23af79645dabb6a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-uring__edge__-.json",
+   "source_sha256": "9e42c1ce5f966de5ca734acb37361d5bf18e29858334e936e087af4e98123a9f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a0-s0-uring__ryow__-.json",
+   "source_sha256": "c9367817974a87d4089e725f7b393dafc9284d27550731ff8a1c53f7988355a4"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "a9cb49e4655fe20162265d3622325990aa95647fd51cfd1846b70d512c47265c"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 16670 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__getmget_mset-control.json",
+   "source_sha256": "8cf4cbbc177b346ec928b94133d6d58cee7ab6a59d6282edd8c88b718d29605a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "5588cfd054d57f131a5b7521756e10c5b9f071ead5f058c969cdbb049ed1cfda"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 15373 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__pipe_mset-control.json",
+   "source_sha256": "f8a34ffcd79da12aebb0e3d0621dd0263084c82513e9766668d006fe38e45f7f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__seq_exec.json",
+   "source_sha256": "9b87bbfa3329801bb5945ebd13de5cf9935bfb0121e3ccf5367261c3b2347785"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "FAIL",
+   "reapplied": true,
+   "reason": "expected control anomalies: torn=15686 cross-key backwards=4765 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__seq_mset-control.json",
+   "source_sha256": "9d023f325a2723526b48066b46406eaf31c5c48f727fdeff314c832e99a08429"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__split_exec.json",
+   "source_sha256": "e351885b4fc74c23ea32f6eafa497641d2c4e7e66231614700e2d8dc66573e97"
+  },
+  {
+   "new": "CONTROL-OK",
+   "old": "CONTROL-OK",
+   "reapplied": true,
+   "reason": "expected torn pairs seen: 962 (stop=max-violations)",
+   "record": "1s-rl1-r1-a0-s0-uring__tornread__split_mset-control.json",
+   "source_sha256": "252722d7fb88673262e3e5e93496344acd9eef500e8a3b99ea379396ecb8f67f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-epoll__atomic_hazards__-.json",
+   "source_sha256": "96c755f9666fa89e33b9ef061b7599ceae9b8ffcfae8719a26201f477d4bed87"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-epoll__atomic_ryow__-.json",
+   "source_sha256": "9125aed5b75881acc522d41da65937c4978cbb41fbb384641fc01b31aec0fcd6"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-epoll__atomic_torn__-.json",
+   "source_sha256": "4a00355de069bd36372fbc0d415be5e79ad7179eb389415baab1f9b040820277"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-epoll__edge__-.json",
+   "source_sha256": "2562875b991d89b272b47fcdbc438e68f0b9e34e503617f77f46ac672bdf9657"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-epoll__ryow__-.json",
+   "source_sha256": "e2716a05450489f4506f68cb629c14d96f62feca089a74a78799f6fb30d4a3c3"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__getmget_exec.json",
+   "source_sha256": "9dfe7bee68035106d1b7c15f1fbdd607dbe34e9115044dcd4c5000ac37eb728e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__getmget_mset.json",
+   "source_sha256": "991bfef6df97a03eeffa17aca1e22c0f75b4dca617cb10b755435f906b6bda9f"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__pipe_exec.json",
+   "source_sha256": "2bd899fb67bf347030216b87ed03cbd069c2f165361c3d8717acf48bcad609bf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__pipe_mset.json",
+   "source_sha256": "6c66466ad641b86fdf9470a4242369c424b37f30fd02d16fa68fa4f8a2570dfe"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__seq_mset.json",
+   "source_sha256": "502d387605c4f8dda373b0ea8d638895c8d31c03416b28644fe451a040ff10c0"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-epoll__tornread__split_mset.json",
+   "source_sha256": "0dd8cdb7148be286ce865eb75364d4247e9bf65b95ce25b9534aad7781832a1b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-uring__atomic_hazards__-.json",
+   "source_sha256": "4af931bb6cae43b39e28ccdfaf057a0147275317bbc530af0d985a7b49b08667"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-uring__atomic_ryow__-.json",
+   "source_sha256": "dd6d7f0512ccfc9505be63d664b13510a9de0c3bce1b781985911d6e0ef5fc55"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-uring__atomic_torn__-.json",
+   "source_sha256": "139e53faa77612f70cd15c51d2a25be8a8d20b7045386c3797ea80dc0b93ab28"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-uring__edge__-.json",
+   "source_sha256": "3f0eaaef9813eb0f14373e229a77b67afd9a41ba32c783205c3f5c2ab5eb3495"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s0-uring__ryow__-.json",
+   "source_sha256": "2055220e764a4b2753981760a3fc766762f46aea21e4c58c5499c57cb90397cf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__getmget_exec.json",
+   "source_sha256": "572a5f9bcbb0f8b346eb68cb3dfa586cd6877c494471741a17855578e716cfbf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__getmget_mset.json",
+   "source_sha256": "aca5f9ae3de626c5ac61e71c360c7aca6d94fadc9949b57351e16d88e14560e8"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__pipe_exec.json",
+   "source_sha256": "7737285f4fd0c01ce46926836c516b98ac5808202d3d8537a8354cd83d4eb9cb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__pipe_mset.json",
+   "source_sha256": "24fb757281ad8ee87d264aac0ff5b5a51bf9cdb8f517c0129f32dafa32858ef9"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__seq_mset.json",
+   "source_sha256": "3ac86410bc185099deb4d0dc41b7cc89b57285ed497607d32d43193ddf7a1e0b"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s0-uring__tornread__split_mset.json",
+   "source_sha256": "52d19e95a37008e8d1876c1bdb68272af6318151a1bcecad4649e9416762cdb2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-epoll__atomic_hazards__-.json",
+   "source_sha256": "f251e33f2ef6303f132d4f34b15db936c90d62f26b339a5a95f2fe254bb6c8c2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-epoll__atomic_ryow__-.json",
+   "source_sha256": "7044dd95213faee9f75c9e1021c3a32be5e1957b952f959b042fc5fb9cf05efe"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-epoll__atomic_torn__-.json",
+   "source_sha256": "f77972d52c75491e0776bb4f4bb1fa5c423a2f32b96762ebdf17aa8df4a5336a"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-epoll__edge__-.json",
+   "source_sha256": "353e06ec0f5fd5bdd802d64812f697325dabd96d02eb910e50fce17bd82f0acb"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-epoll__ryow__-.json",
+   "source_sha256": "98cd4dbfb50e85a5ba0e7b08b57bb0832bca055ca391a398a2ab836ca692b595"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__getmget_exec.json",
+   "source_sha256": "530b8ea28005f7dcf9f58162d2591692f0bbef48a5f95e5daf689087dd7107e9"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__getmget_mset.json",
+   "source_sha256": "eaa69762586a498068f70beed97f7056f75981cb5486a35d4a1411b8442be462"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__pipe_exec.json",
+   "source_sha256": "cb0a46dacb5dae2f6be075e655e3f651415e9607ba107d907be7b2585095e102"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__pipe_mset.json",
+   "source_sha256": "dd9f9225f632e3fdb79a5aa0317a30d9b28eaabc23f947f6d6433f0a729ef2f2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__seq_mset.json",
+   "source_sha256": "3f871d9d623e17f301bd0fd0e3f87638731f9ae3d52f14de3e74abffc941da4e"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-epoll__tornread__split_mset.json",
+   "source_sha256": "410e1e827ee4043fdcc4e32c2054c7ffec78f9d9d6ea982d14f266fa597c65a2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-uring__atomic_hazards__-.json",
+   "source_sha256": "67f880a82f33fd5e9ebed7550c25388a31a4ea2691202ad66b52da84257013be"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-uring__atomic_ryow__-.json",
+   "source_sha256": "327cc72420595e52c10d059372b0bd9469c2d54f1ca2ac21f4caf803154e1839"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-uring__atomic_torn__-.json",
+   "source_sha256": "af79571d42c3a21714332884948c9fc1031e3931ef5f788872e878131b92cd68"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-uring__edge__-.json",
+   "source_sha256": "66bae11d2a0af83cc9ec9d5964e083725005ff937145fa19e9a8c56978b4b0e1"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": false,
+   "reason": "verdict rules unchanged for this battery",
+   "record": "1s-rl1-r1-a1-s1-uring__ryow__-.json",
+   "source_sha256": "15e876eefffc1b404c47538472cbc4230616d01f5d698ce5937450ff0272c65c"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__getmget_exec.json",
+   "source_sha256": "2c97ff747f5dadf96aa2094ba10ad0e5c376a7fe534a231ff292b775b76deddf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__getmget_mset.json",
+   "source_sha256": "047d314a6b5b80b91b3bf489278d339ddde1e32dd5738cf89b74c434a0940413"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__pipe_exec.json",
+   "source_sha256": "951941b877aa518cec228ab08e1cfbe2bc377d42db69d10e3146e65b0c925af2"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__pipe_mset.json",
+   "source_sha256": "b10e96ff1fc4a84cedc38d52642dc1566d88dbe59a75f9e8e12b60eb4cd0d2cf"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__seq_mset.json",
+   "source_sha256": "596d88f6328163a2d0cbf419148b5018e636ccde431fe7ed71531a65e52f9202"
+  },
+  {
+   "new": "PASS",
+   "old": "PASS",
+   "reapplied": true,
+   "reason": "",
+   "record": "1s-rl1-r1-a1-s1-uring__tornread__split_mset.json",
+   "source_sha256": "8b93dcbe26e1e2042860c2052db7225a0d8ddfdd86681481c58e8c8372ecc8bc"
+  }
+ ],
+ "source": "v11-wave/paper3/corr12/paper"
+}

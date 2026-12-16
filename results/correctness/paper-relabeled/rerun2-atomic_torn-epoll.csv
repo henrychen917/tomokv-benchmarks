@@ -1,0 +1,2 @@
+config,mode,read_local,reorder,atomic,strict_order,net_io,battery,variant,role,checked,checked_unit,violations_unit,verdict,R1,R2,R3,R4,R5,R6,other,expected_control_R4,reason,log
+1s-rl0-r0-a1-s0-epoll,1s,0,0,1,0,epoll,atomic_torn,,test,1760894,reads checked (+1 per directed case),"reported invalid observations, otherwise failed directed checks; other counts infrastructure failures",PASS,0,0,0,0,0,0,0,216900,,logs/1s-rl0-r0-a1-s0-epoll/atomic_torn__-.log

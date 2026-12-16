@@ -1,0 +1,1863 @@
+{
+ "config": "rl0-ro0-uring",
+ "rows": [
+  {
+   "iterations": 1138495,
+   "armed": 1138495,
+   "hits": 0,
+   "examples": [],
+   "writes": 3686376,
+   "bursts": 8,
+   "skew_rounds": 299819,
+   "row": "MP",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 32.23,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1007406,
+   "armed": 1007406,
+   "hits": 0,
+   "examples": [],
+   "writes": 3340080,
+   "bursts": 7,
+   "skew_rounds": 263671,
+   "row": "MP-xconn",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 28.13,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 692515,
+   "armed": 692477,
+   "hits": 0,
+   "examples": [],
+   "writes": 1347624,
+   "bursts": 15,
+   "skew_rounds": 243035,
+   "rival_rounds": 243499,
+   "row": "MP-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.3,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1016344,
+   "armed": 1016344,
+   "hits": 0,
+   "examples": [],
+   "writes": 2433912,
+   "bursts": 5,
+   "skew_rounds": 177867,
+   "row": "MGET-b-a",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.09,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1024489,
+   "armed": 1024450,
+   "hits": 0,
+   "examples": [],
+   "writes": 1147824,
+   "bursts": 12,
+   "skew_rounds": 166639,
+   "rival_rounds": 171082,
+   "row": "MGET-b-a-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 48.23,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 179281,
+   "armed": 179281,
+   "hits": 4,
+   "examples": [
+    {
+     "a": "lit:MP-pipelined:1:1:2237388:0:11",
+     "b": "lit:MP-pipelined:1:1:2237388:0:13",
+     "va": 6187,
+     "vb": 6188
+    },
+    {
+     "a": "lit:MP-pipelined:1:1:2237388:0:50",
+     "b": "lit:MP-pipelined:1:1:2237388:0:34",
+     "va": 6542,
+     "vb": 6543
+    },
+    {
+     "a": "lit:MP-pipelined:1:1:2237388:0:106",
+     "b": "lit:MP-pipelined:1:1:2237388:0:84",
+     "va": 6225,
+     "vb": 6226
+    },
+    {
+     "a": "lit:MP-pipelined:1:1:2237388:0:132",
+     "b": "lit:MP-pipelined:1:1:2237388:0:120",
+     "va": 6554,
+     "vb": 6555
+    }
+   ],
+   "writes": 417960,
+   "bursts": 1,
+   "skew_rounds": 33263,
+   "row": "MP-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 96412,
+   "armed": 96403,
+   "hits": 145,
+   "examples": [
+    {
+     "a": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:167",
+     "b": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:139",
+     "va": 13,
+     "vb": 14
+    },
+    {
+     "a": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:67",
+     "b": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:26",
+     "va": 85,
+     "vb": 86
+    },
+    {
+     "a": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:167",
+     "b": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:139",
+     "va": 101,
+     "vb": 102
+    },
+    {
+     "a": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:77",
+     "b": "lit:MP-pipelined-MVCC-b:1:1:2237388:0:54",
+     "va": 123,
+     "vb": 124
+    }
+   ],
+   "writes": 90888,
+   "bursts": 1,
+   "skew_rounds": 14647,
+   "rival_rounds": 16222,
+   "row": "MP-pipelined-MVCC-b",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 1043841,
+   "armed": 1043611,
+   "hits": 0,
+   "examples": [],
+   "writes": 1903219,
+   "bursts": 7,
+   "skew_rounds": 254732,
+   "row": "ISA2",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 28.12,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1091994,
+   "armed": 1091913,
+   "hits": 0,
+   "examples": [],
+   "writes": 3058604,
+   "bursts": 7,
+   "skew_rounds": 247000,
+   "row": "WRC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 28.12,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 921624,
+   "armed": 921108,
+   "hits": 0,
+   "examples": [],
+   "writes": 770993,
+   "bursts": 15,
+   "skew_rounds": 271894,
+   "rival_rounds": 258937,
+   "row": "WRC-RMW-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.28,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 811418,
+   "armed": 810960,
+   "hits": 0,
+   "examples": [],
+   "writes": 702479,
+   "bursts": 15,
+   "skew_rounds": 276421,
+   "rival_rounds": 257403,
+   "row": "WRC-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.29,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1055799,
+   "armed": 1055782,
+   "hits": 0,
+   "examples": [],
+   "writes": 530504,
+   "bursts": 6,
+   "skew_rounds": 261905,
+   "row": "out-of-band",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 24.09,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1013037,
+   "armed": 1012858,
+   "hits": 0,
+   "examples": [],
+   "writes": 353484,
+   "bursts": 10,
+   "skew_rounds": 249592,
+   "rival_rounds": 183419,
+   "row": "out-of-band-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 40.16,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1045200,
+   "armed": 1045200,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 10,
+   "skew_rounds": 493435,
+   "row": "xconn-RYOW",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 40.12,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 645736,
+   "armed": 645736,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 15,
+   "skew_rounds": 391988,
+   "rival_rounds": 268362,
+   "row": "xconn-RYOW-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.21,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1107256,
+   "armed": 1107256,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 6,
+   "skew_rounds": 293742,
+   "row": "same-conn-RYOW",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 24.07,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1022612,
+   "armed": 1022612,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 15,
+   "skew_rounds": 373586,
+   "rival_rounds": 262697,
+   "row": "same-conn-RYOW-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.2,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1010010,
+   "armed": 1010010,
+   "hits": 0,
+   "examples": [],
+   "writes": 2043624,
+   "bursts": 8,
+   "skew_rounds": 317079,
+   "row": "xconn-CoRR",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 32.13,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 804979,
+   "armed": 804950,
+   "hits": 0,
+   "examples": [],
+   "writes": 375904,
+   "bursts": 15,
+   "skew_rounds": 284732,
+   "rival_rounds": 262181,
+   "row": "xconn-CoRR-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.26,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1131427,
+   "armed": 1131427,
+   "hits": 0,
+   "examples": [],
+   "writes": 3348864,
+   "bursts": 8,
+   "skew_rounds": 302703,
+   "row": "INCR-reveal",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 32.14,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 678482,
+   "armed": 678479,
+   "hits": 0,
+   "examples": [],
+   "writes": 1288192,
+   "bursts": 15,
+   "skew_rounds": 241668,
+   "rival_rounds": 237604,
+   "row": "INCR-reveal-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.29,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1145281,
+   "armed": 1145281,
+   "hits": 0,
+   "examples": [],
+   "writes": 903168,
+   "bursts": 6,
+   "skew_rounds": 209182,
+   "row": "torn-MSET",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 24.1,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 976445,
+   "armed": 976438,
+   "hits": 0,
+   "examples": [],
+   "writes": 717144,
+   "bursts": 15,
+   "skew_rounds": 207531,
+   "rival_rounds": 208541,
+   "row": "torn-MSET-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.28,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1071076,
+   "armed": 1070649,
+   "hits": 0,
+   "examples": [],
+   "writes": 1825928,
+   "bursts": 9,
+   "skew_rounds": 337252,
+   "row": "MGET-one-instant-gap",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 36.15,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1004797,
+   "armed": 1004775,
+   "hits": 0,
+   "examples": [],
+   "writes": 417544,
+   "bursts": 15,
+   "skew_rounds": 258987,
+   "rival_rounds": 246193,
+   "row": "MGET-retry-CoRR-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.25,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1092814,
+   "armed": 1092719,
+   "hits": 0,
+   "examples": [],
+   "writes": 1092814,
+   "bursts": 5,
+   "row": "SB-waits",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.32,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1039943,
+   "armed": 1039736,
+   "hits": 0,
+   "examples": [],
+   "writes": 1039943,
+   "bursts": 14,
+   "row": "SB-waits-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 56.52,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 465986,
+   "armed": 465979,
+   "hits": 20728,
+   "examples": [
+    {
+     "p0_iter": 164,
+     "p0_read": 715,
+     "p1_iter": 716,
+     "p1_read": 163
+    },
+    {
+     "p0_iter": 291,
+     "p0_read": 1256,
+     "p1_iter": 1257,
+     "p1_read": 290
+    },
+    {
+     "p0_iter": 325,
+     "p0_read": 1422,
+     "p1_iter": 1423,
+     "p1_read": 324
+    },
+    {
+     "p0_iter": 340,
+     "p0_read": 1482,
+     "p1_iter": 1483,
+     "p1_read": 339
+    }
+   ],
+   "writes": 465986,
+   "bursts": 1,
+   "row": "SB-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.12,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 112779,
+   "armed": 112777,
+   "hits": 70621,
+   "examples": [
+    {
+     "p0_iter": 2,
+     "p0_read": 0,
+     "p1_iter": 1,
+     "p1_read": 1
+    },
+    {
+     "p0_iter": 4,
+     "p0_read": 1,
+     "p1_iter": 2,
+     "p1_read": 3
+    },
+    {
+     "p0_iter": 5,
+     "p0_read": 2,
+     "p1_iter": 3,
+     "p1_read": 4
+    },
+    {
+     "p0_iter": 7,
+     "p0_read": 4,
+     "p1_iter": 5,
+     "p1_read": 6
+    }
+   ],
+   "writes": 112779,
+   "bursts": 1,
+   "row": "SB-pipelined-MVCC",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.05,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 335924,
+   "armed": 335889,
+   "hits": 77660,
+   "examples": [
+    {
+     "p0_iter": 6,
+     "p0_read": 1,
+     "p1_read": 6
+    },
+    {
+     "p0_iter": 9,
+     "p0_read": 3,
+     "p1_read": 9
+    },
+    {
+     "p0_iter": 13,
+     "p0_read": 7,
+     "p1_read": 13
+    },
+    {
+     "p0_iter": 15,
+     "p0_read": 8,
+     "p1_read": 15
+    }
+   ],
+   "writes": 335924,
+   "bursts": 1,
+   "row": "LB-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.09,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 580807,
+   "armed": 580727,
+   "hits": 6,
+   "examples": [
+    {
+     "p0_iter": 1055,
+     "p0_read": 1603,
+     "p1_read": 1055
+    },
+    {
+     "p0_iter": 2675,
+     "p0_read": 4117,
+     "p1_read": 2675
+    },
+    {
+     "p0_iter": 6322,
+     "p0_read": 9272,
+     "p1_read": 6322
+    },
+    {
+     "p0_iter": 1603,
+     "p0_read": 1055,
+     "p1_read": 1603
+    }
+   ],
+   "writes": 580807,
+   "bursts": 5,
+   "row": "LB-pipelined-MVCC",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.21,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 1104303,
+   "armed": 1104303,
+   "hits": 0,
+   "examples": [],
+   "writes": 2564767,
+   "bursts": 8,
+   "row": "IRIW-waits",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 32.98,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 902823,
+   "armed": 902823,
+   "hits": 0,
+   "examples": [],
+   "writes": 1361607,
+   "bursts": 15,
+   "row": "IRIW-waits-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 60.92,
+   "verdict": "SHORT: zero but below the iteration target"
+  },
+  {
+   "iterations": 1040832,
+   "armed": 1040832,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 5,
+   "rounds": 11016,
+   "row": "2+2W",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.05,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1233856,
+   "armed": 1233856,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 5,
+   "rounds": 13007,
+   "row": "INCR-2+2W",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.05,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1040736,
+   "armed": 608885,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 11,
+   "rounds": 11511,
+   "row": "R",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 44.11,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1073760,
+   "armed": 655355,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 13,
+   "rounds": 12022,
+   "row": "S",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 52.14,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 1031232,
+   "armed": 432771,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 11,
+   "rounds": 11886,
+   "row": "MP+overwrite",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "strict",
+   "config": "rl0-ro0-uring",
+   "seconds": 44.13,
+   "verdict": "PASS: zero"
+  },
+  {
+   "iterations": 147438,
+   "armed": 147438,
+   "hits": 4185,
+   "examples": [
+    {
+     "a": "lit:MP:0:1:2237388:0:216",
+     "b": "lit:MP:0:1:2237388:0:185",
+     "va": 31,
+     "vb": 32
+    },
+    {
+     "a": "lit:MP:0:1:2237388:0:168",
+     "b": "lit:MP:0:1:2237388:0:127",
+     "va": 36,
+     "vb": 37
+    },
+    {
+     "a": "lit:MP:0:1:2237388:0:81",
+     "b": "lit:MP:0:1:2237388:0:82",
+     "va": 45,
+     "vb": 46
+    },
+    {
+     "a": "lit:MP:0:1:2237388:0:81",
+     "b": "lit:MP:0:1:2237388:0:82",
+     "va": 47,
+     "vb": 48
+    }
+   ],
+   "writes": 1162344,
+   "bursts": 1,
+   "skew_rounds": 40386,
+   "row": "MP",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 161968,
+   "armed": 161968,
+   "hits": 35,
+   "examples": [
+    {
+     "a": "lit:MP-xconn:0:1:2237388:0:77",
+     "b": "lit:MP-xconn:0:1:2237388:0:104",
+     "va": 99,
+     "vb": 100
+    },
+    {
+     "a": "lit:MP-xconn:0:1:2237388:0:44",
+     "b": "lit:MP-xconn:0:1:2237388:0:43",
+     "va": 204,
+     "vb": 205
+    },
+    {
+     "a": "lit:MP-xconn:0:1:2237388:0:147",
+     "b": "lit:MP-xconn:0:1:2237388:0:173",
+     "va": 262,
+     "vb": 263
+    },
+    {
+     "a": "lit:MP-xconn:0:1:2237388:0:36",
+     "b": "lit:MP-xconn:0:1:2237388:0:23",
+     "va": 821,
+     "vb": 822
+    }
+   ],
+   "writes": 1187088,
+   "bursts": 1,
+   "skew_rounds": 36149,
+   "row": "MP-xconn",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 90019,
+   "armed": 90019,
+   "hits": 15866,
+   "examples": [
+    {
+     "a": "lit:MP-MVCC:0:1:2237388:0:205",
+     "b": "lit:MP-MVCC:0:1:2237388:0:139",
+     "va": 4,
+     "vb": 5
+    },
+    {
+     "a": "lit:MP-MVCC:0:1:2237388:0:32",
+     "b": "lit:MP-MVCC:0:1:2237388:0:30",
+     "va": 4,
+     "vb": 6
+    },
+    {
+     "a": "lit:MP-MVCC:0:1:2237388:0:39",
+     "b": "lit:MP-MVCC:0:1:2237388:0:35",
+     "va": 12,
+     "vb": 13
+    },
+    {
+     "a": "lit:MP-MVCC:0:1:2237388:0:44",
+     "b": "lit:MP-MVCC:0:1:2237388:0:63",
+     "va": 13,
+     "vb": 14
+    }
+   ],
+   "writes": 621720,
+   "bursts": 1,
+   "skew_rounds": 20822,
+   "rival_rounds": 16612,
+   "row": "MP-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 244207,
+   "armed": 244207,
+   "hits": 17966,
+   "examples": [
+    {
+     "a": "lit:MGET-b-a:0:1:2237388:0:80",
+     "b": "lit:MGET-b-a:0:1:2237388:0:117",
+     "va": 15,
+     "vb": 16
+    },
+    {
+     "a": "lit:MGET-b-a:0:1:2237388:0:122",
+     "b": "lit:MGET-b-a:0:1:2237388:0:188",
+     "va": 32,
+     "vb": 33
+    },
+    {
+     "a": "lit:MGET-b-a:0:1:2237388:0:122",
+     "b": "lit:MGET-b-a:0:1:2237388:0:188",
+     "va": 120,
+     "vb": 121
+    },
+    {
+     "a": "lit:MGET-b-a:0:1:2237388:0:80",
+     "b": "lit:MGET-b-a:0:1:2237388:0:117",
+     "va": 175,
+     "vb": 176
+    }
+   ],
+   "writes": 1137912,
+   "bursts": 1,
+   "skew_rounds": 37870,
+   "row": "MGET-b-a",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 108461,
+   "armed": 108461,
+   "hits": 45646,
+   "examples": [
+    {
+     "a": "lit:MGET-b-a-MVCC:0:1:2237388:0:75",
+     "b": "lit:MGET-b-a-MVCC:0:1:2237388:0:81",
+     "va": 16,
+     "vb": 17
+    },
+    {
+     "a": "lit:MGET-b-a-MVCC:0:1:2237388:0:84",
+     "b": "lit:MGET-b-a-MVCC:0:1:2237388:0:73",
+     "va": 15,
+     "vb": 16
+    },
+    {
+     "a": "lit:MGET-b-a-MVCC:0:1:2237388:0:146",
+     "b": "lit:MGET-b-a-MVCC:0:1:2237388:0:143",
+     "va": 14,
+     "vb": 15
+    },
+    {
+     "a": "lit:MGET-b-a-MVCC:0:1:2237388:0:48",
+     "b": "lit:MGET-b-a-MVCC:0:1:2237388:0:46",
+     "va": 15,
+     "vb": 16
+    }
+   ],
+   "writes": 609624,
+   "bursts": 1,
+   "skew_rounds": 21018,
+   "rival_rounds": 15875,
+   "row": "MGET-b-a-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 266959,
+   "armed": 266959,
+   "hits": 103,
+   "examples": [
+    {
+     "a": "lit:MP-pipelined:0:1:2237388:0:126",
+     "b": "lit:MP-pipelined:0:1:2237388:0:217",
+     "va": 487,
+     "vb": 488
+    },
+    {
+     "a": "lit:MP-pipelined:0:1:2237388:0:67",
+     "b": "lit:MP-pipelined:0:1:2237388:0:110",
+     "va": 674,
+     "vb": 675
+    },
+    {
+     "a": "lit:MP-pipelined:0:1:2237388:0:88",
+     "b": "lit:MP-pipelined:0:1:2237388:0:129",
+     "va": 771,
+     "vb": 772
+    },
+    {
+     "a": "lit:MP-pipelined:0:1:2237388:0:38",
+     "b": "lit:MP-pipelined:0:1:2237388:0:81",
+     "va": 905,
+     "vb": 906
+    }
+   ],
+   "writes": 1095192,
+   "bursts": 1,
+   "skew_rounds": 35009,
+   "row": "MP-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 724409,
+   "armed": 724409,
+   "hits": 0,
+   "examples": [],
+   "writes": 3277536,
+   "bursts": 5,
+   "skew_rounds": 106230,
+   "rival_rounds": 81962,
+   "row": "MP-pipelined-MVCC-b",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.1,
+   "verdict": "NOT-REACHED"
+  },
+  {
+   "iterations": 746071,
+   "armed": 745942,
+   "hits": 0,
+   "examples": [],
+   "writes": 4632911,
+   "bursts": 5,
+   "skew_rounds": 189851,
+   "row": "ISA2",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.09,
+   "verdict": "MISSED: default control not observed"
+  },
+  {
+   "iterations": 154125,
+   "armed": 154109,
+   "hits": 0,
+   "examples": [],
+   "writes": 459653,
+   "bursts": 1,
+   "skew_rounds": 33445,
+   "row": "WRC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 86721,
+   "armed": 86704,
+   "hits": 139,
+   "examples": [
+    {
+     "row": [
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:122",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:188",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:75",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:140"
+     ],
+     "relayed": 412,
+     "earlier": 411
+    },
+    {
+     "row": [
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:68",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:65",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:46",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:50"
+     ],
+     "relayed": 1036,
+     "earlier": 1035
+    },
+    {
+     "row": [
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:18",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:14",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:8",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:36"
+     ],
+     "relayed": 1551,
+     "earlier": 1550
+    },
+    {
+     "row": [
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:77",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:64",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:71",
+      "lit:WRC-RMW-MVCC:0:1:2237388:0:119"
+     ],
+     "relayed": 1895,
+     "earlier": 1894
+    }
+   ],
+   "writes": 254949,
+   "bursts": 1,
+   "skew_rounds": 21327,
+   "rival_rounds": 15517,
+   "row": "WRC-RMW-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 55579,
+   "armed": 55571,
+   "hits": 0,
+   "examples": [],
+   "writes": 291678,
+   "bursts": 1,
+   "skew_rounds": 21103,
+   "rival_rounds": 16269,
+   "row": "WRC-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 206926,
+   "armed": 206921,
+   "hits": 0,
+   "examples": [],
+   "writes": 93304,
+   "bursts": 1,
+   "skew_rounds": 44672,
+   "row": "out-of-band",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 121313,
+   "armed": 121299,
+   "hits": 9437,
+   "examples": [
+    {
+     "key": "lit:out-of-band-MVCC:0:1:2237388:0:44",
+     "acknowledged": 3,
+     "read": 2
+    },
+    {
+     "key": "lit:out-of-band-MVCC:0:1:2237388:0:52",
+     "acknowledged": 4,
+     "read": 3
+    },
+    {
+     "key": "lit:out-of-band-MVCC:0:1:2237388:0:52",
+     "acknowledged": 5,
+     "read": 4
+    },
+    {
+     "key": "lit:out-of-band-MVCC:0:1:2237388:0:53",
+     "acknowledged": 7,
+     "read": 6
+    }
+   ],
+   "writes": 37400,
+   "bursts": 1,
+   "skew_rounds": 26691,
+   "rival_rounds": 19638,
+   "row": "out-of-band-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 106804,
+   "armed": 106804,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 1,
+   "skew_rounds": 49654,
+   "row": "xconn-RYOW",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 41404,
+   "armed": 41404,
+   "hits": 12925,
+   "examples": [
+    {
+     "key": "lit:xconn-RYOW-MVCC:0:1:2237388:0:45",
+     "wrote": 1,
+     "read": 0
+    },
+    {
+     "key": "lit:xconn-RYOW-MVCC:0:1:2237388:0:30",
+     "wrote": 5,
+     "read": 4
+    },
+    {
+     "key": "lit:xconn-RYOW-MVCC:0:1:2237388:0:45",
+     "wrote": 5,
+     "read": 4
+    },
+    {
+     "key": "lit:xconn-RYOW-MVCC:0:1:2237388:0:151",
+     "wrote": 5,
+     "read": 4
+    }
+   ],
+   "writes": 0,
+   "bursts": 1,
+   "skew_rounds": 24747,
+   "rival_rounds": 17841,
+   "row": "xconn-RYOW-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.01,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 234912,
+   "armed": 234912,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 1,
+   "skew_rounds": 48325,
+   "row": "same-conn-RYOW",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.01,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 64460,
+   "armed": 64460,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 1,
+   "skew_rounds": 21847,
+   "rival_rounds": 16201,
+   "row": "same-conn-RYOW-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.01,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 155861,
+   "armed": 155861,
+   "hits": 0,
+   "examples": [],
+   "writes": 278992,
+   "bursts": 1,
+   "skew_rounds": 42733,
+   "row": "xconn-CoRR",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 51499,
+   "armed": 51499,
+   "hits": 0,
+   "examples": [],
+   "writes": 127936,
+   "bursts": 1,
+   "skew_rounds": 21823,
+   "rival_rounds": 17688,
+   "row": "xconn-CoRR-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 490728,
+   "armed": 490728,
+   "hits": 258,
+   "examples": [
+    {
+     "a": "lit:INCR-reveal:0:3:2237388:0:28",
+     "revealed": 280,
+     "va": 279
+    },
+    {
+     "a": "lit:INCR-reveal:0:3:2237388:0:58",
+     "revealed": 368,
+     "va": 367
+    },
+    {
+     "a": "lit:INCR-reveal:0:3:2237388:0:75",
+     "revealed": 437,
+     "va": 436
+    },
+    {
+     "a": "lit:INCR-reveal:0:3:2237388:0:75",
+     "revealed": 439,
+     "va": 438
+    }
+   ],
+   "writes": 2609600,
+   "bursts": 3,
+   "skew_rounds": 114858,
+   "row": "INCR-reveal",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 12.06,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 59002,
+   "armed": 59002,
+   "hits": 3125,
+   "examples": [
+    {
+     "a": "lit:INCR-reveal-MVCC:0:1:2237388:0:78",
+     "revealed": 1087,
+     "va": 1086
+    },
+    {
+     "a": "lit:INCR-reveal-MVCC:0:1:2237388:0:67",
+     "revealed": 6747,
+     "va": 6746
+    },
+    {
+     "a": "lit:INCR-reveal-MVCC:0:1:2237388:0:136",
+     "revealed": 9387,
+     "va": 9386
+    },
+    {
+     "a": "lit:INCR-reveal-MVCC:0:1:2237388:0:95",
+     "revealed": 10478,
+     "va": 10477
+    }
+   ],
+   "writes": 420912,
+   "bursts": 1,
+   "skew_rounds": 21066,
+   "rival_rounds": 16472,
+   "row": "INCR-reveal-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 235956,
+   "armed": 235956,
+   "hits": 0,
+   "examples": [],
+   "writes": 411368,
+   "bursts": 1,
+   "skew_rounds": 36332,
+   "row": "torn-MSET",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 75039,
+   "armed": 75039,
+   "hits": 0,
+   "examples": [],
+   "writes": 226488,
+   "bursts": 1,
+   "skew_rounds": 21642,
+   "rival_rounds": 14796,
+   "row": "torn-MSET-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 325740,
+   "armed": 325616,
+   "hits": 1,
+   "examples": [
+    {
+     "iteration": 1295,
+     "va": 1294,
+     "vb": 1295
+    }
+   ],
+   "writes": 490880,
+   "bursts": 2,
+   "skew_rounds": 77164,
+   "row": "MGET-one-instant-gap",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 8.03,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 130585,
+   "armed": 130585,
+   "hits": 0,
+   "examples": [],
+   "writes": 129240,
+   "bursts": 1,
+   "skew_rounds": 21843,
+   "rival_rounds": 18880,
+   "row": "MGET-retry-CoRR-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.02,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 262686,
+   "armed": 262659,
+   "hits": 0,
+   "examples": [],
+   "writes": 262686,
+   "bursts": 1,
+   "row": "SB-waits",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.07,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 73384,
+   "armed": 73369,
+   "hits": 14073,
+   "examples": [
+    {
+     "p0_iter": 3,
+     "p0_read": 0,
+     "p1_iter": 1,
+     "p1_read": 2
+    },
+    {
+     "p0_iter": 4,
+     "p0_read": 1,
+     "p1_iter": 2,
+     "p1_read": 3
+    },
+    {
+     "p0_iter": 6,
+     "p0_read": 2,
+     "p1_iter": 3,
+     "p1_read": 5
+    },
+    {
+     "p0_iter": 12,
+     "p0_read": 13,
+     "p1_iter": 14,
+     "p1_read": 11
+    }
+   ],
+   "writes": 73384,
+   "bursts": 1,
+   "row": "SB-waits-MVCC",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.04,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 321505,
+   "armed": 321497,
+   "hits": 178,
+   "examples": [
+    {
+     "p0_iter": 848,
+     "p0_read": 131,
+     "p1_iter": 132,
+     "p1_read": 847
+    },
+    {
+     "p0_iter": 856,
+     "p0_read": 133,
+     "p1_iter": 134,
+     "p1_read": 855
+    },
+    {
+     "p0_iter": 2266,
+     "p0_read": 280,
+     "p1_iter": 281,
+     "p1_read": 2265
+    },
+    {
+     "p0_iter": 2638,
+     "p0_read": 318,
+     "p1_iter": 319,
+     "p1_read": 2637
+    }
+   ],
+   "writes": 321505,
+   "bursts": 1,
+   "row": "SB-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.07,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 127280,
+   "armed": 127278,
+   "hits": 122679,
+   "examples": [
+    {
+     "p0_iter": 2,
+     "p0_read": 0,
+     "p1_iter": 1,
+     "p1_read": 1
+    },
+    {
+     "p0_iter": 3,
+     "p0_read": 1,
+     "p1_iter": 2,
+     "p1_read": 2
+    },
+    {
+     "p0_iter": 4,
+     "p0_read": 1,
+     "p1_iter": 2,
+     "p1_read": 2
+    },
+    {
+     "p0_iter": 5,
+     "p0_read": 1,
+     "p1_iter": 2,
+     "p1_read": 2
+    }
+   ],
+   "writes": 127280,
+   "bursts": 1,
+   "row": "SB-pipelined-MVCC",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.05,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 255982,
+   "armed": 255951,
+   "hits": 39388,
+   "examples": [
+    {
+     "p0_iter": 3,
+     "p0_read": 1,
+     "p1_read": 3
+    },
+    {
+     "p0_iter": 4,
+     "p0_read": 2,
+     "p1_read": 4
+    },
+    {
+     "p0_iter": 6,
+     "p0_read": 4,
+     "p1_read": 6
+    },
+    {
+     "p0_iter": 7,
+     "p0_read": 5,
+     "p1_read": 7
+    }
+   ],
+   "writes": 255982,
+   "bursts": 1,
+   "row": "LB-pipelined",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.06,
+   "verdict": "PASS: allowed outcome occurred"
+  },
+  {
+   "iterations": 624887,
+   "armed": 624680,
+   "hits": 0,
+   "examples": [],
+   "writes": 624887,
+   "bursts": 5,
+   "row": "LB-pipelined-MVCC",
+   "kind": "ALLOW",
+   "default": "allow",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.21,
+   "verdict": "NOT-REACHED"
+  },
+  {
+   "iterations": 89922,
+   "armed": 89922,
+   "hits": 0,
+   "examples": [],
+   "writes": 477365,
+   "bursts": 1,
+   "row": "IRIW-waits",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.08,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 60961,
+   "armed": 60961,
+   "hits": 0,
+   "examples": [],
+   "writes": 93915,
+   "bursts": 1,
+   "row": "IRIW-waits-MVCC",
+   "kind": "FORBID",
+   "default": "forbid",
+   "mvcc": true,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.06,
+   "verdict": "PASS: default also zero"
+  },
+  {
+   "iterations": 855296,
+   "armed": 855296,
+   "hits": 3885,
+   "examples": [
+    {
+     "round": 43,
+     "x": "43:A",
+     "y": "43:B"
+    },
+    {
+     "round": 43,
+     "x": "43:A",
+     "y": "43:B"
+    },
+    {
+     "round": 43,
+     "x": "43:A",
+     "y": "43:B"
+    },
+    {
+     "round": 43,
+     "x": "43:A",
+     "y": "43:B"
+    }
+   ],
+   "writes": 0,
+   "bursts": 2,
+   "rounds": 9210,
+   "row": "2+2W",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 8.02,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 636032,
+   "armed": 636032,
+   "hits": 39,
+   "examples": [
+    {
+     "round": 2107,
+     "pair": 1
+    },
+    {
+     "round": 2107,
+     "pair": 3
+    },
+    {
+     "round": 2107,
+     "pair": 5
+    },
+    {
+     "round": 2107,
+     "pair": 7
+    }
+   ],
+   "writes": 0,
+   "bursts": 1,
+   "rounds": 6959,
+   "row": "INCR-2+2W",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 4.01,
+   "verdict": "PASS: control sensitive"
+  },
+  {
+   "iterations": 489248,
+   "armed": 442568,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 5,
+   "rounds": 5518,
+   "row": "R",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.05,
+   "verdict": "MISSED: default control not observed"
+  },
+  {
+   "iterations": 480064,
+   "armed": 434979,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 5,
+   "rounds": 5183,
+   "row": "S",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.05,
+   "verdict": "MISSED: default control not observed"
+  },
+  {
+   "iterations": 451968,
+   "armed": 391038,
+   "hits": 0,
+   "examples": [],
+   "writes": 0,
+   "bursts": 5,
+   "rounds": 4977,
+   "row": "MP+overwrite",
+   "kind": "FORBID",
+   "default": "control",
+   "mvcc": false,
+   "mode": "default",
+   "config": "rl0-ro0-uring",
+   "seconds": 20.06,
+   "verdict": "MISSED: default control not observed"
+  }
+ ],
+ "gate": null
+}
