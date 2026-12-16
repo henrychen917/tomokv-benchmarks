@@ -18,6 +18,7 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 - Atomic-visibility rows carry the oracle counts (checked reads, torn reads).
 - results/correctness/ holds the correctness campaign of 14 December, counts only (no performance): the client-side checker (requirements R1 session order, R2 reads never go backwards, R3 value integrity, R4 atomic visibility, R5 reply integrity, R6 no lost acknowledged write; GET:SET, MGET:SET and MGET:MSET at 9:1, 1:1 and 1:9) for the 24 TomoKV 1.2 configurations and the four competitors, TomoKV's paper battery, and the adversarial torn-read probes. Each cell: checked / violations / verdict; CONTROL-OK marks the expected atomics-off tears.
 - results/correctness/litmus-tomokv/ and litmus-all-servers/ (16 December) hold the cross-client memory-consistency litmus tests of docs/ARCHITECTURE.md ("Strict order"): per row, checks and outcomes that strict order forbids. litmus-tomokv: all 34 rows on the 8 TomoKV 1.2 configurations, strict and default; litmus-all-servers: the rows that use plain commands on Redis, Garnet, Dragonfly (both loops) and TomoKV. paper-relabeled/: the battery with its controls relabeled on 16 December, and the three reruns of its one untriggered control.
+- results/release-check-16dec/ (16 December): the release check's own cells (tests/abbagate.py) on 1.1.7 (arm A) against 1.2 (arm B), three sessions plus a null session with 1.2 in both arms, as per-cell assessments and per-run values, and prof-m47/: perf stat and flat profiles of the m47 MSET cell on both versions.
 
 ## Completion
 
@@ -79,4 +80,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-16 14:14 CST.
+Exported 2026-12-16 16:23 CST.

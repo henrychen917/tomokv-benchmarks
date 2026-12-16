@@ -1,0 +1,2469 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 191K of event 'cycles'
+# Event count (approx.): 594629135893
+#
+# Overhead  Shared Object      Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+# ........  .................  .........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+#
+    18.06%  tomokv             [.] tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+     4.78%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical_read_local(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+     3.57%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_read_local(unsigned long, unsigned long)
+     3.54%  tomokv             [.] tomo_db0::FlatStore::read_local_pending_publish(tomo_db0::AtomicEntry&)
+     3.18%  tomokv             [.] tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0::Client*)
+     2.47%  tomokv             [.] tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::r7_parse_and_dispatch<false, 32u, false>(tomo_db0::Client*)
+     2.44%  tomokv             [.] tomo_db0::(anonymous namespace)::build_initial_groups(tomo_db0::ScatterState&)
+     2.37%  tomokv             [.] tomo_db0::Server::atomic_try_admit(unsigned int, unsigned long&, bool)
+     2.31%  tomokv             [.] tomo_db0::ForeignReadSafety::store_add_cell(unsigned int, unsigned int, bool)
+     2.26%  tomokv             [.] tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+     1.95%  tomokv             [.] tomo_db0::ScatterFinish tomo_db0::xshard_complete_impl<false>(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, tomo_db0::Task const&, tomo_db0::Op&)
+     1.67%  tomokv             [.] tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, tomo_db0::RespFrontier*) [clone .isra.0]
+     1.60%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_preserves_tickets(tomo_db0::AtomicEntry const*) const
+     1.59%  tomokv             [.] tomo_db0::xshard_destroy(tomo_db0::ScatterState*, tomo_db0::ScatterArenaPool&, unsigned int)
+     1.55%  tomokv             [.] tomo_db0::IoLoop::dispatch_atomic_scatter(tomo_db0::Client*, tomo_db0::Op&, tomo_db0::ScatterDispatch const&)
+     1.50%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical_read_local(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     1.47%  tomokv             [.] tomo_db0::xshard_flush_commits(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, void*, void (*)(void*, tomo_db0::Client*))
+     1.41%  tomokv             [.] bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+     1.23%  tomokv             [.] tomo_db0::FlatStore::read_local_pending_unpublish(tomo_db0::AtomicEntry&) [clone .part.0]
+     1.18%  libc.so.6          [.] __memmove_avx512_unaligned_erms
+     1.16%  tomokv             [.] tomo_db0::Server::atomic_can_admit(unsigned int, bool) const [clone .isra.0]
+     1.06%  tomokv             [.] tomo_db0::xshard_task_should_defer(tomo_db0::Server&, tomo_db0::Shard&, tomo_db0::Task const&, tomo_db0::Op&)
+     0.96%  tomokv             [.] tomo_db0::ReadLocalDeferredQueue::defer_thunk(void*, void*, void*, unsigned long, void (*)(void*, void*, unsigned long))
+     0.96%  tomokv             [.] unsigned int tomo_db0::ThreadCtx::drain_tasks<false, tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&>(tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&)
+     0.90%  tomokv             [.] tomo_db0::(anonymous namespace)::classify_keys(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::Kind, tomo_db0::(anonymous namespace)::XshardKeyHints const&, tomo_db0::(anonymous namespace)::XshardKeyPlan&)
+     0.89%  [kernel.kallsyms]  [k] skb_release_data
+     0.79%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     0.79%  tomokv             [.] tomo_db0::xshard_atomic_key_hash(tomo_db0::ScatterState const*, unsigned int)
+     0.77%  tomokv             [.] tomo_db0::Server::atomic_admit_over(unsigned int, unsigned long&, bool)
+     0.74%  tomokv             [.] tomo_db0::xshard_weave_unit(tomo_db0::Task const&, tomo_db0::Op const&)
+     0.74%  [kernel.kallsyms]  [k] _copy_to_iter
+     0.67%  tomokv             [.] tomo_db0::FlatStore::atomic_install_group(void*, unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     0.63%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     0.63%  tomokv             [.] tomo_db0::FlatStore::read_local_reclaim_atomic_object(void*, void*, unsigned long)
+     0.62%  [nf_tables]        [k] nft_do_chain
+     0.60%  [kernel.kallsyms]  [k] __raw_spin_lock_irqsave
+     0.54%  tomokv             [.] tomo_db0::xshard_make_atomic_string(tomo_db0::Shard&, tomo_db0::Slice, tomo_db0::Slice, long, bool, bool)
+     0.48%  tomokv             [.] tomo_db0::atomic_epoch(tomo_db0::AtomicEntry const&)
+     0.48%  tomokv             [.] std::vector<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> >, std::allocator<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> > > >::~vector()
+     0.45%  tomokv             [.] tomo_db0::kvobj_size(tomo_db0::KvObj const*)
+     0.44%  [kernel.kallsyms]  [k] _raw_spin_lock_bh
+     0.43%  [kernel.kallsyms]  [k] __tcp_transmit_skb
+     0.41%  tomokv             [.] tomo_db0::script_window_resume(tomo_db0::Server&, tomo_db0::ScatterArenaPool&, unsigned int, tomo_db0::Client&)
+     0.40%  tomokv             [.] tomo_db0::(anonymous namespace)::append_key_span(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::XshardKeyPlan&, unsigned int, unsigned int, unsigned int, tomo_db0::(anonymous namespace)::XshardKeyUse)
+     0.39%  tomokv             [.] tomo_db0::ScatterState::ScatterState()
+     0.38%  [kernel.kallsyms]  [k] tcp_clean_rtx_queue
+     0.37%  [kernel.kallsyms]  [k] check_heap_object
+     0.37%  [kernel.kallsyms]  [k] tcp_rcv_space_adjust
+     0.35%  tomokv             [.] bool tomo_db0::wb_rule::defer<tomo_db0::Client>(tomo_db0::Client&, tomo_db0::wb_rule::Settings const&, tomo_db0::wb_rule::Reason*, tomo_db0::wb_rule::PassClock const&)
+     0.34%  tomokv             [.] tomo_db0::ScatterArenaPool::reap_deferred(unsigned int)
+     0.33%  [kernel.kallsyms]  [k] dst_release
+     0.31%  [kernel.kallsyms]  [k] kfree_skbmem
+     0.29%  [kernel.kallsyms]  [k] __skb_datagram_iter
+     0.29%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_group(tomo_db0::ScatterState*, unsigned int, unsigned int, std::atomic<unsigned long>*, std::atomic<unsigned int>*, std::atomic<bool>*, unsigned long, unsigned int*, unsigned long, bool, unsigned long)
+     0.29%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_body<false, false>(tomo_db0::Task const*, unsigned int, unsigned long, bool, bool, unsigned int) [clone .isra.0]
+     0.27%  [kernel.kallsyms]  [k] ep_poll_callback
+     0.27%  [kernel.kallsyms]  [k] __rcu_read_unlock
+     0.26%  [kernel.kallsyms]  [k] tcp_rcv_established
+     0.26%  libc.so.6          [.] __memset_avx512_unaligned_erms
+     0.25%  tomokv             [.] tomo_db0::(anonymous namespace)::free_state_contents(tomo_db0::ScatterState&) [clone .part.0]
+     0.23%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::prepare(tomo_db0::IoLoop&, tomo_db0::Client*, unsigned long, bool, int, tomo_db0::ReadLocalFallbackReason, bool, unsigned long const*, tomo_db0::ReadLocalFallbackReason const*, unsigned int, tomo_db0::Op const*, bool)
+     0.23%  [kernel.kallsyms]  [k] __dev_queue_xmit
+     0.22%  [kernel.kallsyms]  [k] sock_rfree
+     0.22%  [kernel.kallsyms]  [k] llist_reverse_order
+     0.22%  [kernel.kallsyms]  [k] tcp_ack
+     0.21%  [kernel.kallsyms]  [k] skb_defer_free_flush
+     0.20%  tomokv             [.] tomo_db0::kvobj_request_size(tomo_db0::KvObj const*)
+     0.20%  [kernel.kallsyms]  [k] kmem_cache_alloc_node_noprof
+     0.20%  [vdso]             [.] 0x000000000000099a
+     0.20%  [kernel.kallsyms]  [k] __copy_skb_header
+     0.20%  tomokv             [.] tomo_db0::(anonymous namespace)::initialize_owner_completion(tomo_db0::ScatterState&) [clone .part.0]
+     0.19%  tomokv             [.] tomo_db0::FlatStore::atomic_acquire_value_block(unsigned long)
+     0.19%  [nf_conntrack]     [k] __nf_conntrack_find_get
+     0.19%  [kernel.kallsyms]  [k] tcp_sendmsg_locked
+     0.19%  tomokv             [.] tomo_db0::FlatStore::atomic_alloc_entry(unsigned int, unsigned long) [clone .isra.0]
+     0.19%  [kernel.kallsyms]  [k] read_tsc
+     0.18%  [kernel.kallsyms]  [k] skb_page_frag_refill
+     0.18%  tomokv             [.] tomo_db0::FlatStore::read_local_table_mutation_begin() [clone .part.0] [clone .isra.0]
+     0.18%  [kernel.kallsyms]  [k] tcp_recvmsg_locked
+     0.18%  tomokv             [.] tomo_db0::FlatStore::atomic_unlink_conn(tomo_db0::AtomicEntry&)
+     0.17%  tomokv             [.] tomo_db0::(anonymous namespace)::script_window_refresh(tomo_db0::Server&, unsigned int)
+     0.17%  tomokv             [.] tomo_db0::ReadLocalDeferredQueue::drain_ready()
+     0.16%  tomokv             [.] tomo_db0::xshard_dispatch_shard(tomo_db0::ScatterDispatch const&, unsigned int)
+     0.16%  [kernel.kallsyms]  [k] tcp_v4_rcv
+     0.16%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_xshard_commits_impl<false>()::{lambda(void*, tomo_db0::Client*)#2}::_FUN(void*, tomo_db0::Client*)
+     0.15%  tomokv             [.] unsigned long tomo_db0::FlatStore::scan<tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}>(unsigned long, unsigned int, tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}&&, bool, unsigned long*, unsigned int)
+     0.15%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_notify_batch()
+     0.15%  tomokv             [.] tomo_db0::(anonymous namespace)::first_error(tomo_db0::ScatterState const&, tomo_db0::(anonymous namespace)::WorkError&)
+     0.15%  tomokv             [.] tomo_db0::Server::atomic_apply_open(unsigned int, std::atomic<bool>&)
+     0.15%  [kernel.kallsyms]  [k] tcp_inbound_hash
+     0.15%  [kernel.kallsyms]  [k] _raw_spin_lock
+     0.15%  [kernel.kallsyms]  [k] tcp_queue_rcv
+     0.14%  [nf_conntrack]     [k] tcp_in_window
+     0.14%  tomokv             [.] tomo_db0::FlatStore::atomic_admit(tomo_db0::Slice, tomo_db0::KvObj const*)
+     0.14%  [kernel.kallsyms]  [k] validate_xmit_skb
+     0.13%  [kernel.kallsyms]  [k] skb_clone
+     0.13%  [kernel.kallsyms]  [k] __inet_lookup_established
+     0.13%  tomokv             [.] tomo_db0::notify_tracking_commit(tomo_db0::Op&)
+     0.12%  [kernel.kallsyms]  [k] _raw_spin_lock_irq
+     0.12%  tomokv             [.] unsigned int tomo_db0::IoLoop::r7_flush_ready<false, false, true, true, false>()
+     0.12%  [kernel.kallsyms]  [k] kfree
+     0.12%  [kernel.kallsyms]  [k] ip_rcv_finish_core
+     0.11%  libjemalloc.so.2   [.] realloc
+     0.11%  [kernel.kallsyms]  [k] sock_def_readable
+     0.11%  tomokv             [.] tomo_db0::Slice::key_eq(tomo_db0::Slice const&) const
+     0.11%  [kernel.kallsyms]  [k] __local_bh_enable_ip
+     0.11%  tomokv             [.] tomo_db0::ThreadCtx::sample_depth(unsigned long)
+     0.10%  [kernel.kallsyms]  [k] tcp_recvmsg
+     0.10%  [kernel.kallsyms]  [k] __rcu_read_lock
+     0.10%  [kernel.kallsyms]  [k] _copy_from_iter
+     0.10%  [kernel.kallsyms]  [k] skb_attempt_defer_free
+     0.10%  [kernel.kallsyms]  [k] __ip_queue_xmit
+     0.10%  tomokv             [.] tomo_db0::IoLoop::msr_place(tomo_db0::Client*, unsigned short, unsigned int, unsigned int)
+     0.09%  [kernel.kallsyms]  [k] ip_send_check
+     0.09%  tomokv             [.] tomo_db0::xshard_visit_task_hashes(tomo_db0::Task const&, void*, void (*)(void*, unsigned long))
+     0.09%  [kernel.kallsyms]  [k] fget
+     0.09%  [kernel.kallsyms]  [k] __napi_poll
+     0.09%  [kernel.kallsyms]  [k] import_ubuf
+     0.09%  [kernel.kallsyms]  [k] aa_inet_msg_perm
+     0.09%  tomokv             [.] tomo_db0::FlatStore::atomic_free_entry(tomo_db0::AtomicEntry*) [clone .isra.0]
+     0.09%  [kernel.kallsyms]  [k] __alloc_skb
+     0.09%  tomokv             [.] tomo_db0::xshard_retire(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, tomo_db0::Client&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, void*, void (*)(void*, int, char const*), void (*)(void*))
+     0.09%  [kernel.kallsyms]  [k] __virt_addr_valid
+     0.08%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     0.08%  [kernel.kallsyms]  [k] mod_memcg_state
+     0.08%  [kernel.kallsyms]  [k] net_rx_action
+     0.08%  tomokv             [.] unsigned int tomo_db0::IoLoop::collect_retire_work<true, false>(bool)
+     0.08%  tomokv             [.] tomo_db0::FlatStore::publish_database_counts() const
+     0.08%  [kernel.kallsyms]  [k] tcp_rate_gen
+     0.08%  [kernel.kallsyms]  [k] io_submit_sqes
+     0.08%  [kernel.kallsyms]  [k] tcp_ack_update_rtt
+     0.08%  tomokv             [.] tomo_db0::xshard_cleanup_shard_at(tomo_db0::Shard&, unsigned long, unsigned long, unsigned int)
+     0.08%  [kernel.kallsyms]  [k] __mod_timer
+     0.07%  [kernel.kallsyms]  [k] __wake_up_common
+     0.07%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_timed<false>(tomo_db0::ExLoopT<true>*, tomo_db0::Task const*, unsigned int)
+     0.07%  [kernel.kallsyms]  [k] tcp_event_new_data_sent
+     0.07%  [kernel.kallsyms]  [k] io_poll_check_events
+     0.07%  tomokv             [.] tomo_db0::IoLoop::query_buffer_exceeded(tomo_db0::Client const&) const
+     0.07%  [nf_conntrack]     [k] nf_conntrack_tcp_packet
+     0.07%  tomokv             [.] tomo_db0::(anonymous namespace)::free_state_key_anchors(tomo_db0::ScatterState&)
+     0.07%  [kernel.kallsyms]  [k] skb_do_copy_data_nocache
+     0.07%  [kernel.kallsyms]  [k] tcp_current_mss
+     0.07%  [kernel.kallsyms]  [k] select_idle_sibling
+     0.07%  [kernel.kallsyms]  [k] ip_finish_output2
+     0.06%  [kernel.kallsyms]  [k] io_issue_sqe
+     0.06%  tomokv             [.] unsigned long tomo_db0::kvobj_external_bytes<false>(tomo_db0::KvObj const*, void const*, tomo_db0::KvObj const*) [clone .isra.0]
+     0.06%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_weave<false>(tomo_db0::Task const*, unsigned int)
+     0.06%  [kernel.kallsyms]  [k] nohz_balancer_kick
+     0.06%  [kernel.kallsyms]  [k] tcp_write_xmit
+     0.06%  [kernel.kallsyms]  [k] tcp_skb_entail
+     0.06%  tomokv             [.] void tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()
+     0.06%  tomokv             [.] tomo_db0::(anonymous namespace)::xshard_owner_mutation_phase(tomo_db0::ScatterState const&, tomo_db0::Op const&) [clone .isra.0]
+     0.06%  [kernel.kallsyms]  [k] kmem_cache_free
+     0.06%  [kernel.kallsyms]  [k] __smp_call_single_queue
+     0.06%  [kernel.kallsyms]  [k] io_buffer_select
+     0.06%  [kernel.kallsyms]  [k] tcp_ack_update_window.isra.0
+     0.06%  [kernel.kallsyms]  [k] __ip_local_out
+     0.06%  tomokv             [.] tomo_db0::ThreadCtx::wake_if_parked(tomo_db0::Ring&, tomo_db0::LoopSignals&)
+     0.06%  [kernel.kallsyms]  [k] sock_sendmsg
+     0.06%  [kernel.kallsyms]  [k] sock_put
+     0.06%  tomokv             [.] tomo_db0::NotifyExecutionScope::NotifyExecutionScope(tomo_db0::Shard&, tomo_db0::Op*, bool, unsigned int)
+     0.06%  libc.so.6          [.] __strcmp_evex
+     0.05%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_capacity_read_local(unsigned int)
+     0.05%  tomokv             [.] tomo_db0::IoLoop::init(tomo_db0::Server*, tomo_db0::ThreadCtx*, char const*, unsigned short, int, tomo_db0::TlsContext const*, bool)::{lambda(void*, tomo_db0::Client&, tomo_db0::Op&)#1}::operator()(void*, tomo_db0::Client&, tomo_db0::Op&) const
+     0.05%  [kernel.kallsyms]  [k] ttwu_queue_wakelist
+     0.05%  [kernel.kallsyms]  [k] select_task_rq_fair
+     0.05%  [kernel.kallsyms]  [k] ip_output
+     0.05%  tomokv             [.] tomo_db0::Shard::publish_size()
+     0.05%  [kernel.kallsyms]  [k] try_to_wake_up
+     0.05%  tomokv             [.] void tomo_db0::ExLoopT<true>::held_batch<false>(tomo_db0::Task const*, unsigned int, unsigned int, bool)
+     0.05%  [kernel.kallsyms]  [k] process_backlog
+     0.05%  [kernel.kallsyms]  [k] ip_local_out
+     0.05%  [nf_conntrack]     [k] nf_conntrack_in
+     0.05%  tomokv             [.] bool tomo_db0::WbEngine::serve_impl<false, false, false, true, false, true>(tomo_db0::Client&, bool*)
+     0.05%  tomokv             [.] tomo_db0::IoLoop::msr_complete(tomo_db0::Client*, int, unsigned int)
+     0.05%  tomokv             [.] tomo_db0::(anonymous namespace)::complete_owner_record_wave(tomo_db0::ScatterState&, unsigned int)
+     0.04%  tomokv             [.] tomo_db0::ScatterState::~ScatterState()
+     0.04%  [kernel.kallsyms]  [k] io_recv_buf_select.constprop.0
+     0.04%  tomokv             [.] tomo_db0::ExLoopT<true>::wb_slow_scope(bool)
+     0.04%  tomokv             [.] tomo_db0::read_local_command_is_precise_mset(tomo_db0::Op const&)
+     0.04%  [kernel.kallsyms]  [k] io_send_setup
+     0.04%  [kernel.kallsyms]  [k] native_sched_clock
+     0.04%  [kernel.kallsyms]  [k] nf_hook_slow
+     0.04%  [kernel.kallsyms]  [k] _raw_spin_unlock_bh
+     0.04%  tomokv             [.] tomo_db0::(anonymous namespace)::classify(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::Kind&) [clone .isra.0]
+     0.04%  [nf_conntrack]     [k] resolve_normal_ct
+     0.04%  [kernel.kallsyms]  [k] tcp_tso_segs
+     0.04%  [kernel.kallsyms]  [k] lock_timer_base
+     0.04%  [kernel.kallsyms]  [k] dev_hard_start_xmit
+     0.04%  [kernel.kallsyms]  [k] ip_finish_output
+     0.04%  [kernel.kallsyms]  [k] __siphash_unaligned
+     0.04%  tomokv             [.] tomo_db0::now_ns()
+     0.04%  [kernel.kallsyms]  [k] fput
+     0.04%  [kernel.kallsyms]  [k] detach_if_pending
+     0.04%  [kernel.kallsyms]  [k] native_queued_spin_lock_slowpath
+     0.04%  [kernel.kallsyms]  [k] handle_softirqs
+     0.04%  [kernel.kallsyms]  [k] io_send
+     0.04%  [kernel.kallsyms]  [k] _raw_spin_unlock_irqrestore
+     0.03%  tomokv             [.] tomo_db0::wb_rule::HeldPhase2::serve<false, false, tomo_db0::IoLoop, true, false>(tomo_db0::IoLoop&)::{lambda<bool $N0>()#1}::operator()<false>() const::GroupPending::~GroupPending()
+     0.03%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_capacity(unsigned int)
+     0.03%  tomokv             [.] tomo_db0::Client::read_space(unsigned long, unsigned long&, bool, unsigned long, unsigned long, unsigned long) [clone .isra.0]
+     0.03%  [kernel.kallsyms]  [k] cubictcp_acked
+     0.03%  [kernel.kallsyms]  [k] apparmor_socket_sendmsg
+     0.03%  [kernel.kallsyms]  [k] asm_sysvec_apic_timer_interrupt
+     0.03%  [kernel.kallsyms]  [k] tcp_push
+     0.03%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+     0.03%  [nft_compat]       [k] nft_match_eval
+     0.03%  libjemalloc.so.2   [.] free
+     0.03%  tomokv             [.] tomo_db0::notify_take_batch(tomo_db0::Op&)
+     0.03%  [kernel.kallsyms]  [k] tcp_wfree
+     0.03%  [kernel.kallsyms]  [k] io_file_get_normal
+     0.03%  [kernel.kallsyms]  [k] _raw_spin_unlock_irq
+     0.03%  [kernel.kallsyms]  [k] release_sock
+     0.03%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::commit_reads()
+     0.03%  [kernel.kallsyms]  [k] call_function_single_prep_ipi
+     0.03%  tomokv             [.] tomo_db0::good_size(unsigned long)
+     0.03%  [kernel.kallsyms]  [k] inet_steal_sock.constprop.0
+     0.03%  [kernel.kallsyms]  [k] tcp_send_delayed_ack
+     0.03%  [kernel.kallsyms]  [k] __io_submit_flush_completions
+     0.03%  [kernel.kallsyms]  [k] tcp_schedule_loss_probe
+     0.03%  tomokv             [.] void tomo_db0::IoLoop::r7_on_cqe<false, false, true>(io_uring_cqe*)
+     0.03%  [kernel.kallsyms]  [k] __css_rstat_updated
+     0.03%  [kernel.kallsyms]  [k] entry_SYSCALL_64
+     0.03%  [kernel.kallsyms]  [k] napi_consume_skb
+     0.03%  [kernel.kallsyms]  [k] tcp_mtu_probe
+     0.03%  tomokv             [.] tomo_db0::wblat::GroupScope::~GroupScope()
+     0.03%  [kernel.kallsyms]  [k] xmit_one.constprop.0
+     0.03%  [kernel.kallsyms]  [k] tcp_established_options
+     0.03%  tomokv             [.] tomo_db0::ExLoopT<true>::read_local_parse_slice()
+     0.03%  tomokv             [.] strcmp@plt
+     0.03%  tomokv             [.] tomo_db0::ExLoopT<true>::prefetch_owner_batch(tomo_db0::Task const*, unsigned int)
+     0.03%  [kernel.kallsyms]  [k] ktime_get
+     0.03%  tomokv             [.] tomo_db0::KvObj::key() const
+     0.03%  [kernel.kallsyms]  [k] __tcp_ack_snd_check
+     0.03%  tomokv             [.] tomo_db0::(anonymous namespace)::cancel_applied_scripts(tomo_db0::FlatStore&, unsigned long, tomo_db0::Slice, tomo_db0::ScatterState const*)
+     0.03%  tomokv             [.] tomo_db0::ThreadCtx::publish_read_local_tick(unsigned long)
+     0.02%  [kernel.kallsyms]  [k] mem_cgroup_sk_uncharge
+     0.02%  [kernel.kallsyms]  [k] kmalloc_reserve
+     0.02%  tomokv             [.] tomo_db0::slowlog_note_batch_timed(unsigned int)
+     0.02%  [kernel.kallsyms]  [k] tcp_release_cb
+     0.02%  libc.so.6          [.] clock_gettime@@GLIBC_2.17
+     0.02%  tomokv             [.] void tomo_db0::ExLoopT<true>::learn_exec_batch_prefetched<false>(tomo_db0::Task const*, unsigned int)
+     0.02%  [nf_conntrack]     [k] nf_confirm
+     0.02%  [kernel.kallsyms]  [k] __sk_mem_reduce_allocated
+     0.02%  [kernel.kallsyms]  [k] tcp_rate_check_app_limited
+     0.02%  [kernel.kallsyms]  [k] tcp_rearm_rto
+     0.02%  tomokv             [.] bool tomo_db0::WbEngine::on_send_complete<true, false>(tomo_db0::Client&, int)
+     0.02%  tomokv             [.] tomo_db0::WbEngine::serve_impl<false, false, false, true, false, true>(tomo_db0::Client&, bool*)::{lambda(tomo_db0::Op&)#1}::operator()(tomo_db0::Op&) const
+     0.02%  [kernel.kallsyms]  [k] sk_filter_trim_cap
+     0.02%  [kernel.kallsyms]  [k] do_softirq.part.0
+     0.02%  tomokv             [.] tomo_db0::ScatterArenaPool::acquire(unsigned long, bool&)
+     0.02%  [kernel.kallsyms]  [k] ip_queue_xmit
+     0.02%  [kernel.kallsyms]  [k] select_task_rq
+     0.02%  [kernel.kallsyms]  [k] refill_stock
+     0.02%  [nf_tables]        [k] nft_do_chain_ipv4
+     0.02%  [nf_nat]           [k] nf_nat_inet_fn
+     0.02%  [kernel.kallsyms]  [k] kick_ilb
+     0.02%  [kernel.kallsyms]  [k] tcp_cwnd_validate
+     0.02%  [kernel.kallsyms]  [k] sched_clock_cpu
+     0.02%  [kernel.kallsyms]  [k] __do_sys_io_uring_enter
+     0.02%  [kernel.kallsyms]  [k] tcp_data_queue
+     0.02%  [kernel.kallsyms]  [k] __tcp_cleanup_rbuf
+     0.02%  [kernel.kallsyms]  [k] try_charge_memcg
+     0.02%  [nf_conntrack]     [k] ipv4_get_l4proto
+     0.02%  [kernel.kallsyms]  [k] native_read_msr
+     0.02%  libc.so.6          [.] pthread_mutex_unlock@@GLIBC_2.2.5
+     0.02%  tomokv             [.] void tomo_db0::stage_coded_reply<false>(tomo_db0::Client&, tomo_db0::Op&) [clone .isra.0]
+     0.02%  tomokv             [.] tomo_db0::PassRequestCharge<tomo_db0::Rob<64u> >::~PassRequestCharge()
+     0.02%  [kernel.kallsyms]  [k] mutex_unlock
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_xshard_commits()
+     0.02%  [kernel.kallsyms]  [k] tcp_inq_hint
+     0.02%  [kernel.kallsyms]  [k] __sk_mem_raise_allocated
+     0.02%  [kernel.kallsyms]  [k] native_write_msr
+     0.02%  tomokv             [.] bool tomo_db0::WbEngine::pump<false, false>(tomo_db0::Client&)
+     0.02%  [kernel.kallsyms]  [k] tcp_small_queue_check.isra.0
+     0.02%  [kernel.kallsyms]  [k] __ip_finish_output
+     0.02%  [kernel.kallsyms]  [k] io_recv_finish
+     0.02%  [kernel.kallsyms]  [k] tcp_chrono_stop
+     0.02%  [kernel.kallsyms]  [k] __check_object_size
+     0.02%  [kernel.kallsyms]  [k] tcp_delack_max
+     0.02%  tomokv             [.] tomo_db0::ScatterArenaPool::defer_destroy(tomo_db0::ScatterState*)
+     0.02%  [kernel.kallsyms]  [k] tcp_update_skb_after_send
+     0.02%  [kernel.kallsyms]  [k] lock_sock_nested
+     0.02%  [kernel.kallsyms]  [k] sock_poll
+     0.02%  tomokv             [.] tomo_db0::Rob<64u>::local_mget_fence_pending()
+     0.02%  [kernel.kallsyms]  [k] _raw_spin_trylock
+     0.02%  [nf_tables]        [k] expr_call_ops_eval
+     0.02%  [kernel.kallsyms]  [k] sk_reset_timer
+     0.02%  [kernel.kallsyms]  [k] tcp_event_data_recv
+     0.02%  tomokv             [.] tomo_db0::IoLoop::climon_flush_completed(tomo_db0::Op&)
+     0.02%  [kernel.kallsyms]  [k] __xfrm_policy_check2.constprop.0
+     0.02%  [kernel.kallsyms]  [k] io_init_req
+     0.02%  [kernel.kallsyms]  [k] cubictcp_cong_avoid
+     0.02%  [kernel.kallsyms]  [k] neigh_hh_output
+     0.02%  [kernel.kallsyms]  [k] xas_load
+     0.02%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::r7_fused_pass_impl<32u, true, false, true>()
+     0.02%  tomokv             [.] memset@plt
+     0.02%  [kernel.kallsyms]  [k] io_netmsg_recycle
+     0.02%  tomokv             [.] void tomo_db0::Op::reset<true>(unsigned char)
+     0.02%  tomokv             [.] tomo_db0::Rob<64u>::mark_current_write()
+     0.02%  [kernel.kallsyms]  [k] io_recv
+     0.02%  [kernel.kallsyms]  [k] ip_rcv
+     0.02%  [kernel.kallsyms]  [k] __do_softirq
+     0.02%  [kernel.kallsyms]  [k] perf_adjust_freq_unthr_context
+     0.02%  [kernel.kallsyms]  [k] sock_from_file
+     0.02%  [kernel.kallsyms]  [k] __free_frozen_pages
+     0.02%  [kernel.kallsyms]  [k] io_submit_sqe
+     0.01%  tomokv             [.] tomo_db0::wblat::command(tomo_db0::Op&, tomo_db0::CommandSpec const&)
+     0.01%  [kernel.kallsyms]  [k] get_jiffies_update
+     0.01%  tomokv             [.] tomo_db0::IoLoop::enqueue_serve(tomo_db0::Client*)
+     0.01%  [kernel.kallsyms]  [k] enqueue_to_backlog
+     0.01%  [kernel.kallsyms]  [k] __io_run_local_work
+     0.01%  tomokv             [.] tomo_db0::(anonymous namespace)::aof_prepare_scatter_group(tomo_db0::ScatterState&)
+     0.01%  libc.so.6          [.] pthread_mutex_trylock@@GLIBC_2.34
+     0.01%  [kernel.kallsyms]  [k] tcp_data_ready
+     0.01%  [kernel.kallsyms]  [k] raw_v4_input
+     0.01%  [kernel.kallsyms]  [k] inet_sendmsg
+     0.01%  [kernel.kallsyms]  [k] update_curr
+     0.01%  tomokv             [.] void tomo_db0::IoLoop::r7_on_recv_multishot<true>(io_uring_cqe*)
+     0.01%  tomokv             [.] tomo_db0::l4prebuild_policy(unsigned int)
+     0.01%  [kernel.kallsyms]  [k] sock_recvmsg
+     0.01%  [kernel.kallsyms]  [k] _find_next_and_bit
+     0.01%  [kernel.kallsyms]  [k] tcp_measure_rcv_mss
+     0.01%  [kernel.kallsyms]  [k] begin_current_label_crit_section
+     0.01%  tomokv             [.] std::vector<unsigned int, std::allocator<unsigned int> >::operator=(std::vector<unsigned int, std::allocator<unsigned int> > const&) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] apparmor_ip_postroute
+     0.01%  [kernel.kallsyms]  [k] enqueue_timer
+     0.01%  [kernel.kallsyms]  [k] is_vmalloc_addr
+     0.01%  [kernel.kallsyms]  [k] tcp_newly_delivered
+     0.01%  tomokv             [.] tomo_db0::(anonymous namespace)::has_status(tomo_db0::(anonymous namespace)::Kind, bool)
+     0.01%  [kernel.kallsyms]  [k] _raw_spin_lock_irqsave
+     0.01%  [kernel.kallsyms]  [k] mutex_lock
+     0.01%  [kernel.kallsyms]  [k] ip_rcv_core
+     0.01%  [kernel.kallsyms]  [k] xa_load
+     0.01%  [kernel.kallsyms]  [k] tcp_cleanup_rbuf
+     0.01%  [kernel.kallsyms]  [k] io_sendmsg_prep
+     0.01%  [kernel.kallsyms]  [k] xas_start
+     0.01%  [kernel.kallsyms]  [k] __nr_to_section
+     0.01%  [kernel.kallsyms]  [k] validate_xmit_vlan
+     0.01%  [kernel.kallsyms]  [k] __io_issue_sqe
+     0.01%  [kernel.kallsyms]  [k] task_tick_fair
+     0.01%  [kernel.kallsyms]  [k] sync_regs
+     0.01%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::active_expire_cycle()
+     0.01%  [kernel.kallsyms]  [k] tcp_stream_alloc_skb
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::note_rl_drain_turn()
+     0.01%  [kernel.kallsyms]  [k] sk_forced_mem_schedule
+     0.01%  [kernel.kallsyms]  [k] reweight_entity
+     0.01%  [kernel.kallsyms]  [k] skb_free_head
+     0.01%  tomokv             [.] tomo_db0::xshard_queue_commit(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Task const&)
+     0.01%  [kernel.kallsyms]  [k] _find_next_bit
+     0.01%  [kernel.kallsyms]  [k] io_msg_alloc_async
+     0.01%  [vdso]             [.] 0x0000000000000952
+     0.01%  [kernel.kallsyms]  [k] tcp_update_pacing_rate
+     0.01%  [kernel.kallsyms]  [k] tcp_do_parse_auth_options
+     0.01%  [kernel.kallsyms]  [k] cubictcp_cwnd_event
+     0.01%  tomokv             [.] tomo_db0::blocking_cleanup_published(tomo_db0::Shard&)
+     0.01%  tomokv             [.] tomo_db0::KvObj::expire_at_ms() const
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)
+     0.01%  [kernel.kallsyms]  [k] _raw_spin_unlock
+     0.01%  [kernel.kallsyms]  [k] tcp_sendmsg
+     0.01%  [nf_tables]        [k] nft_update_chain_stats
+     0.01%  [kernel.kallsyms]  [k] eth_type_trans
+     0.01%  tomokv             [.] tomo_db0::IoLoop::wb_note_reason(tomo_db0::wb_rule::Reason) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] ipv4_mtu
+     0.01%  [kernel.kallsyms]  [k] __update_load_avg_se
+     0.01%  [vdso]             [.] 0x0000000000000970
+     0.01%  [kernel.kallsyms]  [k] ep_autoremove_wake_function
+     0.01%  tomokv             [.] unsigned int tomo_db0::IoLoop::capacity_wait_retry<tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()::{lambda(tomo_db0::Client*)#1}>(tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()::{lambda(tomo_db0::Client*)#1}&&)
+     0.01%  [kernel.kallsyms]  [k] tcp_validate_incoming
+     0.01%  tomokv             [.] tomo_db0::IoLoop::mark_active(tomo_db0::Client*)
+     0.01%  [kernel.kallsyms]  [k] ip_local_deliver
+     0.01%  [kernel.kallsyms]  [k] __netif_receive_skb_one_core
+     0.01%  [nf_conntrack]     [k] nf_ct_get_tuple
+     0.01%  [kernel.kallsyms]  [k] apparmor_socket_recvmsg
+     0.01%  [kernel.kallsyms]  [k] apparmor_socket_sock_rcv_skb
+     0.01%  [kernel.kallsyms]  [k] sk_free
+     0.01%  [kernel.kallsyms]  [k] security_socket_recvmsg
+     0.01%  [kernel.kallsyms]  [k] __kfree_skb
+     0.01%  [kernel.kallsyms]  [k] rb_insert_color
+     0.01%  [kernel.kallsyms]  [k] skb_csum_hwoffload_help
+     0.01%  [nf_tables]        [k] nft_immediate_eval
+     0.01%  tomokv             [.] tomo_db0::AtomicCollapseKey& std::vector<tomo_db0::AtomicCollapseKey, std::allocator<tomo_db0::AtomicCollapseKey> >::emplace_back<tomo_db0::AtomicCollapseKey>(tomo_db0::AtomicCollapseKey&&) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] __update_load_avg_cfs_rq
+     0.01%  [kernel.kallsyms]  [k] ip_protocol_deliver_rcu
+     0.01%  tomokv             [.] tomo_db0::Ring::sqe()
+     0.01%  tomokv             [.] tomo_db0::wblat::Thread::news(tomo_db0::Client&, tomo_db0::wblat::Counter)
+     0.01%  [vdso]             [.] 0x0000000000000940
+     0.01%  [kernel.kallsyms]  [k] __tcp_push_pending_frames
+     0.01%  tomokv             [.] tomo_db0::parse_len_crlf(char const*, unsigned int, unsigned int&, unsigned long, unsigned long&)
+     0.01%  [kernel.kallsyms]  [k] __wake_up_sync_key
+     0.01%  [xt_conntrack]     [k] conntrack_mt.isra.0
+     0.01%  [kernel.kallsyms]  [k] ipv4_dst_check
+     0.01%  [kernel.kallsyms]  [k] idle_cpu
+     0.01%  [nf_nat]           [k] nf_nat_ipv4_out
+     0.01%  [kernel.kallsyms]  [k] __free_one_page
+     0.01%  [kernel.kallsyms]  [k] netif_skb_features
+     0.01%  [nf_conntrack]     [k] hash_conntrack_raw
+     0.01%  [kernel.kallsyms]  [k] tcp_v4_send_check
+     0.01%  liburing.so.2.5    [.] 0x000000000000291f
+     0.01%  [kernel.kallsyms]  [k] io_free_batch_list
+     0.01%  [kernel.kallsyms]  [k] mod_timer
+     0.01%  [kernel.kallsyms]  [k] update_cfs_group
+     0.01%  [kernel.kallsyms]  [k] loopback_xmit
+     0.01%  [kernel.kallsyms]  [k] rb_erase
+     0.01%  [kernel.kallsyms]  [k] page_counter_try_charge
+     0.01%  [kernel.kallsyms]  [k] security_socket_sendmsg
+     0.01%  [kernel.kallsyms]  [k] do_syscall_64
+     0.01%  [kernel.kallsyms]  [k] bpf_skops_write_hdr_opt.isra.0
+     0.01%  tomokv             [.] void tomo_db0::IoLoop::arm_recv<false>(tomo_db0::Client*)
+     0.01%  [xt_conntrack]     [k] conntrack_mt_v3
+     0.01%  tomokv             [.] tomo_db0::PassRequests::full()
+     0.01%  [vdso]             [.] 0x0000000000000a49
+     0.01%  [kernel.kallsyms]  [k] tcp_v4_do_rcv
+     0.01%  [kernel.kallsyms]  [k] inet_ehashfn
+     0.01%  [kernel.kallsyms]  [k] tcp_rcv_sne_update
+     0.01%  [kernel.kallsyms]  [k] inet_recvmsg
+     0.01%  [nf_nat]           [k] nf_nat_ipv4_local_fn
+     0.01%  tomokv             [.] tomo_db0::(anonymous namespace)::arm_debug_off_hop_delay(tomo_db0::ScatterState&, tomo_db0::Op const&) [clone .isra.0]
+     0.01%  tomokv             [.] std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::push_back(tomo_db0::Client* const&)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b40
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::weave_eligible(tomo_db0::Task const*, unsigned int) const
+     0.01%  [kernel.kallsyms]  [k] __sk_mem_schedule
+     0.01%  tomokv             [.] tomo_db0::multi_task_tagged(tomo_db0::Task const&)
+     0.01%  [kernel.kallsyms]  [k] check_stack_object
+     0.01%  tomokv             [.] tomo_db0::Rob<64u>::refine_current_write_keyset(unsigned long, unsigned int)
+     0.01%  [nf_tables]        [k] nf_route_table_hook4
+     0.01%  tomokv             [.] tomo_db0::Server::ClientWorkScope::ClientWorkScope(tomo_db0::Server&, unsigned int)
+     0.01%  [kernel.kallsyms]  [k] __folio_put
+     0.01%  [kernel.kallsyms]  [k] security_sock_rcv_skb
+     0.01%  [kernel.kallsyms]  [k] ip_local_deliver_finish
+     0.01%  [nf_tables]        [k] nft_counter_eval
+     0.01%  libjemalloc.so.2   [.] 0x0000000000031190
+     0.01%  tomokv             [.] tomo_db0::IoLoop::wb_group_end(tomo_db0::Client&) [clone .isra.0]
+     0.01%  tomokv             [.] tomo_db0::ForeignReadSafety::rebuild_saturated_if_drained(unsigned long)
+     0.01%  tomokv             [.] __memcpy_chk@plt
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::owner_control_tail()
+     0.01%  [vdso]             [.] 0x00000000000009a8
+     0.01%  [kernel.kallsyms]  [k] netif_rx_internal
+     0.01%  [kernel.kallsyms]  [k] _find_first_bit
+     0.01%  tomokv             [.] void tomo_db0::FlatStore::scan_visit<tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}>(int, unsigned long, tomo_db0::KvObj*, tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}&, bool)
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)::{lambda(void*, unsigned long)#1}::_FUN(void*, unsigned long)
+     0.01%  [kernel.kallsyms]  [k] tcp_rate_skb_delivered.part.0
+     0.01%  [kernel.kallsyms]  [k] io_cqring_wait
+     0.01%  tomokv             [.] realloc@plt
+     0.01%  [kernel.kallsyms]  [k] __tcp_select_window
+     0.01%  tomokv             [.] tomo_db0::Rob<64u>::quiesced() const
+     0.01%  [kernel.kallsyms]  [k] ktime_get_seconds
+     0.01%  [kernel.kallsyms]  [k] backlog_lock_irq_save
+     0.01%  [kernel.kallsyms]  [k] free_frozen_page_commit.isra.0
+     0.01%  [kernel.kallsyms]  [k] _copy_to_user
+     0.01%  tomokv             [.] tomo_db0::wblat::Thread::hold(tomo_db0::Client&)
+     0.01%  [kernel.kallsyms]  [k] mem_cgroup_sk_charge
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c2d
+     0.01%  [kernel.kallsyms]  [k] tcp_poll
+     0.01%  [vdso]             [.] __vdso_clock_gettime
+     0.01%  [kernel.kallsyms]  [k] __calc_delta.constprop.0
+     0.01%  [kernel.kallsyms]  [k] hystart_update
+     0.01%  [kernel.kallsyms]  [k] __sysvec_apic_timer_interrupt
+     0.01%  [kernel.kallsyms]  [k] update_deadline
+     0.01%  tomokv             [.] tomo_db0::wblat::SendScope::SendScope(tomo_db0::Client&, bool)
+     0.01%  libc.so.6          [.] 0x00000000001a12be
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::snapshot_control_pass<32u, false>()
+     0.01%  [kernel.kallsyms]  [k] io_poll_issue
+     0.01%  libjemalloc.so.2   [.] 0x00000000000add6c
+     0.01%  [kernel.kallsyms]  [k] ip_skb_dst_mtu
+     0.01%  [kernel.kallsyms]  [k] free_pcppages_bulk
+     0.01%  libjemalloc.so.2   [.] 0x00000000000311c4
+     0.01%  [kernel.kallsyms]  [k] tcp_send_mss
+     0.01%  tomokv             [.] bool tomo_db0::WbEngine::serve<false, false, true>(tomo_db0::Client&)
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_stale_forwards<32u, false>()
+     0.00%  tomokv             [.] clock_gettime@plt
+     0.00%  [kernel.kallsyms]  [k] __netif_receive_skb_core.constprop.0
+     0.00%  [xt_connmark]      [k] connmark_mt
+     0.00%  [kernel.kallsyms]  [k] update_se
+     0.00%  [kernel.kallsyms]  [k] skb_copy_datagram_iter
+     0.00%  [kernel.kallsyms]  [k] tcp_try_rmem_schedule
+     0.00%  [kernel.kallsyms]  [k] propagate_protected_usage
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d1f
+     0.00%  [vdso]             [.] 0x000000000000099c
+     0.00%  tomokv             [.] unsigned int tomo_db0::IoLoop::drain_client_transfers<false>(bool)
+     0.00%  tomokv             [.] tomo_db0::IoLoop::init(tomo_db0::Server*, tomo_db0::ThreadCtx*, char const*, unsigned short, int, tomo_db0::TlsContext const*, bool)::{lambda(void*, tomo_db0::Client&, tomo_db0::Op&)#2}::_FUN(void*, tomo_db0::Client&, tomo_db0::Op&)
+     0.00%  tomokv             [.] std::_Optional_payload_base<tomo_db0::IoLoop::r7_ReadLocalDemotionPlan>::_M_destroy()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f45
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311a9
+     0.00%  tomokv             [.] tomo_db0::IoLoop::wb_group_poll()
+     0.00%  [kernel.kallsyms]  [k] syscall_return_via_sysret
+     0.00%  [vdso]             [.] 0x0000000000000967
+     0.00%  [kernel.kallsyms]  [k] entry_SYSCALL_64_safe_stack
+     0.00%  [kernel.kallsyms]  [k] sized_strscpy
+     0.00%  [kernel.kallsyms]  [k] task_sched_runtime
+     0.00%  [kernel.kallsyms]  [k] qdisc_pkt_len_segs_init
+     0.00%  [kernel.kallsyms]  [k] __usecs_to_jiffies
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_entry_key(tomo_db0::AtomicEntry const&, unsigned int) const [clone .isra.0]
+     0.00%  [vdso]             [.] 0x00000000000009ce
+     0.00%  libjemalloc.so.2   [.] 0x000000000003136b
+     0.00%  [vdso]             [.] 0x0000000000000981
+     0.00%  tomokv             [.] tomo_db0::Client::reset_rbuf_at_quiescence()
+     0.00%  [kernel.kallsyms]  [k] __netif_receive_skb
+     0.00%  [kernel.kallsyms]  [k] tick_nohz_handler
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031199
+     0.00%  [kernel.kallsyms]  [k] perf_adjust_freq_unthr_events
+     0.00%  [kernel.kallsyms]  [k] sysvec_apic_timer_interrupt
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031304
+     0.00%  [kernel.kallsyms]  [k] skb_release_head_state
+     0.00%  [kernel.kallsyms]  [k] calc_wheel_index
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a41ea
+     0.00%  [kernel.kallsyms]  [k] validate_xmit_xfrm
+     0.00%  [kernel.kallsyms]  [k] pid_task
+     0.00%  [nf_tables]        [k] nft_meta_store_ifname
+     0.00%  [kernel.kallsyms]  [k] arch_exit_to_user_mode_prepare.isra.0
+     0.00%  [kernel.kallsyms]  [k] __cgroup_account_cputime_field
+     0.00%  [kernel.kallsyms]  [k] __cgroup_account_cputime
+     0.00%  [kernel.kallsyms]  [k] fpregs_assert_state_consistent
+     0.00%  [kernel.kallsyms]  [k] tmigr_requires_handle_remote
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d77
+     0.00%  [vdso]             [.] 0x00000000000009b2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add30
+     0.00%  [nf_nat]           [k] nf_nat_ipv4_pre_routing
+     0.00%  [kernel.kallsyms]  [k] update_rq_clock
+     0.00%  [kernel.kallsyms]  [k] irqentry_enter
+     0.00%  tomokv             [.] tomo_db0::wblat::note_send(tomo_db0::Client&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a372c
+     0.00%  tomokv             [.] std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::pop_front()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fa0
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312ab
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b82
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_prefetched<false>(tomo_db0::Task const*, unsigned int)
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::fairlane_owner_debt_pending() const
+     0.00%  tomokv             [.] tomo_db0::WbEngine::flush_deferred_oob(tomo_db0::Client&)
+     0.00%  tomokv             [.] tomo_db0::client_pause_expiry_held()
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<false>::atomic_cleanup_cycle(unsigned int) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] __wake_up_sync
+     0.00%  [kernel.kallsyms]  [k] __io_run_local_work_loop
+     0.00%  [kernel.kallsyms]  [k] simple_copy_to_iter
+     0.00%  [kernel.kallsyms]  [k] arch_scale_freq_tick
+     0.00%  tomokv             [.] int tomo_db0::Ring::submit_and_reap<false>() [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] acct_account_cputime
+     0.00%  [kernel.kallsyms]  [k] skb_network_protocol
+     0.00%  [kernel.kallsyms]  [k] free_frozen_pages
+     0.00%  [kernel.kallsyms]  [k] __pcs_replace_full_main
+     0.00%  [kernel.kallsyms]  [k] page_counter_uncharge
+     0.00%  tomokv             [.] tomo_db0::Op::push_arg(tomo_db0::Slice)
+     0.00%  tomokv             [.] tomo_db0::IoLoop::capacity_wait_join(tomo_db0::Client*)
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_atomic_deferred<false>()
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::held_owner_service(bool (*)(void*), void*, tomo_db0::Ring*) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] cpuacct_charge
+     0.00%  tomokv             [.] tomo_db0::Rob<64u>::in_flight() const
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_xshard_retries<false>()
+     0.00%  [nf_tables]        [k] nft_meta_get_eval
+     0.00%  [kernel.kallsyms]  [k] __pi_memcpy
+     0.00%  [nf_defrag_ipv4]   [k] ipv4_conntrack_defrag
+     0.00%  [kernel.kallsyms]  [k] update_curr_dl_se
+     0.00%  [kernel.kallsyms]  [k] io_poll_task_func
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bc6
+     0.00%  libjemalloc.so.2   [.] 0x000000000003124b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af83c
+     0.00%  [kernel.kallsyms]  [k] __mod_zone_page_state
+     0.00%  tomokv             [.] std::_Vector_base<double, std::allocator<double> >::~_Vector_base()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d29
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_fused_baseline_pass()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b8f
+     0.00%  [kernel.kallsyms]  [k] tcp_options_write
+     0.00%  [vdso]             [.] 0x000000000000094e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f01
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b65
+     0.00%  [kernel.kallsyms]  [k] sched_balance_trigger
+     0.00%  tomokv             [.] tomo_db0::IoTenure<tomo_db0::IoAccountingClock, 100000ul>::account(unsigned long)
+     0.00%  [kernel.kallsyms]  [k] io_fill_cqe_aux
+     0.00%  tomokv             [.] tomo_db0::r7::shadow_available()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031277
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f8e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d1f
+     0.00%  tomokv             [.] tomo_db0::atomic_window_waiver(tomo_db0::Server&, unsigned int, tomo_db0::Client const*, unsigned long&, bool)
+     0.00%  libjemalloc.so.2   [.] 0x000000000003119e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b51
+     0.00%  [kernel.kallsyms]  [k] tcp_mstamp_refresh
+     0.00%  [kernel.kallsyms]  [k] barn_replace_full_sheaf.part.0
+     0.00%  [vdso]             [.] 0x00000000000009d4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e1e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fae
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b57
+     0.00%  tomokv             [.] tomo_db0::multi_owner_pass_entry(tomo_db0::IoLoop&)
+     0.00%  [kernel.kallsyms]  [k] update_entity_lag
+     0.00%  tomokv             [.] tomo_db0::Ring::completion_service_needed() const
+     0.00%  [kernel.kallsyms]  [k] raw_local_deliver
+     0.00%  [kernel.kallsyms]  [k] sk_page_frag_refill
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c95
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fed
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311b7
+     0.00%  [kernel.kallsyms]  [k] sched_tick
+     0.00%  [kernel.kallsyms]  [k] irq_enter_rcu
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c65
+     0.00%  [kernel.kallsyms]  [k] lapic_next_event
+     0.00%  [kernel.kallsyms]  [k] account_user_time
+     0.00%  [kernel.kallsyms]  [k] ktime_get_update_offsets_now
+     0.00%  [kernel.kallsyms]  [k] entry_SYSCALL_64_after_hwframe
+     0.00%  tomokv             [.] tomo_db0::PassRequests::finish()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f7d
+     0.00%  [vdso]             [.] 0x0000000000000a11
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a488
+     0.00%  [kernel.kallsyms]  [k] rb_next
+     0.00%  [kernel.kallsyms]  [k] slab_update_freelist.isra.0
+     0.00%  [kernel.kallsyms]  [k] skb_clone_tx_timestamp
+     0.00%  tomokv             [.] std::vector<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::resize(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5d1
+     0.00%  [kernel.kallsyms]  [k] error_return
+     0.00%  tomokv             [.] tomo_db0::RespFrontier::push(unsigned int, unsigned int)
+     0.00%  [kernel.kallsyms]  [k] __sk_dst_check
+     0.00%  tomokv             [.] tomo_db0::IoLoop::reap_dead()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e0c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e5d
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_find_physical(unsigned long, tomo_db0::Slice) const
+     0.00%  [kernel.kallsyms]  [k] tcp_urg
+     0.00%  [kernel.kallsyms]  [k] tcp_data_ecn_check
+     0.00%  [kernel.kallsyms]  [k] io_run_task_work
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c21
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_ordered_deferred<32u, false>()
+     0.00%  tomokv             [.] void std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::_M_push_back_aux<tomo_db0::Client* const&>(tomo_db0::Client* const&)
+     0.00%  [kernel.kallsyms]  [k] tcp_v4_fill_cb
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_learning_sample(tomo_db0::Task const&)
+     0.00%  [kernel.kallsyms]  [k] netdev_core_pick_tx
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f37
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4302
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5f0
+     0.00%  [kernel.kallsyms]  [k] dl_server_update
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_body<false, false>(tomo_db0::Task const*, unsigned int, unsigned long, bool, bool, unsigned int) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] __hrtimer_run_queues
+     0.00%  [nf_conntrack]     [k] nf_ct_seq_offset
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af937
+     0.00%  libjemalloc.so.2   [.] 0x000000000008389d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add68
+     0.00%  [vdso]             [.] 0x0000000000000a22
+     0.00%  tomokv             [.] tomo_db0::(anonymous namespace)::txn_group_release(tomo_db0::ScatterState&)
+     0.00%  [kernel.kallsyms]  [k] __nr_to_section
+     0.00%  tomokv             [.] tomo_db0::IoLoop::msr_ring_pass(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a41d9
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c04
+     0.00%  libjemalloc.so.2   [.] 0x000000000002011f
+     0.00%  [vdso]             [.] 0x0000000000000972
+     0.00%  [kernel.kallsyms]  [k] io_get_ext_arg
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d0f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a46a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d38
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031219
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083713
+     0.00%  tomokv             [.] tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+     0.00%  [kernel.kallsyms]  [k] update_process_times
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add08
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f99
+     0.00%  [nf_nat]           [k] nf_nat_ipv4_local_in
+     0.00%  tomokv             [.] void std::sort<__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > > >(__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, __gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >)
+     0.00%  [kernel.kallsyms]  [k] native_apic_msr_eoi
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af81c
+     0.00%  [kernel.kallsyms]  [k] strnlen
+     0.00%  tomokv             [.] void std::__introsort_loop<__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, __gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, long, __gnu_cxx::__ops::_Iter_less_iter) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] __io_put_kbufs
+     0.00%  tomokv             [.] tomo_db0::IoLoop::wb_group_bind()::{lambda(void*, tomo_db0::Client*)#1}::_FUN(void*, tomo_db0::Client*)
+     0.00%  tomokv             [.] tomo_db0::Server::read_local_epoch() const
+     0.00%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::cancel()
+     0.00%  tomokv             [.] tomo_db0::IoLoop::client_cron_pass(unsigned int)
+     0.00%  [kernel.kallsyms]  [k] tcp_wmem_schedule
+     0.00%  [kernel.kallsyms]  [k] rcu_sched_clock_irq
+     0.00%  tomokv             [.] memmove@plt
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_clock_gettime
+     0.00%  tomokv             [.] tomo_db0::wblat::Thread::unlink(tomo_db0::Client&)
+     0.00%  libjemalloc.so.2   [.] 0x000000000003135b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b4f
+     0.00%  [kernel.kallsyms]  [k] __netif_rx
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cc1
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031362
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_impl<true>(unsigned long, unsigned long, bool)::{lambda(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)#1}::operator()(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*) const
+     0.00%  [kernel.kallsyms]  [k] __hrtimer_next_event_base
+     0.00%  [kernel.kallsyms]  [k] raw_spin_rq_lock_nested
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_exact<false>(tomo_db0::Task const*, unsigned int, tomo_db0::SlowlogArm const&, long)
+     0.00%  tomokv             [.] std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> >::push_back(tomo_db0::KvObj* const&)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c76
+     0.00%  tomokv             [.] std::operator-(std::_Deque_iterator<tomo_db0::Client*, tomo_db0::Client*&, tomo_db0::Client**> const&, std::_Deque_iterator<tomo_db0::Client*, tomo_db0::Client*&, tomo_db0::Client**> const&)
+     0.00%  tomokv             [.] unsigned int tomo_db0::ThreadCtx::drain_releases<tomo_db0::ExLoopT<true>::drain_releases(bool)::{lambda(tomo_db0::BorrowRelease const&)#1}&>(tomo_db0::ExLoopT<true>::drain_releases(bool)::{lambda(tomo_db0::BorrowRelease const&)#1}&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af977
+     0.00%  libjemalloc.so.2   [.] operator delete(void*, unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x000000000008317a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020148
+     0.00%  [kernel.kallsyms]  [k] pid_for_clock
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c28
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834c5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add00
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ed2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311ec
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::aof_flush_pass()
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_io_uring_enter
+     0.00%  [vdso]             [.] 0x000000000000094c
+     0.00%  [kernel.kallsyms]  [k] rcu_pending
+     0.00%  libjemalloc.so.2   [.] memcpy@plt
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038143
+     0.00%  [kernel.kallsyms]  [k] x64_sys_call
+     0.00%  [kernel.kallsyms]  [k] tick_program_event
+     0.00%  [kernel.kallsyms]  [k] irqentry_exit
+     0.00%  tomokv             [.] tomo_db0::(anonymous namespace)::parse_i64(tomo_db0::Slice, long&) [clone .constprop.0] [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b4a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e7f
+     0.00%  [kernel.kallsyms]  [k] tcp_ack_tstamp
+     0.00%  [kernel.kallsyms]  [k] check_cpu_stall
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec2
+     0.00%  tomokv             [.] unsigned int tomo_db0::IoLoop::service_client_migrations<false>()
+     0.00%  [kernel.kallsyms]  [k] psi_group_change
+     0.00%  [kernel.kallsyms]  [k] __timekeeping_advance
+     0.00%  [kernel.kallsyms]  [k] place_entity
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037daf
+     0.00%  [kernel.kallsyms]  [k] update_cfs_rq_load_avg
+     0.00%  [kernel.kallsyms]  [k] timerqueue_del
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311a8
+     0.00%  [kernel.kallsyms]  [k] sched_clock_noinstr
+     0.00%  tomokv             [.] tomo_db0::IdleBuffers::visit(tomo_db0::Client&, unsigned long, bool, bool)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add23
+     0.00%  tomokv             [.] std::_Optional_payload_base<tomo_db0::Server::ClientWorkScope>::_M_reset()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4235
+     0.00%  [kernel.kallsyms]  [k] perf_swevent_start
+     0.00%  [kernel.kallsyms]  [k] skb_push
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f4c
+     0.00%  [kernel.kallsyms]  [k] kmem_cache_alloc_noprof
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cb6
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af957
+     0.00%  [kernel.kallsyms]  [k] tcp_in_ack_event
+     0.00%  [kernel.kallsyms]  [k] drain_stock
+     0.00%  [vdso]             [.] 0x0000000000000a4d
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5c0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e25
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ede
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af998
+     0.00%  [kernel.kallsyms]  [k] raise_softirq
+     0.00%  [kernel.kallsyms]  [k] update_sg_lb_stats
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::keyspace_sample_cycle()
+     0.00%  tomokv             [.] bool tomo_db0::ExLoopT<true>::execute_timed<false, false>(tomo_db0::Task const&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312fd
+     0.00%  tomokv             [.] tomo_db0::wblat::Thread::pass(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038652
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5cc
+     0.00%  tomokv             [.] std::vector<unsigned int, std::allocator<unsigned int> >::~vector()
+     0.00%  [kernel.kallsyms]  [k] io_req_local_work_add
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a41ee
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e98
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d52
+     0.00%  [kernel.kallsyms]  [k] cpu_clock_sample
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5d5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d7a
+     0.00%  [kernel.kallsyms]  [k] timer_recalc_next_expiry
+     0.00%  tomokv             [.] tomo_db0::multi_reap_deferred(std::vector<tomo_db0::MultiExecState*, std::allocator<tomo_db0::MultiExecState*> >&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000839f4
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5d0
+     0.00%  [vdso]             [.] 0x0000000000000991
+     0.00%  [kernel.kallsyms]  [k] arch_exit_to_user_mode_prepare.isra.0
+     0.00%  libjemalloc.so.2   [.] 0x000000000008310c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4f23
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bfa
+     0.00%  [kernel.kallsyms]  [k] io_run_local_work_locked
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a425c
+     0.00%  [kernel.kallsyms]  [k] __raise_softirq_irqoff
+     0.00%  [kernel.kallsyms]  [k] sched_clock
+     0.00%  libjemalloc.so.2   [.] 0x0000000000039055
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a608
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flip_dispatch_paused() const
+     0.00%  libjemalloc.so.2   [.] 0x000000000002016e
+     0.00%  [kernel.kallsyms]  [k] timekeeping_update_from_shadow
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc1b
+     0.00%  libjemalloc.so.2   [.] 0x000000000003126f
+     0.00%  [nf_conntrack]     [k] __nf_ct_refresh_acct
+     0.00%  [kernel.kallsyms]  [k] io_poll_wake
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083709
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d85
+     0.00%  libjemalloc.so.2   [.] 0x0000000000084284
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add4c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9fe
+     0.00%  [kernel.kallsyms]  [k] timerqueue_add
+     0.00%  libjemalloc.so.2   [.] 0x000000000003134f
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::snapshot_blocks_tasks() const
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4b42
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flush_handoffs()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e86
+     0.00%  [kernel.kallsyms]  [k] tcp_xmit_recovery
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4e0d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c9d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f1c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add58
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030fbf
+     0.00%  [kernel.kallsyms]  [k] io_req_post_cqe
+     0.00%  libc.so.6          [.] __memmove_chk_avx512_unaligned_erms
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311a3
+     0.00%  [kernel.kallsyms]  [k] calc_global_load_tick
+     0.00%  libjemalloc.so.2   [.] pthread_mutex_trylock@plt
+     0.00%  tomokv             [.] tomo_db0::Client::nothing_to_write() const
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a43a3
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a47e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c8a
+     0.00%  tomokv             [.] tomo_db0::ExpireIndex::erase(unsigned long) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] free_tail_page_prepare
+     0.00%  [nf_conntrack]     [k] ipv4_conntrack_in
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b53
+     0.00%  tomokv             [.] std::vector<tomo_db0::AtomicCollapseSlot, std::allocator<tomo_db0::AtomicCollapseSlot> >::_M_fill_assign(unsigned long, tomo_db0::AtomicCollapseSlot const&)
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::drain_local_reads_bounded_impl<false>(unsigned int)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030eb0
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a46c
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a8
+     0.00%  [kernel.kallsyms]  [k] sched_core_idle_cpu
+     0.00%  [kernel.kallsyms]  [k] memcg_uncharge
+     0.00%  liburing.so.2.5    [.] io_uring_submit_and_get_events
+     0.00%  [vdso]             [.] 0x0000000000000965
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4290
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e16
+     0.00%  [kernel.kallsyms]  [k] avg_vruntime
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834dc
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af939
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5de
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::compact_local_read_tombstones()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b77
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d21
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b69
+     0.00%  libjemalloc.so.2   [.] 0x000000000008802f
+     0.00%  [kernel.kallsyms]  [k] fdget
+     0.00%  [kernel.kallsyms]  [k] clockevents_program_event
+     0.00%  libjemalloc.so.2   [.] 0x00000000000386cc
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ef97
+     0.00%  libjemalloc.so.2   [.] 0x000000000003106e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fda
+     0.00%  [kernel.kallsyms]  [k] check_update_overutilized_status
+     0.00%  libjemalloc.so.2   [.] 0x00000000000339ab
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020df8
+     0.00%  [vdso]             [.] 0x000000000000094a
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5ca
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a471
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a468
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a423e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4208
+     0.00%  libc.so.6          [.] __madvise
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834e0
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a36f0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d31
+     0.00%  libjemalloc.so.2   [.] 0x000000000003131e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a437a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add54
+     0.00%  [kernel.kallsyms]  [k] psi_task_switch
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afe7d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f87
+     0.00%  libjemalloc.so.2   [.] 0x0000000000088013
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5c8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade68
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adafa
+     0.00%  libjemalloc.so.2   [.] 0x00000000000addb8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312f9
+     0.00%  [kernel.kallsyms]  [k] account_process_tick
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f5b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020dec
+     0.00%  [kernel.kallsyms]  [k] ct_kernel_exit_state
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa02
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a606
+     0.00%  [kernel.kallsyms]  [k] mm_cid_switch_to
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4298
+     0.00%  [kernel.kallsyms]  [k] invoke_rcu_core
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa8d
+     0.00%  [kernel.kallsyms]  [k] __note_gp_changes
+     0.00%  [kernel.kallsyms]  [k] x86_pmu_disable
+     0.00%  [kernel.kallsyms]  [k] posix_cpu_clock_get
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ff0
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a60d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031233
+     0.00%  [kernel.kallsyms]  [k] rmqueue_bulk
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ee14
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab6a5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af8f0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e4f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a460
+     0.00%  [kernel.kallsyms]  [k] __kmem_cache_free_bulk.part.0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083b46
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031063
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af934
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a420e
+     0.00%  tomokv             [.] operator delete(void*, unsigned long)@plt
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af94e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000093181
+     0.00%  [kernel.kallsyms]  [k] enqueue_hrtimer
+     0.00%  libjemalloc.so.2   [.] 0x000000000003108d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cb3
+     0.00%  [kernel.kallsyms]  [k] __memcg_slab_free_hook
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083146
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae031
+     0.00%  libjemalloc.so.2   [.] 0x0000000000086b03
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afaac
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f1b
+     0.00%  libjemalloc.so.2   [.] 0x000000000003137f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000089598
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b45
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aac8e
+     0.00%  tomokv             [.] memcpy@plt
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cef
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade23
+     0.00%  [kernel.kallsyms]  [k] __rmqueue_pcplist
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adb91
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc98
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af6e9
+     0.00%  [vdso]             [.] 0x0000000000000a4e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4880
+     0.00%  [kernel.kallsyms]  [k] update_fast_timekeeper
+     0.00%  libjemalloc.so.2   [.] 0x0000000000088047
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311e0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020eee
+     0.00%  libjemalloc.so.2   [.] 0x00000000000200ed
+     0.00%  [kernel.kallsyms]  [k] hrtimer_interrupt
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af82e
+     0.00%  tomokv             [.] free@plt
+     0.00%  libjemalloc.so.2   [.] 0x00000000000338f4
+     0.00%  libjemalloc.so.2   [.] 0x000000000003814a
+     0.00%  [kernel.kallsyms]  [k] __kfree_rcu_sheaf
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aae16
+     0.00%  [kernel.kallsyms]  [k] __pcs_replace_empty_main
+     0.00%  tomokv             [.] tomo_db0::(anonymous namespace)::initialize_owner_completion(tomo_db0::ScatterState&)
+     0.00%  [kernel.kallsyms]  [k] __remove_hrtimer
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031216
+     0.00%  [kernel.kallsyms]  [k] __rcu_free_sheaf_prepare
+     0.00%  [kernel.kallsyms]  [k] irq_work_run_list
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d56
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aac31
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add8c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a3701
+     0.00%  libjemalloc.so.2   [.] 0x000000000003124f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037ca0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d11
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4c54
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037db4
+     0.00%  libjemalloc.so.2   [.] 0x000000000003123a
+     0.00%  [kernel.kallsyms]  [k] hrtimer_active
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf81
+     0.00%  [kernel.kallsyms]  [k] alloc_pages_mpol
+     0.00%  tomokv             [.] tomo_db0::Server::client_hz() const
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087fc5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a48b8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc3a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bf3
+     0.00%  libjemalloc.so.2   [.] 0x000000000008312b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834d3
+     0.00%  [kernel.kallsyms]  [k] ___task_rq_lock
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab56f
+     0.00%  libjemalloc.so.2   [.] 0x000000000003121d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afaaa
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ecf
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083784
+     0.00%  libjemalloc.so.2   [.] 0x00000000000839c7
+     0.00%  [vdso]             [.] 0x00000000000009e5
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_xshard_commits_impl<true>()::{lambda(void*, tomo_db0::Client*)#2}::_FUN(void*, tomo_db0::Client*)
+     0.00%  [kernel.kallsyms]  [k] irq_exit_rcu
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf85
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adcf3
+     0.00%  [kernel.kallsyms]  [k] asm_exc_page_fault
+     0.00%  [kernel.kallsyms]  [k] inet_send_prepare
+     0.00%  [kernel.kallsyms]  [k] enqueue_task_fair
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc48
+     0.00%  [kernel.kallsyms]  [k] raw_spin_rq_unlock
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083706
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af7ec
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d1a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aadd8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af7f4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d29
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d8b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af6e5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d39
+     0.00%  [kernel.kallsyms]  [k] collect_percpu_times
+     0.00%  [kernel.kallsyms]  [k] native_apic_msr_write
+     0.00%  libjemalloc.so.2   [.] 0x0000000000034e29
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a48b1
+     0.00%  [vdso]             [.] 0x00000000000009c1
+     0.00%  [vdso]             [.] 0x0000000000000a0b
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a470
+     0.00%  libjemalloc.so.2   [.] 0x000000000003692a
+     0.00%  [kernel.kallsyms]  [k] __memcg_slab_post_alloc_hook
+     0.00%  [kernel.kallsyms]  [k] __schedule
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a604
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af94b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab7b9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af697
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flush_borrow_releases()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a420b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5edb
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038639
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4245
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf60
+     0.00%  libjemalloc.so.2   [.] 0x000000000003105e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000201f5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037dba
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b7b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e2d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031357
+     0.00%  libjemalloc.so.2   [.] 0x000000000003129c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4260
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f72
+     0.00%  [kernel.kallsyms]  [k] io_wq_set_exit_on_idle
+     0.00%  [vdso]             [.] 0x0000000000000953
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f4f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000832a9
+     0.00%  libjemalloc.so.2   [.] 0x000000000008db1a
+     0.00%  [kernel.kallsyms]  [k] _task_rq_lock
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae010
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838a1
+     0.00%  libjemalloc.so.2   [.] 0x000000000003104e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec0
+     0.00%  tomokv             [.] tomo_db0::r7::ReorderLearn::fold(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adad5
+     0.00%  [vdso]             [.] 0x0000000000000a68
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381c1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adccb
+     0.00%  libjemalloc.so.2   [.] 0x0000000000088009
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e78
+     0.00%  libjemalloc.so.2   [.] 0x000000000008346b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab543
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4386
+     0.00%  tomokv             [.] tomo_db0::resp_resume(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, tomo_db0::RespFrontier&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5ee9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000839fe
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d5f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838f9
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087474
+     0.00%  [kernel.kallsyms]  [k] get_page_from_freelist
+     0.00%  libjemalloc.so.2   [.] 0x000000000003105a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a41c3
+     0.00%  [kernel.kallsyms]  [k] propagate_entity_load_avg
+     0.00%  libjemalloc.so.2   [.] 0x000000000003135e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000938b2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adec3
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab55a
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a6
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade3d
+     0.00%  libjemalloc.so.2   [.] 0x000000000008388d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083899
+     0.00%  [kernel.kallsyms]  [k] __blk_flush_plug
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030fb6
+     0.00%  libjemalloc.so.2   [.] 0x000000000003120c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae06b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b8b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037da3
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add29
+     0.00%  tomokv             [.] tomo_db0::wblat::Thread::busy_changed() const
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381b8
+     0.00%  [kernel.kallsyms]  [k] rcu_report_qs_rnp
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020da3
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_learning_beat(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087fe6
+     0.00%  [kernel.kallsyms]  [k] __account_obj_stock
+     0.00%  libjemalloc.so.2   [.] 0x000000000008dae2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000874ec
+     0.00%  libjemalloc.so.2   [.] 0x000000000008314f
+     0.00%  libjemalloc.so.2   [.] 0x000000000003127b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000085739
+     0.00%  [kernel.kallsyms]  [k] update_rt_rq_load_avg
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031067
+     0.00%  [kernel.kallsyms]  [k] __kmalloc_noprof
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a424d
+     0.00%  tomokv             [.] tomo_db0::IoLoop::tls_engine(tomo_db0::Client const*)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000236e8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af8c4
+     0.00%  libjemalloc.so.2   [.] 0x000000000008318f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020dc9
+     0.00%  [kernel.kallsyms]  [k] build_detached_freelist
+     0.00%  tomokv             [.] tomo_db0::Client::resume_multibulk(unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long)
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_impl<true>(unsigned long, unsigned long, bool)::{lambda(tomo_db0::AtomicCollapseKey&, tomo_db0::AtomicEntry&, tomo_db0::KvObj*)#2}::operator()(tomo_db0::AtomicCollapseKey&, tomo_db0::AtomicEntry&, tomo_db0::KvObj*) const
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083a09
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c86
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add7b
+     0.00%  [kernel.kallsyms]  [k] sched_balance_rq
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adba8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add9e
+     0.00%  [kernel.kallsyms]  [k] __irqentry_text_end
+     0.00%  tomokv             [.] tomo_db0::run_fused_server_reordered(tomo_db0::Server&, tomo_db0::SnapshotLoadPlan const*, std::vector<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> >, std::allocator<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> > > > const&, tomo_db0::SnapshotLoadPlan const*, tomo_db0::TlsContext*, tomo_db0::LateUnixListener&, tomo_db0::ShutdownReportFinalLine&)::{lambda()#2}::operator()() const::{lambda(void*, tomo_db0::Client*)#3}::_FUN(void*, tomo_db0::Client*)
+     0.00%  [kernel.kallsyms]  [k] restore_regs_and_return_to_kernel
+     0.00%  tomokv             [.] tomo_db0::ScatterArenaPool::refresh_snapshot_floor(tomo_db0::Server&, unsigned int)
+     0.00%  [vdso]             [.] 0x0000000000000a0f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020226
+     0.00%  [vdso]             [.] 0x0000000000000bbc
+     0.00%  [kernel.kallsyms]  [k] hrtimer_update_next_event
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d1d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4999
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031273
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037be9
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c0e
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a499
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4974
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4306
+     0.00%  tomokv             [.] tomo_db0::SlowlogTiming::~SlowlogTiming()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae081
+     0.00%  [kernel.kallsyms]  [k] __irq_exit_rcu
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031309
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::lb_control_pass()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d6a
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_free_entry_read_local(tomo_db0::AtomicEntry*) [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e51
+     0.00%  libjemalloc.so.2   [.] 0x000000000003812d
+     0.00%  tomokv             [.] tomo_db0::FlatStore::retire_detached_obj_read_local(tomo_db0::KvObj*)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f76
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa4c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312a4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e75
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838b4
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b0aa0
+     0.00%  tomokv             [.] tomo_db0::resp_suspend(tomo_db0::RespFrontier&, char const*, tomo_db0::Op&, char const**, unsigned int, unsigned int, unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x000000000008741f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000894fd
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083175
+     0.00%  [kernel.kallsyms]  [k] mod_node_page_state
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b0a83
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031096
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9b9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae072
+     0.00%  tomokv             [.] std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, tomo_db0::IdleBuffers::Peak>, std::allocator<std::pair<unsigned long const, tomo_db0::IdleBuffers::Peak> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long&&)
+     0.00%  [kernel.kallsyms]  [k] __sched_balance_update_blocked_averages
+     0.00%  [kernel.kallsyms]  [k] io_kbuf_commit
+     0.00%  [kernel.kallsyms]  [k] __run_timers
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf53
+     0.00%  libjemalloc.so.2   [.] 0x000000000008430d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000093179
+     0.00%  [kernel.kallsyms]  [k] raw_irqentry_exit_cond_resched
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bbd
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adbf2
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031244
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae035
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838cf
+     0.00%  [kernel.kallsyms]  [k] switch_mm_irqs_off
+     0.00%  [kernel.kallsyms]  [k] put_ctx
+     0.00%  [kernel.kallsyms]  [k] perf_event_for_each_child
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_ioctl
+     0.00%  perf               [.] perf_cpu_map__idx
+     0.00%  [kernel.kallsyms]  [k] event_function_call
+     0.00%  [kernel.kallsyms]  [k] event_function
+     0.00%  libc.so.6          [.] __GI___ioctl
+     0.00%  [kernel.kallsyms]  [k] _perf_ioctl
+     0.00%  [kernel.kallsyms]  [k] _perf_event_enable
+     0.00%  [kernel.kallsyms]  [k] generic_exec_single
+     0.00%  [kernel.kallsyms]  [k] __perf_event_enable
+     0.00%  [kernel.kallsyms]  [k] perf_ioctl
+     0.00%  perf               [.] perf_evsel__enable_cpu
+     0.00%  [kernel.kallsyms]  [k] smp_call_function_single
+     0.00%  [kernel.kallsyms]  [k] perf_ctx_unlock
+     0.00%  [kernel.kallsyms]  [k] remote_function
+
+
+# Samples: 191K of event 'instructions'
+# Event count (approx.): 416114986274
+#
+# Overhead  Shared Object      Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+# ........  .................  ............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+#
+     8.06%  tomokv             [.] tomo_db0::xshard_execute(tomo_db0::Task const&, tomo_db0::Shard&, tomo_db0::Op&, unsigned int)
+     6.12%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical_read_local(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)::{lambda(int)#1}::operator()(int) const
+     5.60%  tomokv             [.] tomo_db0::xshard_prepare(tomo_db0::Server&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, unsigned long, tomo_db0::ScatterDispatch&, bool, tomo_db0::Client*)
+     3.93%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_read_local(unsigned long, unsigned long)
+     3.33%  tomokv             [.] tomo_db0::(anonymous namespace)::build_initial_groups(tomo_db0::ScatterState&)
+     3.19%  tomokv             [.] tomo_db0::IoLoop::DispatchResult tomo_db0::IoLoop::r7_parse_and_dispatch<false, 32u, false>(tomo_db0::Client*)
+     2.96%  tomokv             [.] tomo_db0::ForeignReadSafety::store_add_cell(unsigned int, unsigned int, bool)
+     2.96%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_preserves_tickets(tomo_db0::AtomicEntry const*) const
+     2.93%  tomokv             [.] tomo_db0::ScatterFinish tomo_db0::xshard_complete_impl<false>(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, tomo_db0::Task const&, tomo_db0::Op&)
+     2.61%  tomokv             [.] bool tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)
+     2.56%  tomokv             [.] tomo_db0::IoLoop::dispatch_atomic_scatter(tomo_db0::Client*, tomo_db0::Op&, tomo_db0::ScatterDispatch const&)
+     2.51%  tomokv             [.] tomo_db0::ParseResult tomo_db0::resp_parse_t<false, true>(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, tomo_db0::RespFrontier*) [clone .isra.0]
+     2.50%  tomokv             [.] tomo_db0::Server::atomic_try_admit(unsigned int, unsigned long&, bool)
+     2.29%  tomokv             [.] tomo_db0::(anonymous namespace)::group_for(tomo_db0::ScatterState&, int)
+     2.19%  tomokv             [.] tomo_db0::FlatStore::read_local_pending_unpublish(tomo_db0::AtomicEntry&) [clone .part.0]
+     1.52%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical_read_local(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     1.26%  [nf_tables]        [k] nft_do_chain
+     1.18%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     1.15%  libc.so.6          [.] __memmove_avx512_unaligned_erms
+     1.03%  tomokv             [.] tomo_db0::xshard_make_atomic_string(tomo_db0::Shard&, tomo_db0::Slice, tomo_db0::Slice, long, bool, bool)
+     0.99%  tomokv             [.] tomo_db0::xshard_task_should_defer(tomo_db0::Server&, tomo_db0::Shard&, tomo_db0::Task const&, tomo_db0::Op&)
+     0.98%  tomokv             [.] unsigned int tomo_db0::ThreadCtx::drain_tasks<false, tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&>(tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)::{lambda(tomo_db0::Task const&)#1}&)
+     0.94%  tomokv             [.] tomo_db0::atomic_epoch(tomo_db0::AtomicEntry const&)
+     0.93%  tomokv             [.] tomo_db0::FlatStore::read_local_reclaim_atomic_object(void*, void*, unsigned long)
+     0.87%  tomokv             [.] tomo_db0::ReadLocalDeferredQueue::defer_thunk(void*, void*, void*, unsigned long, void (*)(void*, void*, unsigned long))
+     0.83%  tomokv             [.] tomo_db0::FlatStore::read_local_pending_publish(tomo_db0::AtomicEntry&)
+     0.75%  tomokv             [.] tomo_db0::(anonymous namespace)::initialize_owner_completion(tomo_db0::ScatterState&) [clone .part.0]
+     0.65%  tomokv             [.] tomo_db0::xshard_weave_unit(tomo_db0::Task const&, tomo_db0::Op const&)
+     0.60%  tomokv             [.] tomo_db0::kvobj_size(tomo_db0::KvObj const*)
+     0.59%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::prepare(tomo_db0::IoLoop&, tomo_db0::Client*, unsigned long, bool, int, tomo_db0::ReadLocalFallbackReason, bool, unsigned long const*, tomo_db0::ReadLocalFallbackReason const*, unsigned int, tomo_db0::Op const*, bool)
+     0.58%  tomokv             [.] tomo_db0::xshard_destroy(tomo_db0::ScatterState*, tomo_db0::ScatterArenaPool&, unsigned int)
+     0.44%  [kernel.kallsyms]  [k] tcp_clean_rtx_queue
+     0.43%  tomokv             [.] tomo_db0::FlatStore::atomic_acquire_value_block(unsigned long)
+     0.41%  [kernel.kallsyms]  [k] __raw_spin_lock_irqsave
+     0.41%  libjemalloc.so.2   [.] realloc
+     0.37%  [kernel.kallsyms]  [k] ip_rcv_finish_core
+     0.37%  tomokv             [.] bool tomo_db0::wb_rule::defer<tomo_db0::Client>(tomo_db0::Client&, tomo_db0::wb_rule::Settings const&, tomo_db0::wb_rule::Reason*, tomo_db0::wb_rule::PassClock const&)
+     0.37%  [nf_conntrack]     [k] __nf_conntrack_find_get
+     0.36%  tomokv             [.] tomo_db0::xshard_visit_task_hashes(tomo_db0::Task const&, void*, void (*)(void*, unsigned long))
+     0.36%  tomokv             [.] tomo_db0::xshard_atomic_key_hash(tomo_db0::ScatterState const*, unsigned int)
+     0.35%  [kernel.kallsyms]  [k] __inet_lookup_established
+     0.33%  [kernel.kallsyms]  [k] __dev_queue_xmit
+     0.32%  [kernel.kallsyms]  [k] _raw_spin_lock_bh
+     0.32%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     0.32%  [kernel.kallsyms]  [k] tcp_sendmsg_locked
+     0.30%  [kernel.kallsyms]  [k] skb_release_data
+     0.29%  [kernel.kallsyms]  [k] __siphash_unaligned
+     0.29%  tomokv             [.] tomo_db0::(anonymous namespace)::free_state_contents(tomo_db0::ScatterState&) [clone .part.0]
+     0.28%  [kernel.kallsyms]  [k] __tcp_transmit_skb
+     0.28%  [kernel.kallsyms]  [k] __rcu_read_unlock
+     0.28%  tomokv             [.] tomo_db0::ScatterArenaPool::reap_deferred(unsigned int)
+     0.28%  tomokv             [.] tomo_db0::xshard_flush_commits(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, void*, void (*)(void*, tomo_db0::Client*))
+     0.28%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_body<false, false>(tomo_db0::Task const*, unsigned int, unsigned long, bool, bool, unsigned int) [clone .isra.0]
+     0.28%  libc.so.6          [.] __memset_avx512_unaligned_erms
+     0.27%  [kernel.kallsyms]  [k] tcp_rcv_established
+     0.27%  tomokv             [.] tomo_db0::(anonymous namespace)::first_error(tomo_db0::ScatterState const&, tomo_db0::(anonymous namespace)::WorkError&)
+     0.25%  [kernel.kallsyms]  [k] kmem_cache_alloc_node_noprof
+     0.25%  [kernel.kallsyms]  [k] tcp_v4_rcv
+     0.25%  tomokv             [.] tomo_db0::kvobj_request_size(tomo_db0::KvObj const*)
+     0.24%  libc.so.6          [.] __strcmp_evex
+     0.24%  [kernel.kallsyms]  [k] net_rx_action
+     0.24%  [kernel.kallsyms]  [k] _copy_to_iter
+     0.24%  tomokv             [.] tomo_db0::FlatStore::read_local_table_mutation_begin() [clone .part.0] [clone .isra.0]
+     0.24%  [nf_conntrack]     [k] tcp_in_window
+     0.24%  [kernel.kallsyms]  [k] read_tsc
+     0.23%  [kernel.kallsyms]  [k] ip_send_check
+     0.22%  [kernel.kallsyms]  [k] __copy_skb_header
+     0.22%  [kernel.kallsyms]  [k] _raw_spin_lock
+     0.21%  [kernel.kallsyms]  [k] io_poll_check_events
+     0.21%  [kernel.kallsyms]  [k] ip_finish_output2
+     0.21%  [kernel.kallsyms]  [k] __rcu_read_lock
+     0.21%  [kernel.kallsyms]  [k] check_heap_object
+     0.20%  [kernel.kallsyms]  [k] dst_release
+     0.20%  tomokv             [.] tomo_db0::(anonymous namespace)::classify(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::Kind&) [clone .isra.0]
+     0.20%  tomokv             [.] tomo_db0::FlatStore::atomic_exchange_physical(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     0.20%  tomokv             [.] tomo_db0::ScatterState::ScatterState()
+     0.19%  [kernel.kallsyms]  [k] tcp_recvmsg
+     0.19%  tomokv             [.] tomo_db0::FlatStore::atomic_install_group(void*, unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)
+     0.19%  [kernel.kallsyms]  [k] _raw_spin_lock_irq
+     0.19%  [kernel.kallsyms]  [k] skb_page_frag_refill
+     0.19%  tomokv             [.] tomo_db0::script_window_resume(tomo_db0::Server&, tomo_db0::ScatterArenaPool&, unsigned int, tomo_db0::Client&)
+     0.19%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::commit_reads()
+     0.18%  tomokv             [.] tomo_db0::ReadLocalDeferredQueue::drain_ready()
+     0.18%  [kernel.kallsyms]  [k] tcp_wfree
+     0.18%  tomokv             [.] tomo_db0::(anonymous namespace)::complete_owner_record_wave(tomo_db0::ScatterState&, unsigned int)
+     0.18%  tomokv             [.] tomo_db0::(anonymous namespace)::classify_keys(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::Kind, tomo_db0::(anonymous namespace)::XshardKeyHints const&, tomo_db0::(anonymous namespace)::XshardKeyPlan&)
+     0.17%  [kernel.kallsyms]  [k] __ip_queue_xmit
+     0.17%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_timed<false>(tomo_db0::ExLoopT<true>*, tomo_db0::Task const*, unsigned int)
+     0.16%  [kernel.kallsyms]  [k] skb_clone
+     0.16%  tomokv             [.] tomo_db0::(anonymous namespace)::script_window_refresh(tomo_db0::Server&, unsigned int)
+     0.16%  [kernel.kallsyms]  [k] tcp_ack
+     0.15%  [kernel.kallsyms]  [k] fget
+     0.15%  tomokv             [.] tomo_db0::FlatStore::publish_database_counts() const
+     0.15%  [kernel.kallsyms]  [k] inet_steal_sock.constprop.0
+     0.15%  [kernel.kallsyms]  [k] aa_inet_msg_perm
+     0.15%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_group(tomo_db0::ScatterState*, unsigned int, unsigned int, std::atomic<unsigned long>*, std::atomic<unsigned int>*, std::atomic<bool>*, unsigned long, unsigned int*, unsigned long, bool, unsigned long)
+     0.14%  [kernel.kallsyms]  [k] tcp_current_mss
+     0.14%  [kernel.kallsyms]  [k] __napi_poll
+     0.14%  [kernel.kallsyms]  [k] skb_defer_free_flush
+     0.14%  [kernel.kallsyms]  [k] tcp_recvmsg_locked
+     0.14%  tomokv             [.] tomo_db0::read_local_command_is_precise_mset(tomo_db0::Op const&)
+     0.14%  [kernel.kallsyms]  [k] sock_sendmsg
+     0.14%  [kernel.kallsyms]  [k] nf_hook_slow
+     0.13%  tomokv             [.] tomo_db0::notify_tracking_commit(tomo_db0::Op&)
+     0.13%  [kernel.kallsyms]  [k] skb_attempt_defer_free
+     0.13%  [kernel.kallsyms]  [k] sock_def_readable
+     0.13%  [nf_conntrack]     [k] nf_confirm
+     0.13%  [kernel.kallsyms]  [k] __local_bh_enable_ip
+     0.13%  [vdso]             [.] 0x000000000000099a
+     0.12%  tomokv             [.] tomo_db0::FlatStore::atomic_alloc_entry(unsigned int, unsigned long) [clone .isra.0]
+     0.12%  [kernel.kallsyms]  [k] __alloc_skb
+     0.12%  tomokv             [.] tomo_db0::FlatStore::atomic_unlink_conn(tomo_db0::AtomicEntry&)
+     0.12%  [kernel.kallsyms]  [k] _copy_from_iter
+     0.11%  [kernel.kallsyms]  [k] __mod_timer
+     0.11%  tomokv             [.] unsigned int tomo_db0::IoLoop::r7_flush_ready<false, false, true, true, false>()
+     0.11%  [nf_conntrack]     [k] nf_conntrack_in
+     0.11%  [kernel.kallsyms]  [k] process_backlog
+     0.11%  tomokv             [.] tomo_db0::Server::atomic_can_admit(unsigned int, bool) const [clone .isra.0]
+     0.11%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_notify_batch()
+     0.11%  [kernel.kallsyms]  [k] tcp_event_new_data_sent
+     0.11%  [kernel.kallsyms]  [k] io_recv_finish
+     0.11%  [nf_nat]           [k] nf_nat_inet_fn
+     0.11%  tomokv             [.] tomo_db0::xshard_dispatch_shard(tomo_db0::ScatterDispatch const&, unsigned int)
+     0.11%  [kernel.kallsyms]  [k] __skb_datagram_iter
+     0.10%  [nft_compat]       [k] nft_match_eval
+     0.10%  tomokv             [.] strcmp@plt
+     0.10%  tomokv             [.] tomo_db0::xshard_cleanup_shard_at(tomo_db0::Shard&, unsigned long, unsigned long, unsigned int)
+     0.10%  [kernel.kallsyms]  [k] io_send
+     0.09%  tomokv             [.] tomo_db0::ThreadCtx::sample_depth(unsigned long)
+     0.09%  [kernel.kallsyms]  [k] tcp_rate_gen
+     0.09%  [kernel.kallsyms]  [k] ep_poll_callback
+     0.09%  tomokv             [.] tomo_db0::IoLoop::msr_place(tomo_db0::Client*, unsigned short, unsigned int, unsigned int)
+     0.09%  [kernel.kallsyms]  [k] enqueue_to_backlog
+     0.09%  [kernel.kallsyms]  [k] sock_put
+     0.08%  [kernel.kallsyms]  [k] try_charge_memcg
+     0.08%  [kernel.kallsyms]  [k] io_submit_sqes
+     0.08%  tomokv             [.] tomo_db0::(anonymous namespace)::append_key_span(tomo_db0::Op const&, tomo_db0::(anonymous namespace)::XshardKeyPlan&, unsigned int, unsigned int, unsigned int, tomo_db0::(anonymous namespace)::XshardKeyUse)
+     0.08%  tomokv             [.] std::vector<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> >, std::allocator<std::unique_ptr<tomo_db0::AofReplayPlan, std::default_delete<tomo_db0::AofReplayPlan> > > >::~vector()
+     0.08%  [kernel.kallsyms]  [k] ip_output
+     0.08%  tomokv             [.] void tomo_db0::ExLoopT<true>::learn_exec_batch_prefetched<false>(tomo_db0::Task const*, unsigned int)
+     0.08%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse(unsigned long, unsigned long)
+     0.08%  tomokv             [.] void tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()
+     0.08%  tomokv             [.] tomo_db0::Shard::publish_size()
+     0.07%  tomokv             [.] void tomo_db0::ExLoopT<true>::held_batch<false>(tomo_db0::Task const*, unsigned int, unsigned int, bool)
+     0.07%  tomokv             [.] unsigned long tomo_db0::FlatStore::scan<tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}>(unsigned long, unsigned int, tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}&&, bool, unsigned long*, unsigned int)
+     0.07%  tomokv             [.] tomo_db0::FlatStore::atomic_free_entry(tomo_db0::AtomicEntry*) [clone .isra.0]
+     0.07%  [kernel.kallsyms]  [k] raw_v4_input
+     0.07%  [kernel.kallsyms]  [k] mod_memcg_state
+     0.07%  [kernel.kallsyms]  [k] tcp_queue_rcv
+     0.07%  tomokv             [.] tomo_db0::l4prebuild_policy(unsigned int)
+     0.07%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_weave<false>(tomo_db0::Task const*, unsigned int)
+     0.07%  [kernel.kallsyms]  [k] cubictcp_acked
+     0.06%  [kernel.kallsyms]  [k] io_issue_sqe
+     0.06%  tomokv             [.] tomo_db0::Server::atomic_apply_open(unsigned int, std::atomic<bool>&)
+     0.06%  [kernel.kallsyms]  [k] __tcp_cleanup_rbuf
+     0.06%  [kernel.kallsyms]  [k] tcp_skb_entail
+     0.06%  [kernel.kallsyms]  [k] eth_type_trans
+     0.06%  tomokv             [.] tomo_db0::Server::atomic_admit_over(unsigned int, unsigned long&, bool)
+     0.06%  [nf_tables]        [k] nft_do_chain_ipv4
+     0.06%  [kernel.kallsyms]  [k] ip_finish_output
+     0.06%  tomokv             [.] tomo_db0::(anonymous namespace)::free_state_key_anchors(tomo_db0::ScatterState&)
+     0.06%  [kernel.kallsyms]  [k] tcp_write_xmit
+     0.06%  [nf_nat]           [k] nf_nat_ipv4_out
+     0.06%  tomokv             [.] tomo_db0::IoLoop::msr_complete(tomo_db0::Client*, int, unsigned int)
+     0.06%  tomokv             [.] tomo_db0::IoLoop::query_buffer_exceeded(tomo_db0::Client const&) const
+     0.06%  [kernel.kallsyms]  [k] tcp_schedule_loss_probe
+     0.06%  tomokv             [.] tomo_db0::Rob<64u>::mark_current_write()
+     0.06%  [kernel.kallsyms]  [k] io_buffer_select
+     0.05%  [kernel.kallsyms]  [k] _raw_spin_unlock_irq
+     0.05%  [kernel.kallsyms]  [k] import_ubuf
+     0.05%  [kernel.kallsyms]  [k] kfree
+     0.05%  [kernel.kallsyms]  [k] tcp_ack_update_rtt
+     0.05%  tomokv             [.] bool tomo_db0::WbEngine::on_send_complete<true, false>(tomo_db0::Client&, int)
+     0.05%  [kernel.kallsyms]  [k] _raw_spin_unlock_irqrestore
+     0.05%  [kernel.kallsyms]  [k] ip_local_out
+     0.05%  tomokv             [.] tomo_db0::PassRequestCharge<tomo_db0::Rob<64u> >::~PassRequestCharge()
+     0.05%  tomokv             [.] void tomo_db0::IoLoop::r7_on_cqe<false, false, true>(io_uring_cqe*)
+     0.05%  [kernel.kallsyms]  [k] lock_timer_base
+     0.05%  [kernel.kallsyms]  [k] kfree_skbmem
+     0.05%  [kernel.kallsyms]  [k] skb_do_copy_data_nocache
+     0.05%  [kernel.kallsyms]  [k] ip_rcv_core
+     0.05%  [kernel.kallsyms]  [k] ip_protocol_deliver_rcu
+     0.05%  [kernel.kallsyms]  [k] bpf_skops_write_hdr_opt.isra.0
+     0.05%  [kernel.kallsyms]  [k] validate_xmit_skb
+     0.05%  [kernel.kallsyms]  [k] fput
+     0.05%  tomokv             [.] tomo_db0::ExLoopT<true>::execute<false, false>(tomo_db0::Task const&)::{lambda(void*, unsigned long)#1}::_FUN(void*, unsigned long)
+     0.05%  [nf_conntrack]     [k] ipv4_get_l4proto
+     0.05%  tomokv             [.] tomo_db0::FlatStore::atomic_admit(tomo_db0::Slice, tomo_db0::KvObj const*)
+     0.05%  [kernel.kallsyms]  [k] sk_free
+     0.05%  [kernel.kallsyms]  [k] sock_rfree
+     0.05%  [kernel.kallsyms]  [k] __io_issue_sqe
+     0.05%  [kernel.kallsyms]  [k] inet_ehashfn
+     0.04%  [kernel.kallsyms]  [k] __virt_addr_valid
+     0.04%  [kernel.kallsyms]  [k] tcp_v4_send_check
+     0.04%  [kernel.kallsyms]  [k] tcp_inbound_hash
+     0.04%  tomokv             [.] unsigned long tomo_db0::kvobj_external_bytes<false>(tomo_db0::KvObj const*, void const*, tomo_db0::KvObj const*) [clone .isra.0]
+     0.04%  tomokv             [.] bool tomo_db0::WbEngine::serve_impl<false, false, false, true, false, true>(tomo_db0::Client&, bool*)
+     0.04%  tomokv             [.] tomo_db0::good_size(unsigned long)
+     0.04%  tomokv             [.] tomo_db0::wblat::command(tomo_db0::Op&, tomo_db0::CommandSpec const&)
+     0.04%  tomokv             [.] unsigned int tomo_db0::IoLoop::collect_retire_work<true, false>(bool)
+     0.04%  [kernel.kallsyms]  [k] __ip_local_out
+     0.04%  [nf_tables]        [k] nft_immediate_eval
+     0.04%  [kernel.kallsyms]  [k] call_function_single_prep_ipi
+     0.04%  tomokv             [.] void tomo_db0::Op::reset<true>(unsigned char)
+     0.04%  [kernel.kallsyms]  [k] release_sock
+     0.04%  [kernel.kallsyms]  [k] ip_rcv
+     0.04%  [nf_conntrack]     [k] hash_conntrack_raw
+     0.04%  [kernel.kallsyms]  [k] io_netmsg_recycle
+     0.04%  [nf_tables]        [k] expr_call_ops_eval
+     0.04%  [kernel.kallsyms]  [k] io_recv
+     0.04%  [kernel.kallsyms]  [k] io_send_setup
+     0.04%  [kernel.kallsyms]  [k] tcp_ack_update_window.isra.0
+     0.04%  [nf_conntrack]     [k] nf_conntrack_tcp_packet
+     0.04%  tomokv             [.] tomo_db0::notify_take_batch(tomo_db0::Op&)
+     0.04%  [kernel.kallsyms]  [k] handle_softirqs
+     0.04%  [kernel.kallsyms]  [k] __wake_up_common
+     0.04%  [kernel.kallsyms]  [k] cubictcp_cwnd_event
+     0.04%  tomokv             [.] tomo_db0::Rob<64u>::refine_current_write_keyset(unsigned long, unsigned int)
+     0.04%  tomokv             [.] tomo_db0::xshard_retire(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, tomo_db0::Client&, tomo_db0::Op&, tomo_db0::ScatterArenaPool&, unsigned int, void*, void (*)(void*, int, char const*), void (*)(void*))
+     0.04%  [kernel.kallsyms]  [k] ktime_get
+     0.04%  [kernel.kallsyms]  [k] detach_if_pending
+     0.04%  tomokv             [.] tomo_db0::slowlog_note_batch_timed(unsigned int)
+     0.04%  tomokv             [.] tomo_db0::ExLoopT<true>::wb_slow_scope(bool)
+     0.04%  [kernel.kallsyms]  [k] __io_run_local_work
+     0.03%  [kernel.kallsyms]  [k] __io_submit_flush_completions
+     0.03%  [nf_conntrack]     [k] nf_ct_get_tuple
+     0.03%  [kernel.kallsyms]  [k] tcp_cwnd_validate
+     0.03%  [kernel.kallsyms]  [k] update_cfs_group
+     0.03%  [kernel.kallsyms]  [k] tcp_push
+     0.03%  [kernel.kallsyms]  [k] tcp_send_delayed_ack
+     0.03%  libc.so.6          [.] pthread_mutex_trylock@@GLIBC_2.34
+     0.03%  [kernel.kallsyms]  [k] ttwu_queue_wakelist
+     0.03%  [kernel.kallsyms]  [k] neigh_hh_output
+     0.03%  [kernel.kallsyms]  [k] sk_filter_trim_cap
+     0.03%  libc.so.6          [.] pthread_mutex_unlock@@GLIBC_2.2.5
+     0.03%  [kernel.kallsyms]  [k] task_tick_fair
+     0.03%  [kernel.kallsyms]  [k] __ip_finish_output
+     0.03%  [nf_tables]        [k] nft_update_chain_stats
+     0.03%  [kernel.kallsyms]  [k] __pi_memcpy
+     0.03%  [kernel.kallsyms]  [k] tcp_chrono_stop
+     0.03%  [xt_conntrack]     [k] conntrack_mt.isra.0
+     0.03%  [kernel.kallsyms]  [k] __css_rstat_updated
+     0.03%  [kernel.kallsyms]  [k] sk_reset_timer
+     0.03%  [kernel.kallsyms]  [k] do_softirq.part.0
+     0.03%  tomokv             [.] tomo_db0::Client::read_space(unsigned long, unsigned long&, bool, unsigned long, unsigned long, unsigned long) [clone .isra.0]
+     0.03%  tomokv             [.] memset@plt
+     0.03%  [kernel.kallsyms]  [k] loopback_xmit
+     0.03%  [kernel.kallsyms]  [k] apparmor_socket_sendmsg
+     0.03%  [kernel.kallsyms]  [k] cubictcp_cong_avoid
+     0.03%  [kernel.kallsyms]  [k] native_sched_clock
+     0.03%  [kernel.kallsyms]  [k] tcp_measure_rcv_mss
+     0.03%  [kernel.kallsyms]  [k] tcp_data_queue
+     0.03%  [kernel.kallsyms]  [k] tcp_rearm_rto
+     0.03%  [kernel.kallsyms]  [k] ip_local_deliver
+     0.03%  [kernel.kallsyms]  [k] __tcp_ack_snd_check
+     0.03%  tomokv             [.] tomo_db0::NotifyExecutionScope::NotifyExecutionScope(tomo_db0::Shard&, tomo_db0::Op*, bool, unsigned int)
+     0.03%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::r7_fused_pass_impl<32u, true, false, true>()
+     0.03%  [kernel.kallsyms]  [k] tcp_established_options
+     0.03%  [kernel.kallsyms]  [k] asm_sysvec_apic_timer_interrupt
+     0.03%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_capacity_read_local(unsigned int)
+     0.03%  [kernel.kallsyms]  [k] __usecs_to_jiffies
+     0.03%  [kernel.kallsyms]  [k] ip_queue_xmit
+     0.03%  tomokv             [.] tomo_db0::multi_task_tagged(tomo_db0::Task const&)
+     0.03%  [xt_connmark]      [k] connmark_mt
+     0.03%  libjemalloc.so.2   [.] 0x0000000000020e0c
+     0.03%  libjemalloc.so.2   [.] 0x0000000000037b40
+     0.03%  [kernel.kallsyms]  [k] __smp_call_single_queue
+     0.03%  [kernel.kallsyms]  [k] tcp_tso_segs
+     0.03%  [kernel.kallsyms]  [k] backlog_lock_irq_save
+     0.03%  [kernel.kallsyms]  [k] tcp_event_data_recv
+     0.03%  [kernel.kallsyms]  [k] entry_SYSCALL_64
+     0.03%  [kernel.kallsyms]  [k] raw_local_deliver
+     0.03%  [kernel.kallsyms]  [k] kmem_cache_free
+     0.02%  libjemalloc.so.2   [.] 0x0000000000031190
+     0.02%  [kernel.kallsyms]  [k] tcp_update_pacing_rate
+     0.02%  [kernel.kallsyms]  [k] kmalloc_reserve
+     0.02%  [kernel.kallsyms]  [k] apparmor_ip_postroute
+     0.02%  [kernel.kallsyms]  [k] sk_forced_mem_schedule
+     0.02%  [kernel.kallsyms]  [k] qdisc_pkt_len_segs_init
+     0.02%  [kernel.kallsyms]  [k] _copy_to_user
+     0.02%  libjemalloc.so.2   [.] 0x0000000000037b57
+     0.02%  [kernel.kallsyms]  [k] llist_reverse_order
+     0.02%  [kernel.kallsyms]  [k] tcp_sendmsg
+     0.02%  [kernel.kallsyms]  [k] ip_skb_dst_mtu
+     0.02%  [kernel.kallsyms]  [k] lock_sock_nested
+     0.02%  [kernel.kallsyms]  [k] tcp_delack_max
+     0.02%  libjemalloc.so.2   [.] 0x00000000000311b7
+     0.02%  libjemalloc.so.2   [.] 0x00000000000311a9
+     0.02%  tomokv             [.] tomo_db0::(anonymous namespace)::xshard_owner_mutation_phase(tomo_db0::ScatterState const&, tomo_db0::Op const&) [clone .isra.0]
+     0.02%  [kernel.kallsyms]  [k] io_sendmsg_prep
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_xshard_commits()
+     0.02%  libjemalloc.so.2   [.] 0x000000000003119e
+     0.02%  tomokv             [.] tomo_db0::ScatterArenaPool::defer_destroy(tomo_db0::ScatterState*)
+     0.02%  [kernel.kallsyms]  [k] io_recv_buf_select.constprop.0
+     0.02%  tomokv             [.] tomo_db0::Slice::key_eq(tomo_db0::Slice const&) const
+     0.02%  tomokv             [.] bool tomo_db0::WbEngine::pump<false, false>(tomo_db0::Client&)
+     0.02%  [kernel.kallsyms]  [k] tcp_rcv_space_adjust
+     0.02%  [kernel.kallsyms]  [k] ipv4_mtu
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::read_local_parse_slice()
+     0.02%  libjemalloc.so.2   [.] 0x0000000000037b65
+     0.02%  [xt_conntrack]     [k] conntrack_mt_v3
+     0.02%  tomokv             [.] tomo_db0::IoLoop::init(tomo_db0::Server*, tomo_db0::ThreadCtx*, char const*, unsigned short, int, tomo_db0::TlsContext const*, bool)::{lambda(void*, tomo_db0::Client&, tomo_db0::Op&)#1}::operator()(void*, tomo_db0::Client&, tomo_db0::Op&) const
+     0.02%  tomokv             [.] tomo_db0::(anonymous namespace)::arm_debug_off_hop_delay(tomo_db0::ScatterState&, tomo_db0::Op const&) [clone .isra.0]
+     0.02%  [nf_conntrack]     [k] resolve_normal_ct
+     0.02%  [kernel.kallsyms]  [k] netif_rx_internal
+     0.02%  [kernel.kallsyms]  [k] apparmor_socket_recvmsg
+     0.02%  [kernel.kallsyms]  [k] ipv4_dst_check
+     0.02%  tomokv             [.] tomo_db0::wblat::GroupScope::~GroupScope()
+     0.02%  [kernel.kallsyms]  [k] __tcp_select_window
+     0.02%  libjemalloc.so.2   [.] 0x0000000000037b51
+     0.02%  [kernel.kallsyms]  [k] sock_recvmsg
+     0.02%  [kernel.kallsyms]  [k] inet_sendmsg
+     0.02%  tomokv             [.] tomo_db0::now_ns()
+     0.02%  [kernel.kallsyms]  [k] io_poll_task_func
+     0.02%  [kernel.kallsyms]  [k] _raw_spin_unlock_bh
+     0.02%  libjemalloc.so.2   [.] 0x0000000000020e98
+     0.02%  libjemalloc.so.2   [.] free
+     0.02%  [nf_tables]        [k] nft_meta_store_ifname
+     0.02%  [kernel.kallsyms]  [k] __update_load_avg_cfs_rq
+     0.02%  [kernel.kallsyms]  [k] begin_current_label_crit_section
+     0.02%  [kernel.kallsyms]  [k] tcp_options_write
+     0.02%  [kernel.kallsyms]  [k] tcp_release_cb
+     0.02%  [kernel.kallsyms]  [k] tcp_mtu_probe
+     0.02%  [kernel.kallsyms]  [k] tcp_stream_alloc_skb
+     0.02%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_capacity(unsigned int)
+     0.02%  [kernel.kallsyms]  [k] io_init_req
+     0.02%  tomokv             [.] tomo_db0::KvObj::key() const
+     0.02%  libjemalloc.so.2   [.] 0x0000000000020fae
+     0.02%  [kernel.kallsyms]  [k] update_curr
+     0.02%  [kernel.kallsyms]  [k] tcp_cleanup_rbuf
+     0.02%  [kernel.kallsyms]  [k] __update_load_avg_se
+     0.02%  [nf_tables]        [k] nf_route_table_hook4
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::prefetch_owner_batch(tomo_db0::Task const*, unsigned int)
+     0.02%  [kernel.kallsyms]  [k] io_submit_sqe
+     0.02%  [kernel.kallsyms]  [k] tcp_rate_check_app_limited
+     0.02%  [kernel.kallsyms]  [k] __netif_rx
+     0.02%  tomokv             [.] tomo_db0::(anonymous namespace)::parse_i64(tomo_db0::Slice, long&) [clone .constprop.0] [clone .isra.0]
+     0.02%  tomokv             [.] __memcpy_chk@plt
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::active_expire_cycle()
+     0.02%  tomokv             [.] tomo_db0::(anonymous namespace)::aof_prepare_scatter_group(tomo_db0::ScatterState&)
+     0.02%  [kernel.kallsyms]  [k] dev_hard_start_xmit
+     0.02%  [kernel.kallsyms]  [k] _find_next_bit
+     0.02%  [kernel.kallsyms]  [k] __netif_receive_skb_one_core
+     0.02%  [kernel.kallsyms]  [k] __check_object_size
+     0.02%  libjemalloc.so.2   [.] 0x00000000000311a8
+     0.02%  tomokv             [.] tomo_db0::ScatterArenaPool::acquire(unsigned long, bool&)
+     0.02%  libjemalloc.so.2   [.] 0x0000000000031304
+     0.02%  libjemalloc.so.2   [.] 0x0000000000020f01
+     0.02%  [kernel.kallsyms]  [k] select_idle_sibling
+     0.02%  libjemalloc.so.2   [.] 0x000000000003136b
+     0.02%  libjemalloc.so.2   [.] 0x0000000000031277
+     0.02%  [kernel.kallsyms]  [k] xa_load
+     0.02%  tomokv             [.] tomo_db0::parse_len_crlf(char const*, unsigned int, unsigned int&, unsigned long, unsigned long&)
+     0.02%  libjemalloc.so.2   [.] 0x0000000000020f45
+     0.02%  libjemalloc.so.2   [.] 0x0000000000031219
+     0.02%  tomokv             [.] tomo_db0::(anonymous namespace)::has_status(tomo_db0::(anonymous namespace)::Kind, bool)
+     0.02%  tomokv             [.] void tomo_db0::IoLoop::r7_on_recv_multishot<true>(io_uring_cqe*)
+     0.02%  [kernel.kallsyms]  [k] __wake_up_sync_key
+     0.02%  [kernel.kallsyms]  [k] xmit_one.constprop.0
+     0.02%  tomokv             [.] realloc@plt
+     0.02%  libc.so.6          [.] clock_gettime@@GLIBC_2.17
+     0.02%  [kernel.kallsyms]  [k] perf_adjust_freq_unthr_context
+     0.02%  tomokv             [.] tomo_db0::ExLoopT<true>::flush_xshard_commits_impl<false>()::{lambda(void*, tomo_db0::Client*)#2}::_FUN(void*, tomo_db0::Client*)
+     0.02%  [nf_defrag_ipv4]   [k] ipv4_conntrack_defrag
+     0.02%  [kernel.kallsyms]  [k] apparmor_socket_sock_rcv_skb
+     0.02%  [kernel.kallsyms]  [k] io_free_batch_list
+     0.01%  [kernel.kallsyms]  [k] _raw_spin_unlock
+     0.01%  [kernel.kallsyms]  [k] __do_softirq
+     0.01%  tomokv             [.] tomo_db0::IoLoop::enqueue_serve(tomo_db0::Client*)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020fa0
+     0.01%  [kernel.kallsyms]  [k] security_socket_sendmsg
+     0.01%  tomokv             [.] tomo_db0::ThreadCtx::publish_read_local_tick(unsigned long)
+     0.01%  [kernel.kallsyms]  [k] __io_run_local_work_loop
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037d1f
+     0.01%  [kernel.kallsyms]  [k] napi_consume_skb
+     0.01%  [kernel.kallsyms]  [k] __do_sys_io_uring_enter
+     0.01%  libjemalloc.so.2   [.] 0x00000000000311c4
+     0.01%  [kernel.kallsyms]  [k] security_sock_rcv_skb
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020fed
+     0.01%  [kernel.kallsyms]  [k] tcp_rate_skb_delivered.part.0
+     0.01%  tomokv             [.] tomo_db0::wb_rule::HeldPhase2::serve<false, false, tomo_db0::IoLoop, true, false>(tomo_db0::IoLoop&)::{lambda<bool $N0>()#1}::operator()<false>() const::GroupPending::~GroupPending()
+     0.01%  [kernel.kallsyms]  [k] xas_start
+     0.01%  tomokv             [.] tomo_db0::(anonymous namespace)::cancel_applied_scripts(tomo_db0::FlatStore&, unsigned long, tomo_db0::Slice, tomo_db0::ScatterState const*)
+     0.01%  [kernel.kallsyms]  [k] tcp_data_ready
+     0.01%  [nf_tables]        [k] nft_meta_get_eval
+     0.01%  [kernel.kallsyms]  [k] __sk_mem_raise_allocated
+     0.01%  tomokv             [.] tomo_db0::PassRequests::full()
+     0.01%  [kernel.kallsyms]  [k] __tcp_push_pending_frames
+     0.01%  [kernel.kallsyms]  [k] _find_first_bit
+     0.01%  [kernel.kallsyms]  [k] tcp_newly_delivered
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037bc6
+     0.01%  [kernel.kallsyms]  [k] io_file_get_normal
+     0.01%  [kernel.kallsyms]  [k] try_to_wake_up
+     0.01%  tomokv             [.] tomo_db0::WbEngine::serve_impl<false, false, false, true, false, true>(tomo_db0::Client&, bool*)::{lambda(tomo_db0::Op&)#1}::operator()(tomo_db0::Op&) const
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::r7_drain_tasks<32u, false>(bool)
+     0.01%  libjemalloc.so.2   [.] 0x000000000003124b
+     0.01%  tomokv             [.] tomo_db0::ThreadCtx::wake_if_parked(tomo_db0::Ring&, tomo_db0::LoopSignals&)
+     0.01%  [kernel.kallsyms]  [k] ip_local_deliver_finish
+     0.01%  [kernel.kallsyms]  [k] inet_recvmsg
+     0.01%  [kernel.kallsyms]  [k] native_write_msr
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020ed2
+     0.01%  [kernel.kallsyms]  [k] io_cqring_wait
+     0.01%  tomokv             [.] tomo_db0::xshard_queue_commit(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Task const&)
+     0.01%  [kernel.kallsyms]  [k] sched_clock_cpu
+     0.01%  [kernel.kallsyms]  [k] security_socket_recvmsg
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b53
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c65
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b8f
+     0.01%  [kernel.kallsyms]  [k] reweight_entity
+     0.01%  [kernel.kallsyms]  [k] is_vmalloc_addr
+     0.01%  libjemalloc.so.2   [.] 0x0000000000038136
+     0.01%  [kernel.kallsyms]  [k] mod_timer
+     0.01%  [kernel.kallsyms]  [k] __netif_receive_skb_core.constprop.0
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037d29
+     0.01%  [kernel.kallsyms]  [k] calc_wheel_index
+     0.01%  [kernel.kallsyms]  [k] do_syscall_64
+     0.01%  [nf_nat]           [k] nf_nat_ipv4_local_fn
+     0.01%  [nf_conntrack]     [k] __nf_ct_refresh_acct
+     0.01%  [kernel.kallsyms]  [k] io_run_local_work_locked
+     0.01%  [kernel.kallsyms]  [k] _raw_spin_lock_irqsave
+     0.01%  [kernel.kallsyms]  [k] update_se
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020d77
+     0.01%  tomokv             [.] tomo_db0::Rob<64u>::local_mget_fence_pending()
+     0.01%  tomokv             [.] std::_Optional_payload_base<tomo_db0::IoLoop::r7_ReadLocalDemotionPlan>::_M_destroy()
+     0.01%  tomokv             [.] void tomo_db0::stage_coded_reply<false>(tomo_db0::Client&, tomo_db0::Op&) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] refill_stock
+     0.01%  [kernel.kallsyms]  [k] __free_frozen_pages
+     0.01%  [kernel.kallsyms]  [k] native_read_msr
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b77
+     0.01%  tomokv             [.] tomo_db0::IoLoop::wb_group_poll()
+     0.01%  [kernel.kallsyms]  [k] __calc_delta.constprop.0
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020ede
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::note_rl_drain_turn()
+     0.01%  libc.so.6          [.] 0x00000000001a12be
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c04
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a46a
+     0.01%  libjemalloc.so.2   [.] 0x00000000000311ec
+     0.01%  tomokv             [.] tomo_db0::ScatterState::~ScatterState()
+     0.01%  [kernel.kallsyms]  [k] tcp_send_mss
+     0.01%  tomokv             [.] tomo_db0::wblat::Thread::news(tomo_db0::Client&, tomo_db0::wblat::Counter)
+     0.01%  [kernel.kallsyms]  [k] io_poll_issue
+     0.01%  tomokv             [.] tomo_db0::AtomicCollapseKey& std::vector<tomo_db0::AtomicCollapseKey, std::allocator<tomo_db0::AtomicCollapseKey> >::emplace_back<tomo_db0::AtomicCollapseKey>(tomo_db0::AtomicCollapseKey&&) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] enqueue_timer
+     0.01%  [kernel.kallsyms]  [k] sock_from_file
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020e1e
+     0.01%  [nf_nat]           [k] nf_nat_ipv4_pre_routing
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a5e2
+     0.01%  [kernel.kallsyms]  [k] __sk_mem_reduce_allocated
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f99
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f7d
+     0.01%  [kernel.kallsyms]  [k] update_deadline
+     0.01%  [kernel.kallsyms]  [k] io_msg_alloc_async
+     0.01%  [kernel.kallsyms]  [k] tcp_validate_incoming
+     0.01%  [kernel.kallsyms]  [k] tcp_update_skb_after_send
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020dc9
+     0.01%  [kernel.kallsyms]  [k] sock_poll
+     0.01%  [kernel.kallsyms]  [k] sized_strscpy
+     0.01%  [kernel.kallsyms]  [k] skb_clone_tx_timestamp
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f4c
+     0.01%  tomokv             [.] tomo_db0::Rob<64u>::quiesced() const
+     0.01%  libjemalloc.so.2   [.] 0x000000000003135b
+     0.01%  libjemalloc.so.2   [.] 0x00000000000312ab
+     0.01%  [kernel.kallsyms]  [k] rb_insert_color
+     0.01%  [kernel.kallsyms]  [k] nohz_balancer_kick
+     0.01%  [kernel.kallsyms]  [k] __raise_softirq_irqoff
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b45
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c2d
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c28
+     0.01%  [kernel.kallsyms]  [k] io_req_post_cqe
+     0.01%  [kernel.kallsyms]  [k] __kfree_skb
+     0.01%  [kernel.kallsyms]  [k] skb_push
+     0.01%  tomokv             [.] unsigned int tomo_db0::IoLoop::drain_client_transfers<false>(bool)
+     0.01%  [kernel.kallsyms]  [k] select_task_rq_fair
+     0.01%  [kernel.kallsyms]  [k] io_fill_cqe_aux
+     0.01%  tomokv             [.] tomo_db0::Server::read_local_epoch() const
+     0.01%  [nf_nat]           [k] nf_nat_ipv4_local_in
+     0.01%  [kernel.kallsyms]  [k] mem_cgroup_sk_charge
+     0.01%  [vdso]             [.] 0x0000000000000a49
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b82
+     0.01%  [kernel.kallsyms]  [k] tcp_v4_do_rcv
+     0.01%  [kernel.kallsyms]  [k] __nr_to_section
+     0.01%  libjemalloc.so.2   [.] 0x00000000000add6c
+     0.01%  [kernel.kallsyms]  [k] _raw_spin_trylock
+     0.01%  [kernel.kallsyms]  [k] netif_skb_features
+     0.01%  liburing.so.2.5    [.] 0x000000000000291f
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a470
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f37
+     0.01%  libjemalloc.so.2   [.] 0x00000000000a372c
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037c95
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f8e
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020e7f
+     0.01%  tomokv             [.] tomo_db0::IoLoop::r7_ReadLocalDemotionPlan::cancel()
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b7b
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020e86
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020d31
+     0.01%  [kernel.kallsyms]  [k] mem_cgroup_sk_uncharge
+     0.01%  [kernel.kallsyms]  [k] calc_global_load_tick
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020d39
+     0.01%  libjemalloc.so.2   [.] 0x00000000000af83c
+     0.01%  [kernel.kallsyms]  [k] skb_csum_hwoffload_help
+     0.01%  [kernel.kallsyms]  [k] tcp_ack_tstamp
+     0.01%  [kernel.kallsyms]  [k] tcp_v4_fill_cb
+     0.01%  [kernel.kallsyms]  [k] __sk_dst_check
+     0.01%  libjemalloc.so.2   [.] 0x0000000000031199
+     0.01%  tomokv             [.] tomo_db0::FlatStore::atomic_find_physical(unsigned long, tomo_db0::Slice) const
+     0.01%  [kernel.kallsyms]  [k] tcp_in_ack_event
+     0.01%  [kernel.kallsyms]  [k] page_counter_try_charge
+     0.01%  tomokv             [.] tomo_db0::IoLoop::mark_active(tomo_db0::Client*)
+     0.01%  [kernel.kallsyms]  [k] rb_erase
+     0.01%  [kernel.kallsyms]  [k] sk_page_frag_refill
+     0.01%  [vdso]             [.] 0x00000000000009ce
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::fairlane_owner_debt_pending() const
+     0.01%  [kernel.kallsyms]  [k] validate_xmit_xfrm
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a606
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::owner_control_tail()
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f3e
+     0.01%  tomokv             [.] tomo_db0::ExLoopT<true>::held_owner_service(bool (*)(void*), void*, tomo_db0::Ring*) [clone .isra.0]
+     0.01%  libjemalloc.so.2   [.] 0x00000000000add30
+     0.01%  [kernel.kallsyms]  [k] __sk_mem_schedule
+     0.01%  tomokv             [.] tomo_db0::IoLoop::wb_note_reason(tomo_db0::wb_rule::Reason) [clone .isra.0]
+     0.01%  [kernel.kallsyms]  [k] cpuacct_charge
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a5d0
+     0.01%  [kernel.kallsyms]  [k] netdev_core_pick_tx
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020eee
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b4f
+     0.01%  tomokv             [.] tomo_db0::Ring::sqe()
+     0.01%  [kernel.kallsyms]  [k] page_counter_uncharge
+     0.01%  libjemalloc.so.2   [.] 0x000000000003134f
+     0.01%  tomokv             [.] tomo_db0::Server::ClientWorkScope::ClientWorkScope(tomo_db0::Server&, unsigned int)
+     0.01%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_impl<true>(unsigned long, unsigned long, bool)::{lambda(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*)#1}::operator()(unsigned long, tomo_db0::Slice, tomo_db0::KvObj*) const
+     0.01%  [kernel.kallsyms]  [k] get_jiffies_update
+     0.01%  [kernel.kallsyms]  [k] tcp_do_parse_auth_options
+     0.01%  [kernel.kallsyms]  [k] tcp_inq_hint
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037cc1
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b69
+     0.01%  [kernel.kallsyms]  [k] __xfrm_policy_check2.constprop.0
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037b4a
+     0.01%  tomokv             [.] tomo_db0::wblat::note_send(tomo_db0::Client&)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000038652
+     0.01%  [kernel.kallsyms]  [k] fpregs_assert_state_consistent
+     0.01%  [kernel.kallsyms]  [k] free_frozen_page_commit.isra.0
+     0.01%  libjemalloc.so.2   [.] 0x0000000000037ce7
+     0.01%  [nf_tables]        [k] nft_counter_eval
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::snapshot_control_pass<32u, false>()
+     0.01%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_xshard_retries<false>()
+     0.01%  tomokv             [.] tomo_db0::ForeignReadSafety::rebuild_saturated_if_drained(unsigned long)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020f72
+     0.01%  tomokv             [.] tomo_db0::wblat::Thread::hold(tomo_db0::Client&)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000031309
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a47e
+     0.01%  tomokv             [.] std::vector<unsigned int, std::allocator<unsigned int> >::~vector()
+     0.01%  [kernel.kallsyms]  [k] mutex_lock
+     0.01%  libjemalloc.so.2   [.] 0x00000000000311e0
+     0.01%  tomokv             [.] void tomo_db0::FlatStore::scan_visit<tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}>(int, unsigned long, tomo_db0::KvObj*, tomo_db0::Shard::lb_scan_bucket_bytes(unsigned int)::{lambda(tomo_db0::KvObj*)#1}&, bool)
+     0.01%  libjemalloc.so.2   [.] 0x0000000000020dec
+     0.01%  [kernel.kallsyms]  [k] native_queued_spin_lock_slowpath
+     0.01%  libjemalloc.so.2   [.] 0x000000000008a46c
+     0.01%  libc.so.6          [.] __memmove_chk_avx512_unaligned_erms
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d0f
+     0.00%  [kernel.kallsyms]  [k] tcp_small_queue_check.isra.0
+     0.00%  libjemalloc.so.2   [.] 0x000000000008310c
+     0.00%  tomokv             [.] bool tomo_db0::WbEngine::serve<false, false, true>(tomo_db0::Client&)
+     0.00%  [kernel.kallsyms]  [k] rb_next
+     0.00%  [kernel.kallsyms]  [k] tcp_bpf_rtt
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a488
+     0.00%  [kernel.kallsyms]  [k] syscall_return_via_sysret
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::weave_eligible(tomo_db0::Task const*, unsigned int) const
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::lb_control_pass()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e06
+     0.00%  tomokv             [.] tomo_db0::wblat::SendScope::SendScope(tomo_db0::Client&, bool)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d1f
+     0.00%  tomokv             [.] void tomo_db0::IoLoop::arm_recv<false>(tomo_db0::Client*)
+     0.00%  [nf_conntrack]     [k] ipv4_conntrack_local
+     0.00%  [kernel.kallsyms]  [k] arch_exit_to_user_mode_prepare.isra.0
+     0.00%  [kernel.kallsyms]  [k] __netif_receive_skb
+     0.00%  [kernel.kallsyms]  [k] mutex_unlock
+     0.00%  tomokv             [.] tomo_db0::client_pause_expiry_held()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d1a
+     0.00%  tomokv             [.] tomo_db0::Ring::completion_service_needed() const
+     0.00%  [kernel.kallsyms]  [k] update_process_times
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c9d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c21
+     0.00%  libjemalloc.so.2   [.] 0x000000000003120c
+     0.00%  [kernel.kallsyms]  [k] avg_vruntime
+     0.00%  [kernel.kallsyms]  [k] __sysvec_apic_timer_interrupt
+     0.00%  tomokv             [.] int tomo_db0::Ring::submit_and_reap<false>() [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e71
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020da3
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037db4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e4f
+     0.00%  [kernel.kallsyms]  [k] free_pcppages_bulk
+     0.00%  libjemalloc.so.2   [.] 0x0000000000039055
+     0.00%  [kernel.kallsyms]  [k] ep_autoremove_wake_function
+     0.00%  tomokv             [.] tomo_db0::PassRequests::finish()
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_prefetched<false>(tomo_db0::Task const*, unsigned int)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f30
+     0.00%  [kernel.kallsyms]  [k] update_cfs_rq_load_avg
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e16
+     0.00%  [kernel.kallsyms]  [k] tcp_data_ecn_check
+     0.00%  [kernel.kallsyms]  [k] ktime_get_seconds
+     0.00%  tomokv             [.] unsigned int tomo_db0::IoLoop::capacity_wait_retry<tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()::{lambda(tomo_db0::Client*)#1}>(tomo_db0::IoLoop::r7_run_loop<true, false, false, true>()::{lambda(tomo_db0::Client*)#1}&&)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cb6
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5f0
+     0.00%  [kernel.kallsyms]  [k] check_stack_object
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::keyspace_sample_cycle()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c54
+     0.00%  [kernel.kallsyms]  [k] xas_load
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5f9
+     0.00%  [kernel.kallsyms]  [k] tcp_urg
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031221
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_ordered_deferred<32u, false>()
+     0.00%  tomokv             [.] tomo_db0::FlatStore::hash_key(tomo_db0::Slice) [clone .isra.0]
+     0.00%  [kernel.kallsyms]  [k] tcp_mstamp_refresh
+     0.00%  libjemalloc.so.2   [.] memcpy@plt
+     0.00%  [kernel.kallsyms]  [k] skb_copy_datagram_iter
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e53
+     0.00%  [kernel.kallsyms]  [k] __free_one_page
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d6a
+     0.00%  tomokv             [.] void std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::_M_push_back_aux<tomo_db0::Client* const&>(tomo_db0::Client* const&)
+     0.00%  tomokv             [.] unsigned int tomo_db0::ThreadCtx::drain_releases<tomo_db0::ExLoopT<true>::drain_releases(bool)::{lambda(tomo_db0::BorrowRelease const&)#1}&>(tomo_db0::ExLoopT<true>::drain_releases(bool)::{lambda(tomo_db0::BorrowRelease const&)#1}&)
+     0.00%  [kernel.kallsyms]  [k] tcp_poll
+     0.00%  [nf_conntrack]     [k] ipv4_conntrack_in
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_fused_baseline_pass()
+     0.00%  tomokv             [.] memmove@plt
+     0.00%  [kernel.kallsyms]  [k] sched_clock
+     0.00%  tomokv             [.] tomo_db0::blocking_cleanup_published(tomo_db0::Shard&)
+     0.00%  tomokv             [.] tomo_db0::FlatStore::retire_detached_obj_read_local(tomo_db0::KvObj*)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9ea
+     0.00%  tomokv             [.] std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::push_back(tomo_db0::Client* const&)
+     0.00%  [vdso]             [.] 0x00000000000009a8
+     0.00%  [kernel.kallsyms]  [k] tcp_xmit_recovery
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_collapse_impl<true>(unsigned long, unsigned long, bool)::{lambda(tomo_db0::AtomicCollapseKey&, tomo_db0::AtomicEntry&, tomo_db0::KvObj*)#2}::operator()(tomo_db0::AtomicCollapseKey&, tomo_db0::AtomicEntry&, tomo_db0::KvObj*) const
+     0.00%  tomokv             [.] tomo_db0::(anonymous namespace)::initialize_owner_completion(tomo_db0::ScatterState&)
+     0.00%  [kernel.kallsyms]  [k] update_curr_dl_se
+     0.00%  [kernel.kallsyms]  [k] skb_network_protocol
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037daf
+     0.00%  [kernel.kallsyms]  [k] skb_free_head
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ee5
+     0.00%  tomokv             [.] tomo_db0::IoLoop::init(tomo_db0::Server*, tomo_db0::ThreadCtx*, char const*, unsigned short, int, tomo_db0::TlsContext const*, bool)::{lambda(void*, tomo_db0::Client&, tomo_db0::Op&)#2}::_FUN(void*, tomo_db0::Client&, tomo_db0::Op&)
+     0.00%  [kernel.kallsyms]  [k] tcp_rcv_sne_update
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a482
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::aof_flush_pass()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af937
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_stale_forwards<32u, false>()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cf9
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e35
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_learning_sample(tomo_db0::Task const&)
+     0.00%  [kernel.kallsyms]  [k] perf_adjust_freq_unthr_events
+     0.00%  [kernel.kallsyms]  [k] task_sched_runtime
+     0.00%  [vdso]             [.] 0x000000000000099c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c76
+     0.00%  [kernel.kallsyms]  [k] hystart_update
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_io_uring_enter
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a46e
+     0.00%  [kernel.kallsyms]  [k] tcp_try_rmem_schedule
+     0.00%  [kernel.kallsyms]  [k] inet_send_prepare
+     0.00%  tomokv             [.] tomo_db0::IoLoop::wb_group_bind()::{lambda(void*, tomo_db0::Client*)#1}::_FUN(void*, tomo_db0::Client*)
+     0.00%  tomokv             [.] tomo_db0::IoLoop::lb_control_pass()
+     0.00%  [kernel.kallsyms]  [k] place_entity
+     0.00%  [kernel.kallsyms]  [k] arch_scale_freq_tick
+     0.00%  [kernel.kallsyms]  [k] io_run_task_work
+     0.00%  [kernel.kallsyms]  [k] strnlen
+     0.00%  tomokv             [.] tomo_db0::IoLoop::climon_flush_completed(tomo_db0::Op&)
+     0.00%  [vdso]             [.] __vdso_clock_gettime
+     0.00%  tomokv             [.] tomo_db0::resp_resume(char const*, unsigned int, unsigned int&, tomo_db0::Op&, char const**, unsigned long, unsigned long, tomo_db0::RespFrontier&)
+     0.00%  tomokv             [.] tomo_db0::Op::push_arg(tomo_db0::Slice)
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5c0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d56
+     0.00%  tomokv             [.] tomo_db0::resp_suspend(tomo_db0::RespFrontier&, char const*, tomo_db0::Op&, char const**, unsigned int, unsigned int, unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381c1
+     0.00%  tomokv             [.] tomo_db0::Client::reset_rbuf_at_quiescence()
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f84
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af923
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flip_dispatch_paused() const
+     0.00%  [kernel.kallsyms]  [k] validate_xmit_vlan
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ee97
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a471
+     0.00%  libjemalloc.so.2   [.] 0x000000000003123a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031362
+     0.00%  [kernel.kallsyms]  [k] tick_program_event
+     0.00%  [kernel.kallsyms]  [k] hrtimer_interrupt
+     0.00%  [kernel.kallsyms]  [k] dl_server_update
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038146
+     0.00%  [vdso]             [.] 0x0000000000000a22
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c91
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bbd
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d8b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f05
+     0.00%  [kernel.kallsyms]  [k] clockevents_program_event
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5cc
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ecf
+     0.00%  tomokv             [.] void std::sort<__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > > >(__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, __gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f5c
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5ff
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bfa
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020dda
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d11
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037dba
+     0.00%  [kernel.kallsyms]  [k] account_user_time
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083713
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e2d
+     0.00%  libjemalloc.so.2   [.] 0x000000000003125b
+     0.00%  [kernel.kallsyms]  [k] check_cpu_stall
+     0.00%  [vdso]             [.] 0x00000000000009d4
+     0.00%  [kernel.kallsyms]  [k] tick_nohz_handler
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc1b
+     0.00%  tomokv             [.] tomo_db0::wblat::Thread::unlink(tomo_db0::Client&)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020df8
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ff7
+     0.00%  tomokv             [.] std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> >::push_back(tomo_db0::KvObj* const&)
+     0.00%  tomokv             [.] tomo_db0::RespFrontier::push(unsigned int, unsigned int)
+     0.00%  [kernel.kallsyms]  [k] native_apic_msr_write
+     0.00%  [kernel.kallsyms]  [k] __cgroup_account_cputime
+     0.00%  tomokv             [.] clock_gettime@plt
+     0.00%  tomokv             [.] std::vector<unsigned int, std::allocator<unsigned int> >::operator=(std::vector<unsigned int, std::allocator<unsigned int> > const&) [clone .isra.0]
+     0.00%  tomokv             [.] tomo_db0::IoTenure<tomo_db0::IoAccountingClock, 100000ul>::account(unsigned long)
+     0.00%  [vdso]             [.] 0x0000000000000a11
+     0.00%  [kernel.kallsyms]  [k] __wake_up_sync
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af977
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b70
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083709
+     0.00%  libjemalloc.so.2   [.] operator delete(void*, unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fe3
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cfe
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a6
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c8a
+     0.00%  tomokv             [.] memcpy@plt
+     0.00%  [kernel.kallsyms]  [k] select_task_rq
+     0.00%  [kernel.kallsyms]  [k] sched_tick
+     0.00%  tomokv             [.] tomo_db0::wblat::Thread::pass(unsigned long)
+     0.00%  tomokv             [.] std::_Vector_base<double, std::allocator<double> >::~_Vector_base()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312fd
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083755
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ef97
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020dd3
+     0.00%  tomokv             [.] tomo_db0::Rob<64u>::in_flight() const
+     0.00%  [kernel.kallsyms]  [k] __io_put_kbufs
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312a4
+     0.00%  [kernel.kallsyms]  [k] __sk_mem_reclaim
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d62
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e8d
+     0.00%  tomokv             [.] tomo_db0::xshard_weave_keys_impl(tomo_db0::Task const&, tomo_db0::Op const&, int, tomo_db0::WeaveKey*, unsigned int, bool*)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ef1
+     0.00%  tomokv             [.] tomo_db0::r7::shadow_available()
+     0.00%  tomokv             [.] tomo_db0::IoLoop::reap_dead()
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5d1
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5e8
+     0.00%  [kernel.kallsyms]  [k] update_rq_clock
+     0.00%  tomokv             [.] tomo_db0::multi_owner_pass_entry(tomo_db0::IoLoop&)
+     0.00%  tomokv             [.] unsigned int tomo_db0::IoLoop::service_client_migrations<false>()
+     0.00%  tomokv             [.] tomo_db0::IoLoop::capacity_wait_join(tomo_db0::Client*)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381b8
+     0.00%  tomokv             [.] std::vector<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::resize(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d21
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cb3
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037ca0
+     0.00%  [vdso]             [.] 0x0000000000000940
+     0.00%  tomokv             [.] tomo_db0::IoLoop::msr_ring_pass(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f1b
+     0.00%  [kernel.kallsyms]  [k] __hrtimer_run_queues
+     0.00%  [vdso]             [.] 0x0000000000000981
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add68
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5eb7
+     0.00%  tomokv             [.] tomo_db0::xshard_complete(tomo_db0::Server&, tomo_db0::ThreadCtx&, tomo_db0::Ring&, tomo_db0::Task const&, tomo_db0::Op&)
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a60d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d1d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ed8
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5c4
+     0.00%  [kernel.kallsyms]  [k] __irqentry_text_end
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f26
+     0.00%  libjemalloc.so.2   [.] 0x000000000001edef
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fa7
+     0.00%  [kernel.kallsyms]  [k] raise_softirq_irqoff
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b91
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add29
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d82
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834dc
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a499
+     0.00%  tomokv             [.] tomo_db0::KvObj::expire_at_ms() const
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031273
+     0.00%  [kernel.kallsyms]  [k] propagate_protected_usage
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_body<false, false>(tomo_db0::Task const*, unsigned int, unsigned long, bool, bool, unsigned int) [clone .isra.0]
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_entry_key(tomo_db0::AtomicEntry const&, unsigned int) const [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fb1
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fd6
+     0.00%  [kernel.kallsyms]  [k] perf_event_task_tick
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa3e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d7a
+     0.00%  tomokv             [.] tomo_db0::ScatterArenaPool::refresh_snapshot_floor(tomo_db0::Server&, unsigned int)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083899
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031225
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af998
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::service_atomic_deferred<false>()
+     0.00%  [kernel.kallsyms]  [k] skb_release_head_state
+     0.00%  [vdso]             [.] 0x0000000000000991
+     0.00%  tomokv             [.] tomo_db0::WbEngine::flush_deferred_oob(tomo_db0::Client&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adbf2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5edb
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e25
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::drain_local_reads_bounded_impl<false>(unsigned int)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afeba
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c5e
+     0.00%  tomokv             [.] bool tomo_db0::ExLoopT<true>::execute_timed<false, false>(tomo_db0::Task const&)
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flush_handoffs()
+     0.00%  libjemalloc.so.2   [.] 0x000000000003814d
+     0.00%  tomokv             [.] tomo_db0::atomic_window_waiver(tomo_db0::Server&, unsigned int, tomo_db0::Client const*, unsigned long&, bool)
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_clock_gettime
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038143
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ff0
+     0.00%  [kernel.kallsyms]  [k] free_tail_page_prepare
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa0e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a436e
+     0.00%  [kernel.kallsyms]  [k] propagate_entity_load_avg
+     0.00%  [kernel.kallsyms]  [k] __nr_to_section
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fc7
+     0.00%  [kernel.kallsyms]  [k] tcp_wmem_schedule
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf60
+     0.00%  [kernel.kallsyms]  [k] rcu_pending
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311ef
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add00
+     0.00%  [vdso]             [.] 0x00000000000009e5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d49
+     0.00%  [kernel.kallsyms]  [k] timerqueue_del
+     0.00%  libjemalloc.so.2   [.] 0x000000000003104e
+     0.00%  tomokv             [.] void tomo_db0::ExLoopT<true>::exec_batch_exact<false>(tomo_db0::Task const*, unsigned int, tomo_db0::SlowlogArm const&, long)
+     0.00%  [kernel.kallsyms]  [k] irq_work_run_list
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311a3
+     0.00%  [kernel.kallsyms]  [k] kick_ilb
+     0.00%  [vdso]             [.] 0x0000000000000967
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fda
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d70
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083917
+     0.00%  [kernel.kallsyms]  [k] entry_SYSCALL_64_safe_stack
+     0.00%  [kernel.kallsyms]  [k] barn_replace_full_sheaf.part.0
+     0.00%  [kernel.kallsyms]  [k] irq_exit_rcu
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083706
+     0.00%  [kernel.kallsyms]  [k] sysvec_apic_timer_interrupt
+     0.00%  [vdso]             [.] 0x0000000000000952
+     0.00%  [kernel.kallsyms]  [k] acct_account_cputime
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_learning_beat(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037ce0
+     0.00%  tomokv             [.] tomo_db0::FlatStore::atomic_prepare_deadline(tomo_db0::KvObj const*)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec7
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5ec7
+     0.00%  [kernel.kallsyms]  [k] arch_exit_to_user_mode_prepare.isra.0
+     0.00%  [kernel.kallsyms]  [k] tick_do_update_jiffies64
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037be9
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5ca
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af8cf
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ef4
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae01f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4397
+     0.00%  libjemalloc.so.2   [.] 0x000000000003814c
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::compact_local_read_tombstones()
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a608
+     0.00%  [vdso]             [.] 0x0000000000000953
+     0.00%  [kernel.kallsyms]  [k] __cgroup_account_cputime_field
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031381
+     0.00%  libjemalloc.so.2   [.] 0x000000000008312b
+     0.00%  [kernel.kallsyms]  [k] __pcs_replace_full_main
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a36f7
+     0.00%  [kernel.kallsyms]  [k] raw_spin_rq_lock_nested
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cef
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5eed
+     0.00%  libjemalloc.so.2   [.] 0x00000000000addc1
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c86
+     0.00%  [kernel.kallsyms]  [k] slab_update_freelist.isra.0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000084284
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9e2
+     0.00%  [kernel.kallsyms]  [k] rcu_segcblist_ready_cbs
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af934
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add03
+     0.00%  [vdso]             [.] 0x0000000000000941
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031382
+     0.00%  [kernel.kallsyms]  [k] io_kbuf_commit
+     0.00%  [kernel.kallsyms]  [k] __folio_put
+     0.00%  libjemalloc.so.2   [.] 0x000000000003862c
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a8
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038125
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f14
+     0.00%  [vdso]             [.] 0x0000000000000970
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c1f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5ce
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adcf3
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4ad
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d29
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af939
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031322
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381a7
+     0.00%  [kernel.kallsyms]  [k] drain_stock
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020db5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f87
+     0.00%  [kernel.kallsyms]  [k] rcu_sched_clock_irq
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031244
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cf3
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000894fd
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f64
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5d5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae02f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000021d17
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af82e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031357
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add08
+     0.00%  [kernel.kallsyms]  [k] x64_sys_call
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afeca
+     0.00%  [kernel.kallsyms]  [k] ns_to_timespec64
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5c5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a43ae
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bdc
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838a6
+     0.00%  tomokv             [.] tomo_db0::IoLoop::flush_borrow_releases()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af890
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038120
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afc6f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adca6
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a3
+     0.00%  [kernel.kallsyms]  [k] pid_for_clock
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f6b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083152
+     0.00%  [kernel.kallsyms]  [k] irqentry_exit
+     0.00%  tomokv             [.] tomo_db0::IoLoop::PtrSet::erase_at(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f92
+     0.00%  [kernel.kallsyms]  [k] sched_balance_trigger
+     0.00%  [kernel.kallsyms]  [k] irq_work_tick
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa96
+     0.00%  libjemalloc.so.2   [.] 0x000000000003121d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c0e
+     0.00%  [kernel.kallsyms]  [k] _find_next_and_bit
+     0.00%  tomokv             [.] std::operator-(std::_Deque_iterator<tomo_db0::Client*, tomo_db0::Client*&, tomo_db0::Client**> const&, std::_Deque_iterator<tomo_db0::Client*, tomo_db0::Client*&, tomo_db0::Client**> const&)
+     0.00%  [kernel.kallsyms]  [k] __run_timers
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d85
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083120
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083198
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<false>::atomic_cleanup_cycle(unsigned int) [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d0c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f05
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc0f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037da3
+     0.00%  [kernel.kallsyms]  [k] timerqueue_add
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ee03
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf7e
+     0.00%  [kernel.kallsyms]  [k] ktime_get_update_offsets_now
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d52
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834c5
+     0.00%  libjemalloc.so.2   [.] 0x000000000003812d
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ede4
+     0.00%  [kernel.kallsyms]  [k] check_update_overutilized_status
+     0.00%  [vdso]             [.] 0x00000000000009bd
+     0.00%  libjemalloc.so.2   [.] 0x000000000003129c
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5ea
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4302
+     0.00%  [kernel.kallsyms]  [k] tmigr_requires_handle_remote
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037ba1
+     0.00%  tomokv             [.] tomo_db0::Client::nothing_to_write() const
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af930
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae035
+     0.00%  [vdso]             [.] 0x000000000000094e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4386
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf85
+     0.00%  [vdso]             [.] 0x0000000000000a0b
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4aa
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ffa
+     0.00%  libjemalloc.so.2   [.] 0x000000000008396b
+     0.00%  tomokv             [.] tomo_db0::IoLoop::wb_group_end(tomo_db0::Client&) [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083745
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4329
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add0c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f3b
+     0.00%  libjemalloc.so.2   [.] 0x000000000008564f
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ef9a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af894
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ede
+     0.00%  [vdso]             [.] 0x0000000000000a04
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a43c8
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4975
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af868
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030fea
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a4a4
+     0.00%  [kernel.kallsyms]  [k] __sched_balance_update_blocked_averages
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038140
+     0.00%  [kernel.kallsyms]  [k] cpu_clock_sample
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d35
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a60c
+     0.00%  [kernel.kallsyms]  [k] native_apic_msr_eoi
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af6b5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d01
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade85
+     0.00%  [kernel.kallsyms]  [k] account_process_tick
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f50
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083b1e
+     0.00%  [kernel.kallsyms]  [k] simple_copy_to_iter
+     0.00%  [kernel.kallsyms]  [k] default_wake_function
+     0.00%  tomokv             [.] std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> >::reserve(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f45
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa60
+     0.00%  [kernel.kallsyms]  [k] update_entity_lag
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af96b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031194
+     0.00%  [kernel.kallsyms]  [k] __irq_exit_rcu
+     0.00%  libjemalloc.so.2   [.] 0x000000000008378e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ebb
+     0.00%  [kernel.kallsyms]  [k] io_get_ext_arg
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f0d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000034d44
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083168
+     0.00%  libjemalloc.so.2   [.] 0x0000000000084081
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adb33
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d06
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d7d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a42ad
+     0.00%  libjemalloc.so.2   [.] 0x0000000000033961
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc48
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031325
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b0aa0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031371
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834ed
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b0b83
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ed5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030fbf
+     0.00%  libjemalloc.so.2   [.] 0x000000000003126f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bfd
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ff5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f25
+     0.00%  tomokv             [.] tomo_db0::IoLoop::snapshot_writer_bound()
+     0.00%  tomokv             [.] tomo_db0::multi_reap_deferred(std::vector<tomo_db0::MultiExecState*, std::allocator<tomo_db0::MultiExecState*> >&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af994
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020def
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af96f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adbd8
+     0.00%  [kernel.kallsyms]  [k] error_return
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bc9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc03
+     0.00%  libjemalloc.so.2   [.] 0x000000000008355c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030eb5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b49a2
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa64
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f76
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838a1
+     0.00%  [kernel.kallsyms]  [k] __remove_hrtimer
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f18
+     0.00%  libjemalloc.so.2   [.] 0x00000000000938f4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ee1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf79
+     0.00%  [kernel.kallsyms]  [k] io_req_local_work_add
+     0.00%  libjemalloc.so.2   [.] 0x0000000000088009
+     0.00%  [kernel.kallsyms]  [k] lruvec_stat_mod_folio
+     0.00%  [kernel.kallsyms]  [k] lapic_next_event
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f78
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d38
+     0.00%  libjemalloc.so.2   [.] 0x000000000008379e
+     0.00%  libjemalloc.so.2   [.] 0x0000000000034e25
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d9c
+     0.00%  [kernel.kallsyms]  [k] do_idle
+     0.00%  [kernel.kallsyms]  [k] build_detached_freelist
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ebe
+     0.00%  tomokv             [.] tomo_db0::wblat::SlowScope::~SlowScope()
+     0.00%  [vdso]             [.] 0x0000000000000a68
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afe4e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af6e5
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a36fd
+     0.00%  [kernel.kallsyms]  [k] arch_scale_cpu_capacity
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af835
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae064
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083108
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5e90
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020ff9
+     0.00%  [kernel.kallsyms]  [k] sched_clock_noinstr
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af856
+     0.00%  libjemalloc.so.2   [.] 0x0000000000086af4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fbe
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083482
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adf81
+     0.00%  tomokv             [.] tomo_db0::ExLoopT<true>::r7_fused_baseline_sweep()
+     0.00%  [kernel.kallsyms]  [k] account_system_index_time
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4c1d
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b8b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083201
+     0.00%  [vdso]             [.] 0x0000000000000965
+     0.00%  tomokv             [.] tomo_db0::IoLoop::script_busy_replay_ends()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9b9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afc0e
+     0.00%  [vdso]             [.] 0x00000000000009b2
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083565
+     0.00%  [kernel.kallsyms]  [k] kvfree_call_rcu
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4acf
+     0.00%  [kernel.kallsyms]  [k] finish_task_switch.isra.0
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4340
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adace
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d17
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4970
+     0.00%  tomokv             [.] tomo_db0::(anonymous namespace)::txn_group_release(tomo_db0::ScatterState&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000895c1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5ebe
+     0.00%  [kernel.kallsyms]  [k] nohz_balance_exit_idle
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083b7b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afa6f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a490
+     0.00%  [kernel.kallsyms]  [k] psi_group_change
+     0.00%  libjemalloc.so.2   [.] 0x000000000008392c
+     0.00%  [kernel.kallsyms]  [k] scx_tick
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af87f
+     0.00%  tomokv             [.] std::vector<tomo_db0::AtomicCollapseSlot, std::allocator<tomo_db0::AtomicCollapseSlot> >::_M_fill_assign(unsigned long, tomo_db0::AtomicCollapseSlot const&)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312ae
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f73
+     0.00%  libjemalloc.so.2   [.] 0x000000000003108d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4235
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b49c4
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4984
+     0.00%  libjemalloc.so.2   [.] 0x0000000000038639
+     0.00%  [kernel.kallsyms]  [k] pid_task
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adb0c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311c6
+     0.00%  libjemalloc.so.2   [.] 0x00000000000addd7
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af81c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020eea
+     0.00%  libjemalloc.so.2   [.] 0x000000000008347a
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083193
+     0.00%  [kernel.kallsyms]  [k] hrtimer_try_to_cancel
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af688
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afc65
+     0.00%  [kernel.kallsyms]  [k] posix_cpu_clock_get
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030eb4
+     0.00%  libjemalloc.so.2   [.] 0x000000000003125f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc16
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c18
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9ac
+     0.00%  liburing.so.2.5    [.] io_uring_submit_and_get_events
+     0.00%  libjemalloc.so.2   [.] 0x00000000000201f9
+     0.00%  libjemalloc.so.2   [.] 0x000000000008378a
+     0.00%  tomokv             [.] unsigned int tomo_db0::ExLoopT<true>::r7_sweep<32u, true, false, false>()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae097
+     0.00%  [kernel.kallsyms]  [k] note_gp_changes
+     0.00%  libjemalloc.so.2   [.] 0x000000000003131e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add7b
+     0.00%  libjemalloc.so.2   [.] 0x000000000001edff
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af6c4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020608
+     0.00%  [kernel.kallsyms]  [k] get_recent_times
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020fc1
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a468
+     0.00%  libjemalloc.so.2   [.] 0x0000000000034e00
+     0.00%  libjemalloc.so.2   [.] 0x000000000003124f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adb55
+     0.00%  [vdso]             [.] 0x0000000000000a4e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af738
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d5f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adea7
+     0.00%  tomokv             [.] tomo_db0::r7::ReorderLearn::fold(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834e0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083464
+     0.00%  [kernel.kallsyms]  [k] pick_next_task
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a43a3
+     0.00%  [kernel.kallsyms]  [k] default_idle_call
+     0.00%  [kernel.kallsyms]  [k] enqueue_hrtimer
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b5ec1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311a1
+     0.00%  [kernel.kallsyms]  [k] refresh_cpu_vm_stats
+     0.00%  [kernel.kallsyms]  [k] io_cqe_cache_refill
+     0.00%  [kernel.kallsyms]  [k] memcg_uncharge
+     0.00%  [kernel.kallsyms]  [k] cpuacct_account_field
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adac4
+     0.00%  tomokv             [.] std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> >::erase(__gnu_cxx::__normal_iterator<tomo_db0::KvObj* const*, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, __gnu_cxx::__normal_iterator<tomo_db0::KvObj* const*, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adb2e
+     0.00%  [vdso]             [.] 0x0000000000000a4d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4324
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037b44
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031353
+     0.00%  libjemalloc.so.2   [.] 0x0000000000084073
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a4256
+     0.00%  libjemalloc.so.2   [.] 0x00000000000339ab
+     0.00%  libjemalloc.so.2   [.] 0x000000000001ede0
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020d2f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008389f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008802f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a5de
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aac31
+     0.00%  [kernel.kallsyms]  [k] idle_cpu
+     0.00%  [kernel.kallsyms]  [k] _task_rq_lock
+     0.00%  [nf_nat]           [k] nf_nat_ipv4_fn
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f83
+     0.00%  libjemalloc.so.2   [.] 0x000000000009317b
+     0.00%  libjemalloc.so.2   [.] 0x000000000008d7cc
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add9b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020e5d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a434f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083239
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e45
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af98e
+     0.00%  libjemalloc.so.2   [.] 0x000000000003127b
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f95
+     0.00%  libjemalloc.so.2   [.] 0x00000000000312a1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4b8b
+     0.00%  libjemalloc.so.2   [.] 0x00000000000381a0
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a425c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a421f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adaec
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083100
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a604
+     0.00%  libjemalloc.so.2   [.] 0x000000000009389d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afcd7
+     0.00%  [kernel.kallsyms]  [k] update_curr_fair
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020dcc
+     0.00%  libjemalloc.so.2   [.] 0x0000000000020f4f
+     0.00%  libjemalloc.so.2   [.] operator new(unsigned long)
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af7cb
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add8c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000837eb
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af864
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec6
+     0.00%  [kernel.kallsyms]  [k] sched_balance_domains
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031067
+     0.00%  tomokv             [.] void std::__introsort_loop<__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, long, __gnu_cxx::__ops::_Iter_less_iter>(__gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, __gnu_cxx::__normal_iterator<tomo_db0::KvObj**, std::vector<tomo_db0::KvObj*, std::allocator<tomo_db0::KvObj*> > >, long, __gnu_cxx::__ops::_Iter_less_iter) [clone .isra.0]
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030ec4
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adae1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9fe
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cc4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037c11
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037bf3
+     0.00%  libjemalloc.so.2   [.] 0x00000000000add58
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc37
+     0.00%  libjemalloc.so.2   [.] 0x000000000008314c
+     0.00%  libjemalloc.so.2   [.] 0x000000000008350e
+     0.00%  [vdso]             [.] 0x0000000000000972
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083728
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083a33
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc08
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adce1
+     0.00%  [vdso]             [.] 0x0000000000000957
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030eb8
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083762
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc98
+     0.00%  libjemalloc.so.2   [.] 0x000000000008742c
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af960
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037cda
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af873
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adda8
+     0.00%  libjemalloc.so.2   [.] 0x000000000003128f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000093d87
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f10
+     0.00%  liburing.so.2.5    [.] 0x0000000000002904
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083889
+     0.00%  libjemalloc.so.2   [.] 0x0000000000031191
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083736
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae045
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aad8d
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afaac
+     0.00%  [kernel.kallsyms]  [k] put_timespec64
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af9f6
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aaea1
+     0.00%  libjemalloc.so.2   [.] 0x0000000000037d13
+     0.00%  [kernel.kallsyms]  [k] entry_SYSCALL_64_after_hwframe
+     0.00%  [kernel.kallsyms]  [k] enqueue_task_fair
+     0.00%  libjemalloc.so.2   [.] 0x00000000000838f1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adafd
+     0.00%  libjemalloc.so.2   [.] 0x000000000009385b
+     0.00%  libjemalloc.so.2   [.] 0x000000000008562e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000af838
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adc2f
+     0.00%  [vdso]             [.] 0x0000000000000947
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834f9
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b499f
+     0.00%  libjemalloc.so.2   [.] 0x000000000008574f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000839d1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a3701
+     0.00%  [kernel.kallsyms]  [k] run_timer_softirq
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a603
+     0.00%  libjemalloc.so.2   [.] 0x00000000000834b7
+     0.00%  tomokv             [.] std::_Optional_payload_base<tomo_db0::Server::ClientWorkScope>::_M_reset()
+     0.00%  libjemalloc.so.2   [.] 0x000000000003814a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000b4acb
+     0.00%  [vdso]             [.] 0x00000000000009c1
+     0.00%  libjemalloc.so.2   [.] 0x00000000000afcc5
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f63
+     0.00%  libjemalloc.so.2   [.] pthread_mutex_unlock@plt
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade80
+     0.00%  libjemalloc.so.2   [.] 0x00000000000a438e
+     0.00%  libjemalloc.so.2   [.] 0x00000000000aae7f
+     0.00%  libjemalloc.so.2   [.] 0x00000000000adeac
+     0.00%  tomokv             [.] unsigned int tomo_db0::IoLoop::r7_flush_ready<false, false, true, true, true>()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000338f4
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087e03
+     0.00%  tomokv             [.] std::deque<tomo_db0::Client*, std::allocator<tomo_db0::Client*> >::pop_front()
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ae015
+     0.00%  libjemalloc.so.2   [.] 0x000000000008a60a
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ade37
+     0.00%  [vdso]             [.] 0x0000000000000a0f
+     0.00%  libjemalloc.so.2   [.] 0x0000000000030f2c
+     0.00%  libjemalloc.so.2   [.] 0x0000000000083779
+     0.00%  libjemalloc.so.2   [.] 0x00000000000311f2
+     0.00%  libjemalloc.so.2   [.] 0x0000000000087d29
+     0.00%  libjemalloc.so.2   [.] 0x00000000000ab7b6
+     0.00%  [kernel.kallsyms]  [k] dequeue_entities
+     0.00%  [kernel.kallsyms]  [k] dequeue_entity
+     0.00%  [kernel.kallsyms]  [k] dequeue_task
+     0.00%  [kernel.kallsyms]  [k] __enqueue_entity
+     0.00%  [kernel.kallsyms]  [k] sched_change_begin
+     0.00%  [kernel.kallsyms]  [k] __bitmap_equal
+     0.00%  [kernel.kallsyms]  [k] __kmalloc_node_noprof
+     0.00%  [kernel.kallsyms]  [k] _perf_ioctl
+     0.00%  [kernel.kallsyms]  [k] put_ctx
+     0.00%  [kernel.kallsyms]  [k] _perf_event_enable
+     0.00%  [kernel.kallsyms]  [k] event_function_call
+     0.00%  [kernel.kallsyms]  [k] __x64_sys_ioctl
+     0.00%  [kernel.kallsyms]  [k] perf_ioctl
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#
