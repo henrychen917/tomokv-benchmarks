@@ -1,0 +1,7 @@
+# sds16: item c follow-up, sds12 counters at depth 16 (default and strict), 3 repeats, to replace the cold-session 1.2 value. (mainline 16 Dec)
+sds16-counters-p16-tomokv-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds16-counters-p16-tomokvs-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds16-counters-p16-tomokv-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds16-counters-p16-tomokvs-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
+sds16-counters-p16-tomokv-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+sds16-counters-p16-tomokvs-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 --strict-order 1 -
