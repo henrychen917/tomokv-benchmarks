@@ -1,0 +1,73 @@
+# db16: item 1, bounded fused drain: srt12 starving cells (reorder off) and two ordinary ab12 cells; release binary and the drainbound build at --fused-drain-budget-us 0/250/1000, interleaved, 3 repeats. (mainline 16 Dec)
+db16-c8-l100k-separate-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l100k-separate-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l100k-separate-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l100k-separate-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-l10k-separate-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l10k-separate-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l10k-separate-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l10k-separate-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l100k-separate-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l100k-separate-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l100k-separate-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l100k-separate-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l10k-separate-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l10k-separate-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l10k-separate-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l10k-separate-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-ordinary-1to1-p16-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-ordinary-1to1-p16-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-ordinary-1to1-p16-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-ordinary-1to1-p16-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-ordinary-1to1-p16-rel-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-ordinary-1to1-p16-b0-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-ordinary-1to1-p16-b250-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-ordinary-1to1-p16-b1000-1 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-l100k-separate-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l100k-separate-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l100k-separate-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l100k-separate-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-l10k-separate-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l10k-separate-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l10k-separate-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l10k-separate-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l100k-separate-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l100k-separate-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l100k-separate-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l100k-separate-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l10k-separate-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l10k-separate-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l10k-separate-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l10k-separate-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-ordinary-1to1-p16-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-ordinary-1to1-p16-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-ordinary-1to1-p16-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-ordinary-1to1-p16-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-ordinary-1to1-p16-rel-2 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-ordinary-1to1-p16-b0-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-ordinary-1to1-p16-b250-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-ordinary-1to1-p16-b1000-2 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-l100k-separate-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l100k-separate-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l100k-separate-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l100k-separate-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-l10k-separate-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-l10k-separate-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-l10k-separate-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-l10k-separate-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l100k-separate-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l100k-separate-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l100k-separate-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l100k-separate-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=100000;lists=64 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-l10k-separate-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-l10k-separate-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-l10k-separate-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-l10k-separate-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 reorder separate;slow=lpos;elements=10000;lists=256 16 256 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c8-ordinary-1to1-p16-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c8-ordinary-1to1-p16-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c8-ordinary-1to1-p16-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c8-ordinary-1to1-p16-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-7 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -
+db16-c16-ordinary-1to1-p16-rel-3 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+db16-c16-ordinary-1to1-p16-b0-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 0 -
+db16-c16-ordinary-1to1-p16-b250-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 250 -
+db16-c16-ordinary-1to1-p16-b1000-3 bins/tomokv-drainbound-fb833d50/tomokv loop 0-15 closed 1:1 16 1024 - --wb-policy 2 --wb-small-pipe 64 --fused-drain-budget-us 1000 -

@@ -63,6 +63,9 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 | Reorder, closed-loop throughput | srt12 | 576 | 527 | 0 | 49 | 0 |
 | Reorder around LPOS | srl12 | 576 | 395 | 0 | 181 | 0 |
 | Profiles | pf12 | 450 | 450 | 0 | 0 | 75 |
+| Investigation 16 Dec: INCR counters, 1.2 vs 1.1.7 | ce16 | 20 | 20 | 0 | 0 | 0 |
+| Investigation 16 Dec: reorder scheduler counters | hc16 | 42 | 37 | 0 | 5 | 0 |
+| Investigation 16 Dec: bounded executor drain | db16 | 72 | 67 | 0 | 5 | 0 |
 | Reference (4-7 Dec) | sec-ycsb (reference) | 384 | 359 | 25 | 0 | 0 |
 | Reference (4-7 Dec) | sec-skew (reference) | 384 | 369 | 15 | 0 | 0 |
 | Reference (4-7 Dec) | sec-multikey (reference) | 576 | 562 | 11 | 3 | 0 |
@@ -76,4 +79,4 @@ Measurements of the published TomoKV 1.2 (release binary sha256 c51c0f75…, tag
 
 `results/<run>.csv` columns: configuration and flags, harness status and warnings, `mops` (millions of operations per second), CPU cycles and instructions per request, NIC rates, and for every command class `<class>_ops_s`, `<class>_p50_us`, `<class>_p99_us`, `<class>_p999_us`.
 
-Exported 2026-12-16 13:07 CST.
+Exported 2026-12-16 14:14 CST.

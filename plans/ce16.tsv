@@ -1,0 +1,21 @@
+# ce16: item c, counters (INCR) at depth 16 on 1.2 (A) against 1.1.7 (B): 3 ABBA blocks; then 1.2 against itself, 2 ABBA blocks (null). Rows copied from sds12 / sec-structures. (mainline 16 Dec)
+ce16-ab1-A-1 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab1-B-2 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab1-B-3 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab1-A-4 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab2-A-5 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab2-B-6 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab2-B-7 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab2-A-8 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab3-A-9 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab3-B-10 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab3-B-11 bins/tomokv-v1.1.7-public-56aae50c loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-ab3-A-12 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null1-A-13 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null1-N-14 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null1-N-15 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null1-A-16 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null2-A-17 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null2-N-18 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null2-N-19 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
+ce16-null2-A-20 bins/tomokv-v1.2-public-c51c0f75/tomokv loop 0-15 structures counters 16 1024 - --wb-policy 2 --wb-small-pipe 64 -
